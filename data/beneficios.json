@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T13:00",
+  "actualizado": "2026-12-04T19:30",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -106,35 +106,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "BSoul",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "viernes",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. viernes en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "850 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Local 108 NIVEL2, JUAN SOLER MANFREDINI N131, LOS LAGOS, PUERTO MONTT",
-        "Local 133 2DO NIVEL, AV. LIBERTAD #1348, Valparaiso, VIÑA DEL MAR",
-        "Local 274, AV. KENNEDY N5413, RM, SANTIAGO",
-        "Local 119, AVDA LAS CONDES # 13451, RM, SANTIAGO",
-        "Local 3083, AV. KENNEDY #9001, RM, SANTIAGO"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Under Armour",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dto.",
@@ -174,65 +145,6 @@
         "AV. ALEMANIA 0671 L3074, ARAUCANIA, TEMUCO",
         "Local 305 NIVEL 3, AV. RAMON PICARTE #422, LOS RIOS, VALDIVIA",
         "AV. LAS CONDES 11281, TORRE C, RM, SANTIAGO"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "CAT",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "jueves",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida jueves 3 y 10 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. jueves en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "2.250 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Local 1B, CALLE OHIGGINS 463, LOS LAGOS, VALDIVIA",
-        "Local 234- L 236, AV. BALMACEDA # 2355, ANTOFAGASTA, ANTOFAGASTA",
-        "Local C-129/C-133/C-137, AV. BALMACEDA # 3242 ., ANTOFAGASTA, CALAMA",
-        "Local BA-126-130, AV. HUANHUALI 105, COQUIMBO, LA SERENA",
-        "Local C-1020 / C-1024 / C1028, CALLE MAIPU N# 0110, ATACAMA, COPIAPO",
-        "Local 287-289, AV. HEROES DE LA CONCEPCION N2555, TARAPACA, IQUIQUE",
-        "Local 9, AVDA. 13 NORTE 853, Valparaiso, VIÑA DEL MAR",
-        "Local 387, AV. KENNEDY 5413, RM, SANTIAGO",
-        "Local 3132, AV. ANDRES BELLO 2425, RM, SANTIAGO",
-        "Local 3170, AV. KENNEDY 9001, RM, SANTIAGO",
-        "Local B3028-3032-B3036, AV. PADRE HURTADO SUR N#875, RM, SANTIAGO",
-        "Local 1077, AV. VICU?A MACKENA N?6100, RM, SANTIAGO",
-        "Local 2016, AV. JOSE PEDRO ALESSANDRI # 1166, RM, SANTIAGO",
-        "Local P-1312/P1308, AV. AMERICO VESPUCIO # 1737, RM, SANTIAGO",
-        "AV. CAMILO HENRIQUEZ 3296 D108-112-116, RM, SANTIAGO",
-        "AV. VICUnA MACKENNA ORIENTE N#7110, RM, SANTIAGO",
-        "Local 386, AV. AMERICO VESPUCIO #399, RM, SANTIAGO",
-        "Local B-3056 / B-3060, AV. LARRAIN N# 5862, RM, SANTIAGO",
-        "Local BA-124/BA-128, AV. AMERICO VESPUCIO N# 1501, RM, SANTIAGO",
-        "Local J1, CARLOS VALDOVINOS 200, RM, SANTIAGO",
-        "Local A2070, AV. JORGE ALESSANDRI 20040, RM, SANTIAGO",
-        "Local 124, AVENIDA INDEPENDENCIA 565, RM, SANTIAGO",
-        "Local 142, CALLE SAN IGNACIO N300, RM, SANTIAGO",
-        "Local 1081, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
-        "Local E 114 - E 116, AV. J. ALESSANDRI #3177, BIO-BIO, TALCAHUANO",
-        "Local 10, AV. BERNARDO O`HIGGINS N# 201, MAULE, CURICO",
-        "Local 107, UNO SUR 1533, MAULE, TALCA",
-        "Local 3046, AV. ALEMANIA # 0671, ARAUCANIA, TEMUCO",
-        "Local 08-02, BARROS ARANA #1068, BIO-BIO, CONCEPCION",
-        "Local 317 A, CALLE EL ROBLE N#770, BIO-BIO, CHILLAN",
-        "Local 1001, CARRETERA EL COBRE PRESIDENTE FREI N750, OHIGGINS, RANCAGUA",
-        "CALLE OHIGGINS N467, LOS RIOS, VALDIVIA",
-        "Local 314-315, VALDIVIA 440, BIO-BIO, LOS ANGELES",
-        "Local 244, CALLE ILLAPEL N#10, LOS LAGOS, PUERTO MONTT",
-        "Local 2032, PLAZA YUNGAY 609, LOS LAGOS, OSORNO"
       ]
     },
     {
@@ -298,57 +210,6 @@
         "Local 144 - 146, AV EDO FREI MONTALVA 1110, MAGALLANES, PUNTA ARENAS",
         "CALLE 21 DE MAYO # 419, AYSEN, COYHAIQUE",
         "Local 115, CALLE SAN FRANCISCO N#666, LOS LAGOS, PUERTO VARAS"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "BURTON",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Domingo"
-      ],
-      "dia_texto": "domingo",
-      "canal": "Online",
-      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. domingo en burton.cl",
-        "Genera tu código e ingrésalo como cupón en burton.cl",
-        "Tope de dto. $35.000",
-        "500 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en burton.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Crocs",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Domingo"
-      ],
-      "dia_texto": "domingo",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. domingo en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "1.150 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "AV PRESIDENTE KENNEDY #9001, LOCAL 2012 ALTO LAS CONDES, Región Metropolitana, Las Condes",
-        "AV. LIBERTAD #1348, LOCAL 236 MARINA ARAUCO, Región de Valparaíso, Viña del Mar"
       ]
     },
     {
@@ -674,26 +535,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Aguas del Monte Hotel & Spa",
-      "categoria": "Entretención y Deportes",
-      "descuento": "Hasta 50% dto.",
-      "dia": [],
-      "dia_texto": "En tus compras",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Aguas del Monte Hotel & Spa , ofrece espacios de desconexión rodeados de naturaleza a tan sólo 25 minutos de Concepción.",
-        "Somos un lugar que te permitirá desconectarte, relajarte y disfrutar; en espacios de tranquilidad y armonía creados pensando en ti.",
-        "Obtén 20% de descuento en en la lista de masajes & terapias del Spa, todos los días .",
-        "Obtén 50% de descuento en Ticket \"Day Use\" adultos todos los días domingos .",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Km 7.5 camino a Rafael, Tomé, Región del Biobío, Concepción"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Be-electric",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -730,25 +571,6 @@
       "sucursales": [
         "Vicente Pérez Rosales #1071, Región de Los Lagos, Puerto Varas, Teléfono: 65 2233441"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Caktus",
-      "categoria": "Sustentable",
-      "descuento": "25% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Caktus es una marca chilena, que trabaja con artesanos locales, sus productos están hechos a mano y utilizan el cuero de cactus para su confección. El cuero de cactus es un cuero ecológico, vegano, de origen vegetal, que a diferencia de los cueros naturales o sintéticos , no hay maltrato animal, tiene un consumo casi cero de agua, no hay utilización de químicos tóxicos ni derivados del petróleo para su confección.",
-        "Obtén 25% dto en caktus.cl ingresando cupón de descuento Caktusbch al momento de finalizar compra.",
-        "Beneficio no aplica para el valor del despacho del producto.",
-        "Descuento no es acumulable a otras promociones."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -850,26 +672,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Dropit",
-      "categoria": "Sustentable",
-      "descuento": "20% dto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compras",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Dropit reinventa los productos de limpieza del hogar, transformándolos en una simple pastilla, así es como luchamos contra los plásticos de un solo uso. Dropit el único producto que limpia nuestras casas, montañas y costas.",
-        "20% dto en compras sobre $12.990 en dropit.cl todos los días",
-        "Obtén tu descuento ingresando el código SOYDELCHILE al finalizar la compra.",
-        "No acumulable con otras promociones.",
-        "Instagram: @dropit.cl | Facebook: @dropitchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "EnelX",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -936,32 +738,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Guiño Óptica",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta 30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Óptica Guiño es una óptica de alta tecnología y automatización en cristales biométricos, cuentan con un equipo profesional de asesores que te ayuda a elegir el armazón ideal. \"Guiño óptica, todos los estilos para todas las edades\".",
-        "30% dto. en cristales multifocales.",
-        "25% dto. en lentes monofocales de laboratorio y en lentes de sol.",
-        "Descuento aplicable en armazones y cristales.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "BARROS ARANA 514, BIO-BIO, CONCEPCION",
-        "COLO COLO 451, BIO-BIO, LOS ANGELES",
-        "OHIGGINS 680 local 18, BIO-BIO, CONCEPCION"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Happy Box Pizza",
       "categoria": "Sabores",
       "descuento": "40% dto.",
@@ -1014,28 +790,6 @@
       "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
       "condiciones": [
         "Homein es la nueva forma de renovar tu nuevo o actual hogar a través de +60 marcas asociadas junto a la asesoría de arquitectos expertos, ofreciendo soluciones centralizadas, rápidas y adaptadas a tus necesidades y presupuesto junto a las mejores alternativas de financiamiento. Para una compra referencial de $10.000.000 en 24 cuotas. CAE 0,77% Costo Total $1.008.000 Valor cuota: $416.667"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Knog",
-      "categoria": "Entretención y Deportes",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Knog es reconocida mundialmente por sus luces para bicicleta de alta tecnología LED y recarga USB. Encontrarás el modelo indicado según tus necesidades.",
-        "20% dto todos los días.",
-        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta cómo código de descuento.",
-        "No acumulable con otros descuentos y/o promociones.",
-        "Descuento no aplica en valor de despacho.",
-        "Revisa cobertura en knog.cl",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
     },
@@ -1151,25 +905,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "NANOLIFE",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compras",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Nanolife es una innovadora empresa chilena en el ámbito de la limpieza del hogar, destacando por el uso de nanotecnología desarrollada en Chile. Sus productos incluyen Limpiapisos Desinfectante, Antigrasa, Limpiador Multiusos Desinfectante y Limpiavidrios. Todos los productos Nanolife utilizan nanocápsulas derivadas del aceite de cáscara de naranja para penetrar y eliminar manchas difíciles. Comprometidos con la sostenibilidad, sus productos son elaborados con ingredientes naturales y se enfocan en minimizar el impacto medioambiental desde la producción hasta la biodegradabilidad, sin por ello reducir su poder de limpieza. Además, Nanolife promueve la reducción del uso de plásticos de un solo uso, ofreciendo sus productos en formato de NanoRecargas diluibles, lo que permite no volver a comprar botellas plásticas, traspasando el ahorro en costo a los clientes, alineándose con su filosofía de cuidado ambiental y eficiencia en la limpieza.",
-        "Obtén tu descuento ingresa los 6 primeros dígitos de tu Tarjeta cómo código de dcto. al momento de finalizar la compra en deysananolife.com",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Nevada Novias",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -1230,50 +965,6 @@
       ],
       "sucursales": [
         "Av. Manuel Montt #1007, Región Metropolitana, Providencia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Pitísimas",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "¿No encuentras el match perfecto entre la salud visual y el estilo que quieres llevar? Somos Lentes Pitísimas, óptica online, combinamos perfectamente el diseño y la funcionalidad de nuestros lentes ópticos y de sol para que le den a tu personalidad, el espacio para expresarse por sí misma, tal como tú eres o quieres ser.",
-        "20% dto en todos los lentes ópticos (Marcos + Cristales), lentes de sol y sol óptico.",
-        "Despacho GRATIS por compras desde $74.990 a todo Chile, pagando con las tarjetas de Banco.",
-        "Obtén descuento ingresando los 6 primeros dígitos de tu tarjeta del Banco al momento de finalizar compra en pitisimas.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "PLANT ME",
-      "categoria": "Sustentable",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Plant Me, el primer Garden Delivery de Chile. Encontrarás plantas, maceteros y accesorios de jardinería para darle vida a tus espacios. Te ayudamos con la elección de tu planta y te asesoraremos en su cuidado.",
-        "20% dto. los martes en compra presencial y en plantme.cl",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en Plantme.cl",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Francisco de Riveros 4375, RM, Vitacura"
       ]
     },
     {
@@ -1646,28 +1337,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "PALIKOS",
-      "categoria": "Entretención y Deportes",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Nuestro objetivo principal es satisfacer las necesidades de nuestros clientes, creando una comunidad sólida y fiel en el ámbito deportivo y de la nutrición. Ofrecemos productos y servicios de alta calidad para ayudarles a alcanzar sus metas de rendimiento y bienestar.",
-        "Obtén tu descuento ingresando el código bancodechile como cupón de descuento al momento de finalizar la compra en palikostienda.com",
-        "Solicita tu descuento en tus compras presenciales al momento de pagar con tus tarjetas del Banco.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": [
-        "Von Schroeders #273 local 6, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Divertimento Chileno",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -1790,78 +1459,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "iO",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "20% dto. Todos los días en compra presencial y online.",
-        "Para compra online obtén tu descuento ingresando el código IOBCH como cupón de descuento al finalizar compa en el sitio iochile.cl",
-        "Obtén tu descuento de manera presencial al momento de pagar.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Av. José Pedro Alessandri 1098, RM, ÑUÑOA",
-        "Av. Pdte. Kennedy Lateral 9001, RM, LAS CONDES",
-        "Av. Andrés Bello 2425, RM, PROVIDENCIA",
-        "Av. Vicuña Mackenna Ote. 6100, RM, LA FLORIDA",
-        "Av. Américo Vespucio 399, RM, MAIPU",
-        "Av. Larraín 5862, RM, LA REINA",
-        "Av. Balmaceda 2355,, ANTOFAGASTA, ANTOFAGASTA",
-        "Alberto Solari 1400, COQUIMBO, LA SERENA",
-        "Av. Circunvalación Ote. 1055, Maule, TALCA",
-        "Barros Arana 1068, BIO-BIO, CONCEPCION",
-        "Av. Pdte. Jorge Alessandri Rodriguez, BIO-BIO, TALCAHUANO",
-        "El Roble N 770, Ñuble, CHILLAN",
-        "Av. Héroes de la Concepción 2555, TARAPACA, IQUIQUE",
-        "Av. Alemania 671, ARAUCANIA, TEMUCO",
-        "Arauco 561, Valdivia, LOS RIOS, VALDIVIA",
-        "Av. Libertad 1348, Valparaiso, VIÑA DEL MAR",
-        "Av. Padre Hurtado Sur 875, RM, LAS CONDES",
-        "Huérfanos 830, RM, SANTIAGO",
-        "Illapel 10, LOS LAGOS, PUERTO MONTT"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Ma Griffe",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compras",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Ma Griffe es una marca de vestuario femenino para mujeres que valoran la elegancia y la sofisticación en su estilo personal. Nos enfocamos en entregar prendas de alta calidad, con cortes y diseños que realzan la figura de la mujer, utilizando tejidos y materiales que brindan comodidad y durabilidad. Nuestros estándares de estilo, calidad y comodidad te permitirán lucir con confianza y distinción en cualquier ocasión.",
-        "Obtén tu descuento ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento al momento de finalizar la compra en magriffe.cl",
-        "Para compras presencial solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho.",
-        "Beneficio es válido solo para personas naturales."
-      ],
-      "sucursales": [
-        "Mall Los Dominicos, Local C-1049, Región Metropolitana, Las Condes",
-        "Mall Alto Las Condes, local 2147, Región Metropolitana, Las Condes",
-        "Mall Plaza Egaña, Local A-1060, Región Metropolitana, La Reina",
-        "Mall Open Kennedy, Av. Kennedy 5601 Local L1-04, Región Metropolitana, Las Condes",
-        "Agustinas #966, Región Metropolitana, Santiago",
-        "Mall Vivo Panorámico, Av. Nueva Providencia #2155 Local 213, Región Metropolitana, Providencia",
-        "Mall Marina Arauco, Local 163, Región de Valparaíso, Viña del Mar",
-        "Mall Plaza Maule, Av. Circunvalación Oriente #1055 local 1143-1144, Región del Maule, Talca",
-        "Mall Arauco Chillán, local 324 A, Región de Ñuble, Chillán",
-        "Mall Plaza el Trébol, Local F 108, Región del Biobío, Talcahuano",
-        "Mall Plaza Los Ríos, Local 279, Región de los Ríos, Valdivia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "MAXÓ",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -1879,122 +1476,6 @@
         "No acumulable con otras promociones."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bsoul",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "viernes",
-      "canal": "Online",
-      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. viernes en bsoul.com",
-        "Genera tu código e ingrésalo como cupón en bsoul.com",
-        "Tope de dto. $35.000",
-        "2.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en bsoul.com",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "sábado",
-      "canal": "Online",
-      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. sábado en azaleia.cl",
-        "Genera tu código e ingrésalo como cupón en azaleia.cl",
-        "Tope de dto. $35.000",
-        "1.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en azaleia.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "sábado",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. sábado en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "900 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "LAUTARO 1320, ARAUCANIA, TEMUCO",
-        "Local A-1069 / A-1073, CALLE MAIPU Nro 0110, ATACAMA, COPIAPO",
-        "Local C 241 - 245, ALBERTO SOLARI # 1400, COQUIMBO, LA SERENA",
-        "Local 19, 13 NORTE 871, Valparaiso, VIÑA DEL MAR",
-        "Local 1044, AV. KENNEDY 9001, RM, SANTIAGO",
-        "Local 1092, AV LA DEHESA 1445, RM, SANTIAGO",
-        "Local 283-284, VICUNA MACKENNA 7110, RM, SANTIAGO",
-        "Local 1045, AV.VICU?A MACKENNA #6100, RM, SANTIAGO",
-        "Local 210, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
-        "Local A 106 - 110, AV AMERICO VESPUCIO # 1501, RM, SANTIAGO",
-        "Local 204, CALLE SERRANO N#395, RM, MELIPILLA",
-        "Local 1082, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
-        "Local 116-118-120, SARGENTO CUEVAS #483, OHIGGINS, RANCAGUA",
-        "Local 2180, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
-        "Local 118, AV CIRCUNVALACION ORIENTE N1055, MAULE, TALCA",
-        "Local 54, AV BERNARDO OHIGGINS N201, MAULE, CURICO",
-        "Local 1007, AV. ALEMANIA 0671, ARAUCANIA, TEMUCO",
-        "Local N2084, PLAZA YUNGAY N609, LOS LAGOS, OSORNO",
-        "Local C213 217 221 225, AV. AMERICO VESPUCIO N1501, RM, SANTIAGO"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "La Fortaleza",
-      "categoria": "Entretención y Deportes",
-      "descuento": "Hasta 15% dto.",
-      "dia": [
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "martes y miércoles",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "La Fortaleza es un espacio pensado para personas que creen que el juego es una oportunidad de compartir, de aprender y pensar. Para ello ofrecemos una amplia variedad de juegos de mesa, cartas, puzzles y miniaturas de última generación que incluyen diversas temáticas, así como un espacio confortable para que nuestros visitantes se diviertan.",
-        "Solicita 15% dto. al momento de pagar con tus tarjetas del Banco en tus compras presenciales todos los martes y miércoles.",
-        "Obtén 10% de descuento al en fortalezapuq.cl ingresando FORTALEZABCH como cupón de descuento.",
-        "Descuento no es acumulable con otras promociones y no aplica para el valor del despacho."
-      ],
-      "sucursales": [
-        "Balmaceda #441, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
-        "Av Bulnes #02195 Zona Franca, Módulo central local 2227-230, Región de Magallanes y de la Antártica Chilena, Punta Arenas"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -2220,26 +1701,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Maria La Biyux",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "15% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Maria La Biyux / Joya de Innovación Social. Marca de Diseño y Joyería textil elaborado por mujeres privadas de libertad en Chile. Impacta y Empodera.",
-        "15% dto. descuento válido en el valor del producto, el valor del envío o despacho se mantiene según las tarifas de los curies.",
-        "Ingresa el código BANCODECHILE como código de dcto.",
-        "No acumulable con otras promociones.",
-        "Instagram: @marialabiyux"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Travel SKY Plus",
       "categoria": "Viajes",
       "descuento": null,
@@ -2346,54 +1807,6 @@
       ],
       "sucursales": [
         "Eduardo de la Barra 435, Coquimbo, La Serena"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Trayecto Editorial",
-      "categoria": "Entretención y Deportes",
-      "descuento": "30% dto",
-      "dia": [
-        "Lunes",
-        "Martes"
-      ],
-      "dia_texto": "lunes y martes",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Somos una de las editoriales con mayor crecimiento de los últimos años. Contamos con +400 libros publicados, +120 mil libros vendidos, presencia en +300 librerías y +200 autores.",
-        "Obtén tu descuento ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento al momento de finalizar la compra en trayecto.cl",
-        "Beneficio valido los días lunes y martes.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Lipka",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "martes",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Lipka creemos que un aroma puede cambiarlo todo: puede traer recuerdos, despertar emociones y transformar un espacio en un refugio. Desde Chile, seleccionamos con amor cada uno de nuestros productos para llenar tu hogar, oficina o rincón favorito con fragancias que inspiran bienestar y armonía. Además, somos representantes de la refinada cosmética francesa, trayendo a tu piel lo mejor del mundo natural con jabones de Marsella tradicionales, cremas delicadas y colonias atemporales. Cada esencia y textura que encuentras en Lipka ha sido elegida para ayudarte a vivir momentos más plenos, más tuyos. Porque perfumar no es solo decorar, es regalarte pausas, memorias y belleza cotidiana.",
-        "25% dto. martes en compra presencial y online.",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Ingresa LIPKABCH como cupón de descuento en www.lipka.cl",
-        "Descuento no acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Centro comercial Apumanque local 446, piso 2, Región Metropolitana, Las Condes",
-        "Mercado urbano Tobalaba local (MUT) S-302, piso -3, Región Metropolitana, Providencia",
-        "Mall Centro Concepción local L2/13, piso 2, Región del Biobío, Concepción",
-        "Centro comercial Open Kennedy local 2-24, piso 2, Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -2906,36 +2319,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "ZOO YORK",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto.",
-      "dia": [
-        "Lunes"
-      ],
-      "dia_texto": "lunes en compra",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Zoo york, estilo skater neoyorquino llevado a prendas de alta calidad orientadas al mundo juvenil. Fundada en 1993 por los patinadores Rodney Smith, Eli Morgan Gessner y Adam Schatz en Nueva York.",
-        "30% dto. lunes en compra presencial.",
-        "Tope de dto. $70.000.",
-        "Beneficio excluye Box, calzado y nueva colección.",
-        "Beneficio no aplica para compras con factura, en cambios, no es válido para compras mayoristas.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Mall Plaza Vespucio, Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
-        "Mall Plaza Oeste, Av. Américo Vespucio #1501, Región Metropolitana, Cerrillos",
-        "Mall Plaza Norte, Av. Américo Vespucio #1737, Región Metropolitana, Huechuraba",
-        "Mall Arauco Maipú, Av. Américo Vespucio #399, Región Metropolitana, Maipú",
-        "Mall Florida Center, Av. Vicuña Mackenna #6100, Región Metropolitana, La Florida",
-        "Mall Costanera Center, Av. Andrés Bello #2425, Región Metropolitana, Providencia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "SNOW FORCE",
       "categoria": "Retail y Otras Marcas",
       "descuento": "25% dto adicional.",
@@ -3197,61 +2580,6 @@
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Revesderecho",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles",
-        "Sábado"
-      ],
-      "dia_texto": "miércoles y sábado",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Revesderecho descubre cientos de hilados, texturas, colores y tus accesorios favoritos para Tejido, Bordado y tus manualidades en un solo lugar.",
-        "20% dto. miércoles en compra presencial y online, sábado solo online.",
-        "Solicita tu descuento al momento de pagar con tus Tarjetas del Banco.",
-        "Para compras online ingresa los 6 primeros dígitos de tus tarjetas en revesderecho.com",
-        "Tope del dto. $120.000.",
-        "Descuento no es acumulable a otros descuentos y/o promociones.",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en revesderecho.com",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "AV. PDTE KENNEDY LATERAL #9001, NIVEL 3 MALL ALTO LAS CONDES LOCAL 314, Región Metropolitana, LAS CONDES",
-        "AV. BALMACEDA #2355, NIVEL 2 MALL PLAZA ANTOFAGASTA LOCAL 241, Región de Antofagasta, ANTOFAGASTA",
-        "JORGE ALESSANDRI RODRIGUEZ #3177, BOULEVARD MALL PLAZA EL TRÉBOL LOCAL 140 141 144, Región del Biobío, Talcahuano",
-        "AV. PADRE HURTADO SUR #875, NIVEL 0 MALL PLAZA LOS DOMINICOS LOCAL 1008-A, Región Metropolitana, LAS CONDES",
-        "AV. VICUÑA MACKENNA ORIENTE #6100, NIVEL 2 MALL FLORIDA CENTER LOCAL 2088, Región Metropolitana, LA FLORIDA",
-        "AV. AMÉRICO VESPUCIO #399, PISO 2 MALL ARAUCO MAIPU, LOCAL 387, Región Metropolitana, MAIPÚ",
-        "AV PRESIDENTE KENNEDY #5413, NIVEL 3 PARQUE ARAUCO LOCAL 564, Región Metropolitana, LAS CONDES",
-        "AV. LARRAIN #5862, NIVEL 0 MALL PLAZA EGAÑA LOCAL S1004, Región Metropolitana, ÑUÑOA",
-        "AV. LA DEHESA #1445, PISO 2 MALL PORTAL LA DEHESA LOCAL 2073, Región Metropolitana, LO BARNECHEA",
-        "AVENIDA RICARDO LYON #222, LOCAL 5, Región Metropolitana, PROVIDENCIA",
-        "AV. JUAN SOLER MANFREDINI #31, LOCAL #Z1, Región de Los Lagos, PUERTO MONTT",
-        "SAN FRANCISCO #666, MALL PASEO PUERTO VARAS LOCAL 208, Región de Los Lagos, PUERTO VARAS",
-        "ALBERTO SOLARI #1400, NIVEL 2 MALL PLAZA LA SERENA LOCAL D214, Región de Coquimbo, LA SERENA",
-        "AV. ALEMANIA #0671, LOCAL 2022, Región de la Araucanía, TEMUCO",
-        "14 NORTE #976, NIVEL 3 MALL MARINA ORIENTE LOCAL 322, Región de Valparaíso, VIÑA DEL MAR",
-        "AV. LIBERTADOR BERNARDO OHIGGINS #201, LOCAL 67, Región del Maule, CURICÓ",
-        "Mall Costanera center, Andres Bello #2425 local 164, Región Metropolitana, Providencia",
-        "Portal Rancagua, Avenida Presidente Eduardo Frei #750 local 1089, Región del Libertador Bernardo OHiggins, Rancagua",
-        "Portal Ñuñoa, Av. José Pedro Alessandri #1166 local 3028, Región Metropolitana, Ñuñoa",
-        "Av. El Llano Subercaseaux #3519, local 2010, Región Metropolitana, San Miguel",
-        "Arauco #561, Local 249 segundo piso Mall Plaza de los rios, Región de los Ríos, Valdivia",
-        "Calle Valdivia #440, Mall Plaza Los Angeles Piso 2, Región del Biobío, Los Angeles",
-        "Portal El Belloto, local 1085 Freire 2414 El Belloto, Región de Valparaíso, Quilpué",
-        "Portal Osorno local 2074, Plaza Yungay #609, Región de Los Lagos, Osorno",
-        "Av. Circunvalación Oriente #1055, Local 1141 - 1142 Primer nivel, Región del Maule, Talca",
-        "Av. El Roble #770, Local 022 Nivel 0, Región de Ñuble, Chillan",
-        "Américo Vespucio Norte #1737, Local 1028-1032 Primer nivel, Región Metropolitana, Vitacura",
-        "Américo Vespucio Norte #1501, Local D-246-242-238 Segundo Nivel, Región Metropolitana, Vitacura",
-        "Américo Vespucio #3300 Local 1026, Región Metropolitana, Peñalolén"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -3780,57 +3108,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Odontología Avanzada Sonríe",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta 25% dto.",
-      "dia": [],
-      "dia_texto": "en Odontología Avanzada Sonríe",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Hasta 25% en Odontología Avanzada Sonríe.",
-        "25% de dto. en instalación de Brakets.",
-        "20% Descuento todos los martes en Higiene Dental.",
-        "10% dto. en todas las prestaciones de Odontología General.",
-        "Evaluación dental gratuita.",
-        "Implante Dental y Corona de Circonio $550.000 todo incluido.",
-        "No acumulable con otras promociones.",
-        "Solicita tu descuento al momento de pagar con tus tarjetas del Banco."
-      ],
-      "sucursales": [
-        "of. 305 3er piso, Amunategui #489, Región de Coquimbo, La Serena, teléfono +56944263120",
-        "2do Piso, Balmaceda #3039, Región de Coquimbo, Coquimbo, teléfono +56974397785",
-        "local 11 2do piso, Av Videla #348, Región de Coquimbo, Coquimbo, teléfono +56977884353",
-        "local 2140 of. 5, Aldunate #1459, Región de Coquimbo, Ovalle, teléfono +56985298227",
-        "Of.5, Centro Aldunate #1459, Región de Coquimbo, Coquimbo",
-        "oficina 204, Av. Providencia #1208, Región Metropolitana, Providencia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Freshwater",
-      "categoria": "Sustentable",
-      "descuento": "20% dto.",
-      "dia": [],
-      "dia_texto": "en modelo URBAN",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Genera tu propia agua 100% purificada y sustentable. Dispensador con tecnología inteligente que genera agua purificada a partir del aire. El agua que se genera es una fuente alternativa y sustentable de agua segura y de alta calidad para consumo humano. Contribuye a mitigar enfermedades y aminorar los efectos del cambio climático. Con tú compra estarás aportando en la implementación de nuevos Puntos de Agua Sustentable en comunidades vulnerables.",
-        "Obtén un 20% de descuento en el modelo URBAN",
-        "La compra se realiza previa reserva, siguiendo los siguientes pasos:",
-        "Solicitar tu compra escribiendo a administracion@freshwatersolutions.org o al WhatsApp +569 85892964 (solo enviar mensaje).",
-        "Indica modelo URBAN, tu rut, nombre completo, teléfono y email de contacto, además del código de descuento BCHURBAN.",
-        "En un plazo de 24 horas hábiles aprox..te contactará un ejecutivo de FreshWater para coordinar el pago y la entrega del producto.",
-        "Conoce más del producto aquí https://freshwatersolutions.org/urban-convenio-banco-de-chile/",
-        "No acumulable con otras promociones y/o descuentos vigentes.",
-        "Descuento no aplica en costos de envío.",
-        "Los envíos son solo a nivel nacional, a través de Courier, sujeto a factibilidad de la localización geográfica. Estos son de cargo al cliente, cuyo valor será informado al momento del despacho."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "MUEBLES EL CIPRÉS",
       "categoria": "Retail y Otras Marcas",
       "descuento": "Hasta 20% dto.",
@@ -4301,31 +3578,6 @@
       ],
       "sucursales": [
         "Av. Vitacura 2727, Región Metropolitana, Las Condes, Teléfono +56 933733247"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Psiquis Bar",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes",
-        "Miércoles",
-        "Jueves",
-        "Viernes",
-        "Sábado"
-      ],
-      "dia_texto": "martes a sábado",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "PSIQUIS un Bar Ubicado en Viña del Mar, con propuesta temática similar a un Hospital Psiquiátrico Antiguo, que posee toda una decoración adecuada a ese ámbito, comprendiendo una oferta de coctelería y comida distinta a lo convencional. Posee cuatro baños tematizados distintos, uno para personas en situación de discapacidad, menú en Braille, además el lugar cuenta con salones ambientados de manera diferente, con varias terrazas. Psiquis está ubicado a pasos de los mejores PUB y lugares para bailar de Viña del Mar , Playas y Hoteles “UN BAR 4 CRAZY PEOPLE” un lugar fuera de lo común…",
-        "20% dto. martes a sábado pagando con tus tarjetas del Chile.",
-        "No acumulable con otras ofertas, menú y/o promociones.",
-        "Tope de Descuento $ 50.000 por Mesa."
-      ],
-      "sucursales": [
-        "5 y 1/2 poniente 277, Región Valparaíso, Viña del Mar"
       ]
     },
     {
@@ -5247,28 +4499,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Top Spin",
-      "categoria": "Entretención y Deportes",
-      "descuento": "20% dto. adicional",
-      "dia": [
-        "Martes",
-        "Jueves"
-      ],
-      "dia_texto": "martes y jueves en compras",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "¡Somos Top Spin! Una marca que busca lograr cercanía con la gente a través de la entretención, los juegos y el deporte. Creemos que mezclar hobbies con pasar un buen rato junto familiares o amigos es algo que no debemos perder nunca. Desde la entretención del Fútbol, los desafíos técnicos del Básquetbol, la habilidad del Ping Pong, los skills del Skate y mucho mucho más. En Top Spin encuentra como disfrutar de la vida junto al deporte y movimiento.",
-        "20% dto adicional los martes y jueves en tspin.cl tspin.cl",
-        "Obtén descuento ingresando TOPSPINBCH como cupón de descuento al momento de finalizar compra.",
-        "Tope de descuento $50.000",
-        "Beneficio no acumulable sobre campañas Cyber ni Black days ni otros cupones.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Lebol Restobar",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -5783,30 +5013,6 @@
       ],
       "sucursales": [
         "Loteo Mirador, parcela 53, Región de los Lagos, Puerto Varas"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Zona Verde",
-      "categoria": "Sustentable",
-      "descuento": "Hasta 20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Empresa liderada por mujeres, conectada con la conciencia social, la vida saludable y con dejar un mundo mejor al que recibimos. 4 años de existencia, entregando educación ambiental, asesorías. coaching ecológico y productos amigables con el planeta y contigo mismo.",
-        "Obtén 20% dto. ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en zonaverdespa.cl.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho del producto.",
-        "10% de descuento.",
-        "Solicitando el descuento al momento de la compra al pagar con tu Tarjeta.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Av Condell 1368, RM, Providencia"
       ]
     },
     {
@@ -7375,30 +6581,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Restaurante Aquí Jaime",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "lunes a jueves",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 30 de abril de 2027.",
-      "condiciones": [
-        "Ubicado en el corazón costero de Concón, Aquí Jaime ofrece una experiencia que combina tradición y frescura. Este restaurante, conocido por sus deliciosos platos de pescados y mariscos, se ha convertido en un destino favorito tanto para familias como para quienes desean una salida romántica con una vista inmejorable. La atención se distingue por su calidez y dedicación, logrando que cada visita sea memorable. Desde el momento en que entras, el equipo de Aquí Jaime te hace sentir bienvenido, permitiéndote disfrutar de un ambiente relajado pero sofisticado. Además, la carta ofrece opciones variadas que incorporan lo mejor de la cocina marina y algunas sorpresas que encantan a cualquier paladar. Para los amantes de los postres, el cierre dulce de la experiencia es otro de sus puntos fuertes. Sin duda, Aquí Jaime es un lugar perfecto para celebrar ocasiones especiales, disfrutar de una buena comida y deleitarse con la vista del océano.",
-        "20% dto. lunes a jueves pagando con tus Tarjetas del Chile.",
-        "No acumulable con otras promociones, menú ni happy hour.",
-        "No válido en días feriados ni festivos."
-      ],
-      "sucursales": [
-        "Avenida Borgoño #21303, Región de Valparaíso, Concón"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Tanaka Vitacura Dólares-Premio",
       "categoria": "Dólares-Premio",
       "descuento": null,
@@ -8381,33 +7563,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Totto",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "30% dto. todos los días en compra presencial y online en cl.totto.com",
-        "Para compra online ingresa los 6 primeros digitos de tu Tarjeta como código de dcto.",
-        "Para compra presencial solicita tu dcto. al momento de pagar",
-        "No válido en mochilas con ruedas y maletas.",
-        "Descuento no acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "La fábrica, Av. Carlos Valdovinos #200, Región Metropolitana, San Joaquín",
-        "Mall plaza vespucio, Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
-        "Mall plaza oeste, Av. Américo Vespucio #1501, Región Metropolitana, Huechuraba",
-        "Midmall, Camino a Melipilla #15.600, Región Metropolitana, Maipú",
-        "Mall easton, Av.Presidente Eduardo Frei Montalva #9709, Región Metropolitana, Quilicura",
-        "Los domínicos, Av. Padre Hurtado Sur #875, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Centro Odontológico Dr. Alvaro Peña Páez",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta 35% dto.",
@@ -8571,35 +7726,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Wfitness",
-      "categoria": "Entretención y Deportes",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Wfitness es una cadena chilena de academias fitness con equipos Panatta de alto nivel, enfocada en brindar entrenamiento libre, clases dirigidas y asesoría personalizada para todo tipo de público.",
-        "El plan contempla 30 días de suspensión o congelamiento sin costo.",
-        "El plan contempla 10 días de suspensión o congelamiento sin costo.",
-        "Requiere un pago mínimo de 3 meses. A partir del cuarto mes, el cobro será automático hasta que se realice la cancelación.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile.",
-        "Para cancelar plan anual o mensual, se debe avisar con un mínimo de 30 días de anticipación. De no cumplirse este plazo, se aplicará una cláusula de salida con un cobro de $30.000"
-      ],
-      "sucursales": [
-        "Av. El Rodeo #12850, Región Metropolitana, Lo Barnechea",
-        "Av. San José de Maipo #06355, Local A2, Región Metropolitana, Puente Alto",
-        "Camino El Alba #12620, San Carlos de Apoquindo, Región Metropolitana, Las Condes",
-        "San Ignacio #1624, Región Metropolitana, Padre Hurtado",
-        "Los Carrera #4723, Región de Atacama, Copiapó"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Hush Puppies Kids",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dto.",
@@ -8633,31 +7759,6 @@
         "BULNES Nro472, ARAUCANIA, TEMUCO",
         "AV. ALEMANIA 0671 L1034, ARAUCANIA, TEMUCO"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Crocs",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Domingo"
-      ],
-      "dia_texto": "domingo",
-      "canal": "Online",
-      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. domingo en crocs.cl",
-        "Genera tu código e ingrésalo como cupón en crocs.cl",
-        "Tope de dto. $35.000",
-        "3.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en crocs.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -8706,31 +7807,6 @@
         "Revisa cobertura de despacho en zapatos.cl",
         "Descuento no aplica para compras con facturas y en cambios.",
         "Excluye las marcas Vans, Norseg y gift cards.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Jansport",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "viernes",
-      "canal": "Online",
-      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. viernes en jansport.cl",
-        "Genera tu código e ingrésalo como cupón en jansport.cl",
-        "Tope de dto. $35.000",
-        "500 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en jansport.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
@@ -10923,27 +9999,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Viña Clos de Luz",
-      "categoria": "Sabores",
-      "descuento": "30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra y tours degustación",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Elegancia inigualable procedente de viñedos históricos. Vinos puros, de mínima intervención, captando la esencia del Carmenere de la zona de Almahue. Vinos premiados mundialmente.",
-        "Obtén tu descuento ingresando el código BANCHILE30 como cupón de descuento al momento de finalizar la compra en www.tienda.closdeluz.com",
-        "No acumulable con otras promociones y Cyber.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": [
-        "H-82, Región de OHiggins, Pichidegua"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Viña La Rosa",
       "categoria": "Sabores",
       "descuento": "40% dto.",
@@ -11126,26 +10181,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Geomar",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Llevamos a tu mesa Productos del mar listos para servir, seleccionados y producidos con la más alta calidad, de manera sustentable y amigable con el medio ambiente.",
-        "20% dto. en geomar.cl",
-        "Obtén tu dcto ingresando los 6 primeros dígitos de tu tarjeta como código de dcto.",
-        "No aplica descuentos sobre descuentos y/o promociones.",
-        "Descuento no aplica en el despacho de la compra."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "MARDELI",
       "categoria": "Sabores",
       "descuento": "20% dto",
@@ -11191,28 +10226,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Green Glass",
-      "categoria": "Sustentable",
-      "descuento": "15% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Hacemos los mejores vasos del mundo a partir de botellas de vidrio reciclado, aportamos a fundaciones y queremos que cada vaso del mundo sea de Green Glass.",
-        "15% dto. todos los días en compra online",
-        "Obtén tu descuento ingresando BCHGREENGLASS como código de dto.",
-        "Descuento no aplica para valor del despacho.",
-        "No acumulable con otras promociones.",
-        "Revisa cobertura de despacho en greenglass.cl",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Rauka",
       "categoria": "Retail y Otras Marcas",
       "descuento": "15% dto adicional.",
@@ -11234,37 +10247,6 @@
       ],
       "sucursales": [
         "Lo Matta #1647, Región Metropolitana, Vitacura"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Varvacoa",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "Hasta 20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Varvacoa es una empresa chilena que se especializa en la fabricación de parrillas premium a medida, ofreciendo una amplia gama de productos, desde parrillas de quincho clásicas hasta modelos portátiles y de camping. Sus parrillas destacan por la alta calidad de los materiales, especialmente el acero inoxidable, y un diseño que combina funcionalidad y durabilidad. Además, Varvacoa proporciona un servicio personalizado, asegurándose de que cada cliente obtenga una parrilla adaptada a sus necesidades específicas.",
-        "Compras presenciales:",
-        "20% de descuento en categoría Stove.",
-        "10% de descuento en equipamientos quincho estándar.",
-        "10% de descuento en Kit Modulares.",
-        "7% de descuento en Parrillas a Carbón.",
-        "7% de descuento en Parrillas a gas.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho.",
-        "Para obtener beneficio en sucursales, solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
-        "Comprar online:",
-        "12% dcto. en todo el sitio.",
-        "Descuento no aplica al valor del despacho.",
-        "Para obtener beneficio en varvacoa.cl ingresa los seis primeros dígitos de tus tarjetas del banco como cupón de descuento al finalizar compra."
-      ],
-      "sucursales": [
-        "Parque Arauco, Local 339A (Piso 3, Saliendo de Falabella), Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -12651,27 +11633,6 @@
       ],
       "sucursales": [
         "Andrés Bello #841, oficina 402, Región de La Araucanía, Temuco"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "CONSERBAR",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles",
-        "Sábado"
-      ],
-      "dia_texto": "miércoles y sábado",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
-      "condiciones": [
-        "ConserBar, es un resto-bar de cocteleria y cocina de autor que pone en valor el producto nacional, el cuidado por la materia prima, la identidad de Barrio Italia y la memoria colectiva. Con un poco más de 4 años de vida, ConserBar se posiciona dentro del circuito, siendo reconocido por la prensa especializada como uno de los bares que debes conocer si eres amante de la coctelería de autor, clásica, y del momento.",
-        "20% de descuento los miércoles y sábado pagando con tus tarjetas del Chile.",
-        "No acumulable con otras ofertas, happy hour, menú y/o promociones."
-      ],
-      "sucursales": [
-        "Av Condell #1189, Región Metropolitana, Providencia, Teléfono: +569 6830 5467"
       ]
     },
     {
@@ -16103,27 +15064,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Laqu",
-      "categoria": "Mascotas",
-      "descuento": "20% dto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Ofrecemos productos naturales de higiene para mascotas, certificación 100% orgánicos, libres de polvo, químicos, perfumes o colorantes. Todos nuestros productos son compostables y cero residuos, elaborados a partir de algas marinas recuperadas lo que les otorga excelentes propiedades de absorción, durabilidad y abatimiento de olores.",
-        "20% dto. en Arenas y Sustratos Sanitarios para mascotas. 100% orgánicos y compostables en compra presencial y online.",
-        "Para compra online obtén tu descuento ingresando el código LAQUBANCODECHILE como código de dto.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Of. 1404, Las Condes 9460, Región Metropolitana, Las Condes, Horario de atención: Lunes a Viernes de 9:00 a 13:00 hrs."
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Casa Nativa",
       "categoria": "Sustentable",
       "descuento": "30% dto.",
@@ -16718,6 +15658,30 @@
         "No acumulable con otras ofertas, menú y/o promociones."
       ],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Restaurante Aquí Jaime",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "lunes a jueves",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de abril de 2027.",
+      "condiciones": [
+        "Ubicado en el corazón costero de Concón, Aquí Jaime ofrece una experiencia que combina tradición y frescura. Este restaurante, conocido por sus deliciosos platos de pescados y mariscos, se ha convertido en un destino favorito tanto para familias como para quienes desean una salida romántica con una vista inmejorable. La atención se distingue por su calidez y dedicación, logrando que cada visita sea memorable. Desde el momento en que entras, el equipo de Aquí Jaime te hace sentir bienvenido, permitiéndote disfrutar de un ambiente relajado pero sofisticado. Además, la carta ofrece opciones variadas que incorporan lo mejor de la cocina marina y algunas sorpresas que encantan a cualquier paladar. Para los amantes de los postres, el cierre dulce de la experiencia es otro de sus puntos fuertes. Sin duda, Aquí Jaime es un lugar perfecto para celebrar ocasiones especiales, disfrutar de una buena comida y deleitarse con la vista del océano.",
+        "20% dto. lunes a jueves pagando con tus Tarjetas del Chile.",
+        "No acumulable con otras promociones, menú ni happy hour.",
+        "Excluye feriados."
+      ],
+      "sucursales": [
+        "Avenida Borgoño #21303, Región de Valparaíso, Concón"
+      ]
     },
     {
       "banco": "Banco de Chile",
@@ -18829,26 +17793,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Clínica Soho",
-      "categoria": "Salud y Belleza",
-      "descuento": "30% dto.",
-      "dia": [],
-      "dia_texto": "en todos los tratamientos",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Descubre tu mejor versión en Clínica SOHO. Profesionales altamente capacitados en cuidados estéticos faciales, una atención personalizada pensando siempre en el bienestar del cliente y la comodidad de espacios especialmente habilitados para cada tratamiento, te asegurarán una experiencia única en tu visita a Clínica SOHO.",
-        "30% dto en todos los tratamientos.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Instagram @clinicasoho"
-      ],
-      "sucursales": [
-        "Av. Bosques de Montemar #30, oficina 814 Edificio Soho Montemar, Concón, Valparaíso, Teléfono +569 79163343"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "CIRCUS BARBER SHOP",
       "categoria": "Salud y Belleza",
       "descuento": "20% dto.",
@@ -18913,57 +17857,6 @@
       "sucursales": [
         "Alonso de Córdova #2361, Local 6, Región Metropolitana, Vitacura",
         "Presidente Riesco 6007 L5, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Asia Skincare",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "los miércoles",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Belleza limpia y honesta. Creemos en una piel resplandeciente, cuidada, con una luz y un brillo natural. ASIA busca crear fórmulas seguras y potentes que protejan, hidraten y revitalicen el rostro y cuerpo.",
-        "20% dto. todos los miércoles.",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa el código ASIABCH como código de descuento en asiaskincare.cl",
-        "Descuento no aplica en el costo de envío.",
-        "No aplica descuentos sobre descuentos y/o promociones.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Mall Casa Costanera, Galería Planta Baja Local 259B, Región Metropolitana, Vitacura"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "CLÍNICA ESTÉTICA BIEN - ÊTRE",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta 20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Clínica BIEN - ÊTRE es una clínica estética autorizada por el SEREMI de Salud que ofrece tratamientos de armonización facial y cosmetología. Entregamos atención de primera calidad en un espacio diseñado para el bienestar y comodidad de nuestros pacientes.",
-        "20% dto. en limpiezas faciales.",
-        "20% dto. en tratamientos de cosmetología “Brillo en 1 sesión”.",
-        "20% dto. en hilos revitalizantes PDO.",
-        "15% dto. en tratamientos con Ácido Hialurónico como relleno e hidratación de labios, rinomodelación, corrección del surco nasogeniano, relleno de ojeras, proyección de mentón.",
-        "15% dto. en Botox 1, 2 y 3 zonas.",
-        "10% dto. en Bioestimuladores de Colágeno como Sculptra, Radiesse y similares.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "APOQUINDO 6419, RM, LAS CONDES"
       ]
     },
     {
@@ -19069,25 +17962,6 @@
         "Embajador Doussinague #1772, Local B, Región Metropolitana, Vitacura",
         "Encomenderos #264, Local 2, Región Metropolitana, Las Condes"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "KEYPA",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Productos concentrados en ácido hialurónico, Sérum de rostro para pieles jóvenes y maduras, Contorno de ojos y labios, Crema facial reafirmante, Sérum despigmentante.",
-        "Obtén tu descuento ingresando el código KeypaBCH como cupón de descuento al momento de finalizar la compra en keypacosmeticos.cl",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -19208,6 +18082,30 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Asia Skincare",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "los miércoles",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Belleza limpia y honesta. Creemos en una piel resplandeciente, cuidada, con una luz y un brillo natural. ASIA busca crear fórmulas seguras y potentes que protejan, hidraten y revitalicen el rostro y cuerpo.",
+        "20% dto. todos los miércoles.",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Para compra online ingresa el código ASIABCH como código de descuento en asiaskincare.cl",
+        "Descuento no aplica en el costo de envío.",
+        "No aplica descuentos sobre descuentos y/o promociones.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Mall Casa Costanera, Galería Planta Baja Local 259B, Región Metropolitana, Vitacura"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Rolls Sushi & Nikkei",
       "categoria": "Sabores",
       "descuento": "40% dto.",
@@ -19255,6 +18153,33 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "CLÍNICA ESTÉTICA BIEN - ÊTRE",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Clínica BIEN - ÊTRE es una clínica estética autorizada por el SEREMI de Salud que ofrece tratamientos de armonización facial y cosmetología. Entregamos atención de primera calidad en un espacio diseñado para el bienestar y comodidad de nuestros pacientes.",
+        "20% dto. en limpiezas faciales.",
+        "20% dto. en tratamientos de cosmetología “Brillo en 1 sesión”.",
+        "20% dto. en hilos revitalizantes PDO.",
+        "15% dto. en tratamientos con Ácido Hialurónico como relleno e hidratación de labios, rinomodelación, corrección del surco nasogeniano, relleno de ojeras, proyección de mentón.",
+        "15% dto. en Botox 1, 2 y 3 zonas.",
+        "10% dto. en Bioestimuladores de Colágeno como Sculptra, Radiesse y similares.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "APOQUINDO 6419, RM, LAS CONDES"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "La Sociedad",
       "categoria": null,
       "descuento": "50% dto.",
@@ -19297,6 +18222,26 @@
       ],
       "sucursales": [
         "Av. del Mar #5200, La Serena, Coquimbo"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Clínica Soho",
+      "categoria": "Salud y Belleza",
+      "descuento": "30% dto.",
+      "dia": [],
+      "dia_texto": "en todos los tratamientos",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Descubre tu mejor versión en Clínica SOHO. Profesionales altamente capacitados en cuidados estéticos faciales, una atención personalizada pensando siempre en el bienestar del cliente y la comodidad de espacios especialmente habilitados para cada tratamiento, te asegurarán una experiencia única en tu visita a Clínica SOHO.",
+        "30% dto en todos los tratamientos.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Instagram @clinicasoho"
+      ],
+      "sucursales": [
+        "Av. Bosques de Montemar #30, oficina 814 Edificio Soho Montemar, Concón, Valparaíso, Teléfono +569 79163343"
       ]
     },
     {
@@ -19704,27 +18649,6 @@
       "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
       "condiciones": [
         "Obtén 20% de descuento con un tope de $50.000 en bsoul.com",
-        "Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con factura y en cambios."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles",
-        "Jueves",
-        "Viernes"
-      ],
-      "dia_texto": "miércoles, jueves y viernes en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Descarga de códigos no se encuentra disponible por Cyber. Obtén 20% de descuento con un tope de $50.000 en azaleia.cl",
         "Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco.",
         "No acumulable con otras promociones.",
         "Descuento no aplica para compras con factura y en cambios."
@@ -20320,38 +19244,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Humana",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "jueves",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Humana es una marca chilena de accesorios y carteras femeninas. Nuestras colecciones combinan tendencias globales con un sello propio, ofreciendo bolsos, carteras, joyería y complementos pensados para mujeres que buscan diseño, funcionalidad y un toque distintivo en su día a día.",
-        "30% dto. los jueves en compra presencial y en humanastore.cl",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Beneficio excluye los días HumanaDays, Cyber Day, Cyber Monday, Black Friday, Gran bazar.",
-        "No acumulable con otras promociones como 2x1, 3x2, 40% o en la segunda unidad y cupones promocionales.",
-        "Descuento no es válido para corners Paris.",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en humanastore.cl",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Cenco Costanera, Andres Bello 2447 nivel 1 local 1509, Región Metropolitana, Providencia",
-        "Mall plaza Egaña, Av. Larraín 5862 nivel 1 local A-1012, Región Metropolitana, La Reina",
-        "Mall Cenco Portal la dehesa, La Dehesa 1445, Región Metropolitana, Lo barnechea",
-        "Mall marina Oriente, Calle 14 norte 976 local 245, Región de Valparaíso, Viña del mar",
-        "Mall plaza Trébol, Av pdte. Jorge Alessandri Rodriguez 3177 nivel 1 Sector Aires local H-120, Región del Bíobio, Talcahuano",
-        "Cenco Osorno, Plaza yungay 609 nivel 2 local 2060, Región de Los Lagos, Osorno"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "AQUA FORCE",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto adicional.",
@@ -20527,49 +19419,6 @@
       ],
       "sucursales": [
         "Exequiel Fernández 3685, Bodega 270, Región Metropolitana, Macul"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles",
-        "Jueves",
-        "Viernes"
-      ],
-      "dia_texto": "miércoles a viernes",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "20% dto. miércoles a viernes presencial",
-        "Tope de dto. $50.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "LAUTARO 1320, ARAUCANIA, TEMUCO",
-        "Local A-1069 / A-1073, CALLE MAIPU Nro 0110, ATACAMA, COPIAPO",
-        "Local C 241 - 245, ALBERTO SOLARI # 1400, COQUIMBO, LA SERENA",
-        "Local 19, 13 NORTE 871, Valparaiso, VIÑA DEL MAR",
-        "Local 1044, AV. KENNEDY 9001, RM, SANTIAGO",
-        "Local 1092, AV LA DEHESA 1445, RM, SANTIAGO",
-        "Local 283-284, VICUNA MACKENNA 7110, RM, SANTIAGO",
-        "Local 1045, AV.VICU?A MACKENNA #6100, RM, SANTIAGO",
-        "Local 210, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
-        "Local A 106 - 110, AV AMERICO VESPUCIO # 1501, RM, SANTIAGO",
-        "Local 204, CALLE SERRANO N#395, RM, MELIPILLA",
-        "Local 1082, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
-        "Local 116-118-120, SARGENTO CUEVAS #483, OHIGGINS, RANCAGUA",
-        "Local 2180, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
-        "Local 118, AV CIRCUNVALACION ORIENTE N1055, MAULE, TALCA",
-        "Local 54, AV BERNARDO OHIGGINS N201, MAULE, CURICO",
-        "Local 1007, AV. ALEMANIA 0671, ARAUCANIA, TEMUCO",
-        "Local N2084, PLAZA YUNGAY N609, LOS LAGOS, OSORNO",
-        "Local C213 217 221 225, AV. AMERICO VESPUCIO N1501, RM, SANTIAGO"
       ]
     },
     {
@@ -20835,40 +19684,6 @@
       ],
       "sucursales": [
         "Apoquindo #2930, oficina 201, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "ASH",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "ASH es actitud, estilo y sofisticación, cada prenda refleja la esencia de una mujer auténtica, segura y moderna. Diseños que fusionan elegancia atemporal con las tendencias del momento, pensados para acompañarte en cada paso.",
-        "20% dto todos los días en compra presencial y online.",
-        "Para compra presencial solicita tu dto. al momento de pagar.",
-        "Para compra online ingresa ASHBCH como cupón de dto. en ashchile.cl",
-        "No acumulable con otras promociones y/o descuento.",
-        "Excluye colección Cueros.",
-        "Descuento no aplica sobre el valor del despacho.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "AV. PADRE HURTADO SUR #875, DEPTO #C1025, Región Metropolitana, Las Condes",
-        "JORGE ALESSANDRI #3177, Local #E130, Región del Biobío, Talcahuano",
-        "14 NORTE #880, Local #8-B, Región Metropolitana, Independencia",
-        "AVDA JOSE PEDRO ALESSANDRI #1166, Local #3016, Región Metropolitana, Ñuñoa",
-        "ROSARIO NORTE #969, Local #L1-05, Región Metropolitana, Las Condes",
-        "AVDA ANDRES BELLO #2465, DEPTO #2185, Región Metropolitana, Providencia",
-        "AVDA HUANHUALI #105, BLOCK #BA DEPTO #149, Región de Valparaíso, Valparaíso",
-        "BALMACEDA #2355, DEPTO #134, Región Metropolitana, Santiago",
-        "EL ROBLE #770, DEPTO #327 A, Región Metropolitana, Recoleta",
-        "AVDA. RAMÓN PICARTE #422, Local 203, Región de Valparaíso, Viña del Mar"
       ]
     },
     {
@@ -21299,50 +20114,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Fabrics",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "Hasta 40% dto.",
-      "dia": [
-        "Martes",
-        "Sábado"
-      ],
-      "dia_texto": "en ropa de cama y baño martes y sábado",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Fabrics, encuentras una completa propuesta para ambientar los espacios de tu hogar. Ropa de cama, Telas, Toallas, Sofás, Muebles, Cortinas, Rollers y mucho más.",
-        "Beneficio en compra presencial.",
-        "40% dto. en ropa de cama y baño los días martes.",
-        "Solicita tu dto. al momento de pagar con tus Tarjetas del Chile.",
-        "Beneficio en compra online.",
-        "20% dto. adicional todos los sábados en ropa de cama y baño ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento en fabrics.cl al momento de finalizar compra.",
-        "No aplica sobre el valor de despacho.",
-        "No acumulable con otros códigos o cupones de descuento.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "San Ignacio #500 Y #300, Local 014-A, Región Metropolitana, Quilicura",
-        "Avda. Andrés Bello #2425, Local 4148 (Cuarto Piso), Región Metropolitana, Providencia",
-        "Avenida Kennedy #9001, Local 3105 (Tercer Piso), Región Metropolitana, Las Condes",
-        "Av. Angamos #02170, Local 126, Región de Antofagasta, Antofagasta",
-        "Avenida Vicente Méndez #1545, Local 1120-1124, Región de Ñuble, Chillán",
-        "Avenida Kennedy #9001, Local 3105 (Tercer Piso), Región Metropolitana, Las Condes",
-        "Avda. Presidente Frei Montalva #9709, Local 103, Región Metropolitana, Quilicura",
-        "Avenida La Dehesa #1445, Local 2062 (Segundo Piso), Región Metropolitana, Lo Barnechea",
-        "Luis Pasteur #6371, Región Metropolitana, Vitacura",
-        "Avenida Kennedy #5413, Local 565 - Piso Diseño (Tercer Piso), Región Metropolitana, Las Condes",
-        "Avda. Larrain #5862, Local A 2085/2089 (Segundo Piso), Región Metropolitana, La Reina",
-        "Avda. Portal de San Pedro #4850, Local 17, Región del Biobío, San Pedro de la Paz",
-        "Avenida Vicuña Mackenna #1681, Región Metropolitana, Santiago",
-        "Avenida Libertad #305 (esquina 4 norte), Región de Valparaíso, Viña del Mar",
-        "Avenida Libertad #1348 - Local 108 (Segundo Piso), Región de Valparaíso, Viña del Mar",
-        "Avenida Jorge Alessandri #3177, Local 105, Región del Biobío, Talcahuano",
-        "Avenida Américo Vespucio #1501, Local B-114b - 118ab-122ab, Región Metropolitana, Cerrillos",
-        "Av. Circunvalación Oriente #1055, Local 2238 -2239, Región del Maule, Talca"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Decoflat",
       "categoria": "Retail y Otras Marcas",
       "descuento": "25% dto.",
@@ -21360,49 +20131,6 @@
       ],
       "sucursales": [
         "Camino Lo Echevers #400, Región Metropolitana, Quilicura"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "HEAD",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Marca líder en equipaje, ofrece la mayor variedad de mochilas, maletas, bolsos y accesorios de viaje. Diseñamos productos resistentes, innovadores y funcionales para acompañarte cada día.",
-        "20% dto. todos los días en headchile.com",
-        "Obtén tu descuento ingresando HEADBCH20 como código de dto.",
-        "Descuento no aplica para valor del despacho.",
-        "No acumulable con otras promociones.",
-        "Revisa cobertura de despacho en headchile.com",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bacinari",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "10% dto adicional.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Calzado de cuero hecho en Chile. Diseños de autor únicos donde prima la calidad y la originalidad. Empresa familiar con más de 40 años de experiencia.",
-        "Obtén tu descuento ingresando el código BACINARI10CHILE como cupón de descuento al momento de finalizar la compra en bacinari.com",
-        "Para compras presenciales solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": [
-        "Av. Italia #1449, Región Metropolitana, Providencia"
       ]
     },
     {
@@ -21545,25 +20273,6 @@
         "Mall Arauco maipu, Av. Américo Vespucio 399, local 673, Región Metropolitana, Maipú",
         "Mall Arauco Coronel, Av carlos prat 913 local 1217 piso 1, Región del Biobio, Coronel"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Minata Clean Beauty",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "martes",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "MINATA clean beauty es una marca chilena de skincare, reconocida por ofrecer productos de excelente calidad, desarrollados en Estados Unidos y completamente libres de ingredientes tóxicos.",
-        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta del Banco como cupón de descuento al momento de finalizar la compra en minata.cl",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -21718,26 +20427,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "ISTANWOOL",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "10% dto. adicional",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Istanwool, un concepto nuevo de alfombras de origen Turco, cuya fabricación mantiene y conserva viva su identidad en cada uno de sus diseños.",
-        "Solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
-        "10% dto. adicional en compra presencial todos los días"
-      ],
-      "sucursales": [
-        "Las Condes Design, Av. Las Condes #9765 Local 112, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Inspect Home",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -21796,43 +20485,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Fondo de Cultura Económica",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [],
-      "dia_texto": "en compra",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "El Fondo de Cultura Económica es una institución editorial del Estado mexicano, que edita, produce, comercializa y promueve obras de la cultura nacional, iberoamericana y universal, a través de redes de distribución propias y ajenas, dentro y fuera de las fronteras mexicanas.",
-        "25% dto en las librerías del Fondo de cultura económica, en editoriales seleccionadas.",
-        "Fondo de cultura económica.",
-        "Editorial Común.",
-        "Libros Mac-Kay.",
-        "Ediciones Godot.",
-        "Ampersand.",
-        "El gato y la caja.",
-        "Editorial Sigilo.",
-        "Leetra.",
-        "Fera.",
-        "Pequeño editor.",
-        "Editorial Columba.",
-        "Ediciones El Naranjo.",
-        "Chai Editora.",
-        "Además",
-        "Obtén 15% dto en el resto de las editoriales.",
-        "Obtén tu dto ingresando los 6 primeros dígitos de tu tarjeta.",
-        "Descuento no aplica en el despacho de la compra.",
-        "Para compra presencial solicita tu descuento al momento de pagar con tus tarjetas del Chile.",
-        "Descuento no es acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Paseo Bulnes 152, RM, Santiago",
-        "Paseo yugoslavo 176, Valparaíso, Valparaíso"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "FELTREX",
       "categoria": "Retail y Otras Marcas",
       "descuento": "Hasta 40% dto.",
@@ -21857,28 +20509,6 @@
       ],
       "sucursales": [
         "Las Condes design Local 106-107, Av. las Condes #9765, Región Metropolitana, Las Condes, Teléfono +569 89296271"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "FCO Motor Services",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En FCO Motor Services te damos el mejor nivel de calidad en mantenimiento rápido del sector. Entregamos garantía de satisfacción, transparencia y diagnósticos más certeros. Ofrecemos Neumáticos, Balanceo, Alineación, Frenos, Suspensión, Lubricación, Diagnóstico por Scanner y Mantención por Kilometraje multimarca entre muchos otros.",
-        "Obtén 25% dto ingresando el código BCHFCO25 como cupón de descuento al momento de finalizar la compra en fco.cl",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho.",
-        "Descuento valido en el total de la boleta exclusivamente para compras en el local (Av. Las Condes 9285) y en la página web."
-      ],
-      "sucursales": [
-        "Av. Las Condes 9285, RM, Las Condes"
       ]
     },
     {
@@ -21992,27 +20622,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "ENGINTEL",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto",
-      "dia": [],
-      "dia_texto": "en programas Let´s learn together",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "ENGINTEL: The Languages Expert - hace del aprendizaje del idioma un proceso activo mediante el desarrollo de las 4 habilidades, construyendo una solución a la medida de las necesidades del participante. Nuestro sello es diseñar un programa que te permita alcanzar tus metas en forma efectiva y usar el idioma para comunicarte profesional y socialmente. Contamos con un calificado equipo de profesores que hacen posible tu aprendizaje y facilitan la incorporación del idioma en forma efectiva, acompañados de un completo kit de herramientas, plataformas interactivas & amistosas y dashboards de seguimiento & monitoreo de tu progreso. En ENGINTEL podrás encontrar, excelentes programas para profesionales, cursos en áreas especializadas y la mejor metodología.",
-        "Business English 20% descuento, todos los niveles.",
-        "Investment & Finance 20% descuento (requisito de entrada nivel de inglés B1)",
-        "IT & Tech 20% descuento (requisito de entrada nivel de inglés B1)",
-        "Presentations in English 20% descuento (requisito de entrada nivel de inglés B1)",
-        "Let’s Talk 12% descuento todos los niveles",
-        "Obtén tu descuento al momento de pagar con tus tarjetas del Banco, una vez seleccionado el curso, se pondrán en contacto para confirmar curso de interés y requisitos para acceder al mismo.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "ECODISFRAZ.CL",
       "categoria": "Retail y Otras Marcas",
       "descuento": "25% dto.",
@@ -22031,27 +20640,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Ducha Segura",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "El rebaje de la tina es un sistema que consiste en adaptar la tina de baño existente de manera que las personas que tienen problemas de movilidad reducida, en especial adultos mayores de tercera y cuarta edad puedan acceder y salir de la ducha de manera segura.",
-        "20% dto. todos los días.",
-        "Agenda visita en duchasegura.cl",
-        "Solicita tu descuento al momento de pagar con tus Tarjetas del Banco.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "DR. GRILL",
       "categoria": "Retail y Otras Marcas",
       "descuento": "15% dto.",
@@ -22065,27 +20653,6 @@
         "No acumulable con otras promociones."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Burano",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "10% dto. adicional",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Calzado de cuero hecho en Chile. Diseños de autor únicos donde prima la calidad y la originalidad. Empresa familiar con más de 40 años de experiencia.",
-        "Obtén tu descuento ingresando el código BURANO10CHILE como cupón de descuento al momento de finalizar la compra en burano.cl",
-        "Para compras presenciales solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": [
-        "AVENIDA ITALIA 1449, RM, PROVIDENCIA"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -22132,6 +20699,27 @@
       ],
       "sucursales": [
         "Espacio Urbano La Laguna, local 07, Región Metropolitana, Chicureo"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Laqu",
+      "categoria": "Mascotas",
+      "descuento": "20% dto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Ofrecemos productos naturales de higiene para mascotas, certificación 100% orgánicos, libres de polvo, químicos, perfumes o colorantes. Todos nuestros productos son compostables y cero residuos, elaborados a partir de algas marinas recuperadas lo que les otorga excelentes propiedades de absorción, durabilidad y abatimiento de olores.",
+        "20% dto. en Arenas y Sustratos Sanitarios para mascotas. 100% orgánicos y compostables en compra presencial y online.",
+        "Para compra online obtén tu descuento ingresando el código LAQUBANCODECHILE como código de dto.",
+        "No acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "Of. 1404, Las Condes 9460, Región Metropolitana, Las Condes, Horario de atención: Lunes a Viernes de 9:00 a 13:00 hrs."
       ]
     },
     {
@@ -22997,6 +21585,69 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Green Glass",
+      "categoria": "Sustentable",
+      "descuento": "15% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Hacemos los mejores vasos del mundo a partir de botellas de vidrio reciclado, aportamos a fundaciones y queremos que cada vaso del mundo sea de Green Glass.",
+        "15% dto. todos los días en compra online",
+        "Obtén tu descuento ingresando BCHGREENGLASS como código de dto.",
+        "Descuento no aplica para valor del despacho.",
+        "No acumulable con otras promociones.",
+        "Revisa cobertura de despacho en greenglass.cl",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Geomar",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Llevamos a tu mesa Productos del mar listos para servir, seleccionados y producidos con la más alta calidad, de manera sustentable y amigable con el medio ambiente.",
+        "20% dto. en geomar.cl",
+        "Obtén tu dcto ingresando los 6 primeros dígitos de tu tarjeta como código de dcto.",
+        "No aplica descuentos sobre descuentos y/o promociones.",
+        "Descuento no aplica en el despacho de la compra."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Viña Clos de Luz",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra y tours degustación",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Elegancia inigualable procedente de viñedos históricos. Vinos puros, de mínima intervención, captando la esencia del Carmenere de la zona de Almahue. Vinos premiados mundialmente.",
+        "Obtén tu descuento ingresando el código BANCHILE30 como cupón de descuento al momento de finalizar la compra en www.tienda.closdeluz.com",
+        "No acumulable con otras promociones y Cyber.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": [
+        "H-82, Región de OHiggins, Pichidegua"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "OAKBERRY",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -23034,6 +21685,62 @@
         "Reñaca, Av. Borgoño s/n, Playa Reñaca, Sector 5, Región de Valparaíso, Viña del Mar",
         "Mall Alto Las Condes, Av. Kennedy 9001, Local 1204, Región Metropolitana, Las Condes",
         "Barrio Italia, Av. Italia 1295, Local 4, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Wfitness",
+      "categoria": "Entretención y Deportes",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Wfitness es una cadena chilena de academias fitness con equipos Panatta de alto nivel, enfocada en brindar entrenamiento libre, clases dirigidas y asesoría personalizada para todo tipo de público.",
+        "El plan contempla 30 días de suspensión o congelamiento sin costo.",
+        "El plan contempla 10 días de suspensión o congelamiento sin costo.",
+        "Requiere un pago mínimo de 3 meses. A partir del cuarto mes, el cobro será automático hasta que se realice la cancelación.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile.",
+        "Para cancelar plan anual o mensual, se debe avisar con un mínimo de 30 días de anticipación. De no cumplirse este plazo, se aplicará una cláusula de salida con un cobro de $30.000"
+      ],
+      "sucursales": [
+        "Av. El Rodeo #12850, Región Metropolitana, Lo Barnechea",
+        "Av. San José de Maipo #06355, Local A2, Región Metropolitana, Puente Alto",
+        "Camino El Alba #12620, San Carlos de Apoquindo, Región Metropolitana, Las Condes",
+        "San Ignacio #1624, Región Metropolitana, Padre Hurtado",
+        "Los Carrera #4723, Región de Atacama, Copiapó"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Totto",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "30% dto. todos los días en compra presencial y online en cl.totto.com",
+        "Para compra online ingresa los 6 primeros digitos de tu Tarjeta como código de dcto.",
+        "Para compra presencial solicita tu dcto. al momento de pagar",
+        "No válido en mochilas con ruedas y maletas.",
+        "Descuento no acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "La fábrica, Av. Carlos Valdovinos #200, Región Metropolitana, San Joaquín",
+        "Mall plaza vespucio, Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
+        "Mall plaza oeste, Av. Américo Vespucio #1501, Región Metropolitana, Huechuraba",
+        "Midmall, Camino a Melipilla #15.600, Región Metropolitana, Maipú",
+        "Mall easton, Av.Presidente Eduardo Frei Montalva #9709, Región Metropolitana, Quilicura",
+        "Los domínicos, Av. Padre Hurtado Sur #875, Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -23087,46 +21794,184 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "AV ODONTOLOGÍA",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta un 60% dto.",
+      "comercio": "Zona Verde",
+      "categoria": "Sustentable",
+      "descuento": "Hasta 20% dto.",
       "dia": [
         "Todos los días"
       ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "dia_texto": "todos los días en compra",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
       "condiciones": [
-        "Clínica AV Odontología se creó con el propósito de entregar un servicio de excelencia, ubicados en AV Presidente Kennedy 7100, Of 403 en la comuna de Vitacura. Nuestra principal misión es prevenir y resolver las dolencias de los pacientes con la metodología de mínima intervención, ayudándolos de igual forma a mejorar su funcionalidad Bucodental a través de las distintas especialidades que ofrecemos en la clínica, mejorando así la confianza y autoestima al sonreír, con tecnología de vanguardia para poder brindarte una atención de calidad y una grata experiencia en cada visita.",
-        "INCLUYE: DE LUNES A VIERNES",
-        "60% Primera limpieza dental subgingival + Flúor barniz total.",
-        "LUNES:",
-        "30% Odontopediatría.",
-        "25% Estética facial (Botox, Acido Hialurónico, Pink Glow, Mesoterapias, Lipopapadas).",
-        "LUNES, MIÉRCOLES Y VIERNES:",
-        "30% Rehabilitación Oral (Restauraciones en resina, Caries, Coronas, Incrustaciones, Sellantes). Blanqueamiento Dental.",
-        "25% Diseño de Sonrisa (carillas de resina o porcelana) y Prótesis fijas y Removibles.",
-        "LUNES, MARTES Y JUEVES:",
-        "30% Tratamientos de Ortodoncia",
-        "MIÉRCOLES:",
-        "30% Endodoncia y Re tratamientos de Conducto.",
-        "MIÉRCOLES Y JUEVES:",
-        "30% Tratamientos Periodontales.",
-        "VIERNES:",
-        "30% Cirugía Bucal.",
-        "25% Implantes y regeneraciones maxilares.",
-        "CONDICIONES:",
-        "Tratamiento sujeto a previa evaluación clínica.",
-        "Exclusiones: Gastos de laboratorio, Radiografía, pabellón, material de implante, material regenerativo hueso y/o membrana.",
-        "Descuentos NO acumulables con otras promociones.",
-        "Obtén tu descuento al agendar hora vía telefónica indicando ser cliente del Banco de Chile y al pagar con tus tarjetas del Banco de manera presencial.",
+        "Empresa liderada por mujeres, conectada con la conciencia social, la vida saludable y con dejar un mundo mejor al que recibimos. 4 años de existencia, entregando educación ambiental, asesorías. coaching ecológico y productos amigables con el planeta y contigo mismo.",
+        "Obtén 20% dto. ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en zonaverdespa.cl.",
         "No acumulable con otras promociones.",
-        "Los descuentos son asumidos por el comercio.",
-        "Aplica para todas las tarjetas Banco de Chile / Edwards.",
-        "Horarios de Atención: Lunes a viernes de 9:00 a 19:00"
+        "Descuento no aplica al valor del despacho del producto.",
+        "10% de descuento.",
+        "Solicitando el descuento al momento de la compra al pagar con tu Tarjeta.",
+        "No acumulable con otras promociones."
       ],
       "sucursales": [
-        "Kennedy #7100 of 403, Región Metropolitana, Vitacura, Correo: vysortodoncia@gmail.com, Teléfono: +56 9 4005 5432"
+        "Av Condell 1368, RM, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Top Spin",
+      "categoria": "Entretención y Deportes",
+      "descuento": "20% dto. adicional",
+      "dia": [
+        "Martes",
+        "Jueves"
+      ],
+      "dia_texto": "martes y jueves en compras",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "¡Somos Top Spin! Una marca que busca lograr cercanía con la gente a través de la entretención, los juegos y el deporte. Creemos que mezclar hobbies con pasar un buen rato junto familiares o amigos es algo que no debemos perder nunca. Desde la entretención del Fútbol, los desafíos técnicos del Básquetbol, la habilidad del Ping Pong, los skills del Skate y mucho mucho más. En Top Spin encuentra como disfrutar de la vida junto al deporte y movimiento.",
+        "20% dto adicional los martes y jueves en tspin.cl tspin.cl",
+        "Obtén descuento ingresando TOPSPINBCH como cupón de descuento al momento de finalizar compra.",
+        "Tope de descuento $50.000",
+        "Beneficio no acumulable sobre campañas Cyber ni Black days ni otros cupones.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Freshwater",
+      "categoria": "Sustentable",
+      "descuento": "20% dto.",
+      "dia": [],
+      "dia_texto": "en modelo URBAN",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Genera tu propia agua 100% purificada y sustentable. Dispensador con tecnología inteligente que genera agua purificada a partir del aire. El agua que se genera es una fuente alternativa y sustentable de agua segura y de alta calidad para consumo humano. Contribuye a mitigar enfermedades y aminorar los efectos del cambio climático. Con tú compra estarás aportando en la implementación de nuevos Puntos de Agua Sustentable en comunidades vulnerables.",
+        "Obtén un 20% de descuento en el modelo URBAN",
+        "La compra se realiza previa reserva, siguiendo los siguientes pasos:",
+        "Solicitar tu compra escribiendo a administracion@freshwatersolutions.org o al WhatsApp +569 85892964 (solo enviar mensaje).",
+        "Indica modelo URBAN, tu rut, nombre completo, teléfono y email de contacto, además del código de descuento BCHURBAN.",
+        "En un plazo de 24 horas hábiles aprox..te contactará un ejecutivo de FreshWater para coordinar el pago y la entrega del producto.",
+        "Conoce más del producto aquí https://freshwatersolutions.org/urban-convenio-banco-de-chile/",
+        "No acumulable con otras promociones y/o descuentos vigentes.",
+        "Descuento no aplica en costos de envío.",
+        "Los envíos son solo a nivel nacional, a través de Courier, sujeto a factibilidad de la localización geográfica. Estos son de cargo al cliente, cuyo valor será informado al momento del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Odontología Avanzada Sonríe",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 25% dto.",
+      "dia": [],
+      "dia_texto": "en Odontología Avanzada Sonríe",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Hasta 25% dto en Odontología Avanzada Sonríe.",
+        "25% dto. en instalación de Brakets.",
+        "20% dto. todos los martes en Higiene Dental.",
+        "10% dto. en todas las prestaciones de Odontología General.",
+        "Evaluación dental gratuita.",
+        "Implante Dental y Corona de Circonio $550.000 todo incluido.",
+        "No acumulable con otras promociones.",
+        "Solicita tu descuento al momento de pagar con tus tarjetas del Banco."
+      ],
+      "sucursales": [
+        "of. 305 3er piso, Amunategui #489, Región de Coquimbo, La Serena, teléfono +56944263120",
+        "2do Piso, Balmaceda #3039, Región de Coquimbo, Coquimbo, teléfono +56974397785",
+        "local 11 2do piso, Av Videla #348, Región de Coquimbo, Coquimbo, teléfono +56977884353",
+        "local 2140 of. 5, Aldunate #1459, Región de Coquimbo, Ovalle, teléfono +56985298227",
+        "Of.5, Centro Aldunate #1459, Región de Coquimbo, Coquimbo",
+        "oficina 204, Av. Providencia #1208, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "ZOO YORK",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "30% dto.",
+      "dia": [
+        "Lunes"
+      ],
+      "dia_texto": "lunes en compra",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Zoo york, estilo skater neoyorquino llevado a prendas de alta calidad orientadas al mundo juvenil. Fundada en 1993 por los patinadores Rodney Smith, Eli Morgan Gessner y Adam Schatz en Nueva York.",
+        "30% dto. lunes en compra presencial.",
+        "Tope de dto. $70.000.",
+        "Beneficio excluye Box, calzado y nueva colección.",
+        "Beneficio no aplica para compras con factura, en cambios, no es válido para compras mayoristas.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Mall Plaza Vespucio, Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
+        "Mall Plaza Oeste, Av. Américo Vespucio #1501, Región Metropolitana, Cerrillos",
+        "Mall Plaza Norte, Av. Américo Vespucio #1737, Región Metropolitana, Huechuraba",
+        "Mall Arauco Maipú, Av. Américo Vespucio #399, Región Metropolitana, Maipú",
+        "Mall Florida Center, Av. Vicuña Mackenna #6100, Región Metropolitana, La Florida",
+        "Mall Costanera Center, Av. Andrés Bello #2425, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Revesderecho",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles",
+        "Sábado"
+      ],
+      "dia_texto": "miércoles y sábado",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "En Revesderecho descubre cientos de hilados, texturas, colores y tus accesorios favoritos para Tejido, Bordado y tus manualidades en un solo lugar.",
+        "20% dto. miércoles en compra presencial y online, sábado solo online.",
+        "Solicita tu descuento al momento de pagar con tus Tarjetas del Banco.",
+        "Para compras online ingresa los 6 primeros dígitos de tus tarjetas en revesderecho.com",
+        "Tope del dto. $120.000.",
+        "Descuento no es acumulable a otros descuentos y/o promociones.",
+        "Descuento no aplica para valor del despacho.",
+        "Revisa cobertura de despacho en revesderecho.com",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "AV. PDTE KENNEDY LATERAL #9001, NIVEL 3 MALL ALTO LAS CONDES LOCAL 314, Región Metropolitana, LAS CONDES",
+        "AV. BALMACEDA #2355, NIVEL 2 MALL PLAZA ANTOFAGASTA LOCAL 241, Región de Antofagasta, ANTOFAGASTA",
+        "JORGE ALESSANDRI RODRIGUEZ #3177, BOULEVARD MALL PLAZA EL TRÉBOL LOCAL 140 141 144, Región del Biobío, Talcahuano",
+        "AV. PADRE HURTADO SUR #875, NIVEL 0 MALL PLAZA LOS DOMINICOS LOCAL 1008-A, Región Metropolitana, LAS CONDES",
+        "AV. VICUÑA MACKENNA ORIENTE #6100, NIVEL 2 MALL FLORIDA CENTER LOCAL 2088, Región Metropolitana, LA FLORIDA",
+        "AV. AMÉRICO VESPUCIO #399, PISO 2 MALL ARAUCO MAIPU, LOCAL 387, Región Metropolitana, MAIPÚ",
+        "AV PRESIDENTE KENNEDY #5413, NIVEL 3 PARQUE ARAUCO LOCAL 564, Región Metropolitana, LAS CONDES",
+        "AV. LARRAIN #5862, NIVEL 0 MALL PLAZA EGAÑA LOCAL S1004, Región Metropolitana, ÑUÑOA",
+        "AV. LA DEHESA #1445, PISO 2 MALL PORTAL LA DEHESA LOCAL 2073, Región Metropolitana, LO BARNECHEA",
+        "AVENIDA RICARDO LYON #222, LOCAL 5, Región Metropolitana, PROVIDENCIA",
+        "AV. JUAN SOLER MANFREDINI #31, LOCAL #Z1, Región de Los Lagos, PUERTO MONTT",
+        "SAN FRANCISCO #666, MALL PASEO PUERTO VARAS LOCAL 208, Región de Los Lagos, PUERTO VARAS",
+        "ALBERTO SOLARI #1400, NIVEL 2 MALL PLAZA LA SERENA LOCAL D214, Región de Coquimbo, LA SERENA",
+        "AV. ALEMANIA #0671, LOCAL 2022, Región de la Araucanía, TEMUCO",
+        "14 NORTE #976, NIVEL 3 MALL MARINA ORIENTE LOCAL 322, Región de Valparaíso, VIÑA DEL MAR",
+        "AV. LIBERTADOR BERNARDO OHIGGINS #201, LOCAL 67, Región del Maule, CURICÓ",
+        "Mall Costanera center, Andres Bello #2425 local 164, Región Metropolitana, Providencia",
+        "Portal Rancagua, Avenida Presidente Eduardo Frei #750 local 1089, Región del Libertador Bernardo OHiggins, Rancagua",
+        "Portal Ñuñoa, Av. José Pedro Alessandri #1166 local 3028, Región Metropolitana, Ñuñoa",
+        "Av. El Llano Subercaseaux #3519, local 2010, Región Metropolitana, San Miguel",
+        "Arauco #561, Local 249 segundo piso Mall Plaza de los rios, Región de los Ríos, Valdivia",
+        "Calle Valdivia #440, Mall Plaza Los Angeles Piso 2, Región del Biobío, Los Angeles",
+        "Portal El Belloto, local 1085 Freire 2414 El Belloto, Región de Valparaíso, Quilpué",
+        "Portal Osorno local 2074, Plaza Yungay #609, Región de Los Lagos, Osorno",
+        "Av. Circunvalación Oriente #1055, Local 1141 - 1142 Primer nivel, Región del Maule, Talca",
+        "Av. El Roble #770, Local 022 Nivel 0, Región de Ñuble, Chillan",
+        "Américo Vespucio Norte #1737, Local 1028-1032 Primer nivel, Región Metropolitana, Vitacura",
+        "Américo Vespucio Norte #1501, Local D-246-242-238 Segundo Nivel, Región Metropolitana, Vitacura",
+        "Américo Vespucio #3300 Local 1026, Región Metropolitana, Peñalolén"
       ]
     },
     {
@@ -23147,6 +21992,191 @@
       ],
       "sucursales": [
         "Ruta 5 Sur #2053, Región de Los Lagos, Castro"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Lipka",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "martes",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "En Lipka creemos que un aroma puede cambiarlo todo: puede traer recuerdos, despertar emociones y transformar un espacio en un refugio. Desde Chile, seleccionamos con amor cada uno de nuestros productos para llenar tu hogar, oficina o rincón favorito con fragancias que inspiran bienestar y armonía. Además, somos representantes de la refinada cosmética francesa, trayendo a tu piel lo mejor del mundo natural con jabones de Marsella tradicionales, cremas delicadas y colonias atemporales. Cada esencia y textura que encuentras en Lipka ha sido elegida para ayudarte a vivir momentos más plenos, más tuyos. Porque perfumar no es solo decorar, es regalarte pausas, memorias y belleza cotidiana.",
+        "25% dto. martes en compra presencial y online.",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Ingresa LIPKABCH como cupón de descuento en www.lipka.cl",
+        "Descuento no acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Centro comercial Apumanque local 446, piso 2, Región Metropolitana, Las Condes",
+        "Mercado urbano Tobalaba local (MUT) S-302, piso -3, Región Metropolitana, Providencia",
+        "Mall Centro Concepción local L2/13, piso 2, Región del Biobío, Concepción",
+        "Centro comercial Open Kennedy local 2-24, piso 2, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Trayecto Editorial",
+      "categoria": "Entretención y Deportes",
+      "descuento": "30% dto",
+      "dia": [
+        "Lunes",
+        "Martes"
+      ],
+      "dia_texto": "lunes y martes",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Somos una de las editoriales con mayor crecimiento de los últimos años. Contamos con +400 libros publicados, +120 mil libros vendidos, presencia en +300 librerías y +200 autores.",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento al momento de finalizar la compra en trayecto.cl",
+        "Beneficio valido los días lunes y martes.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Maria La Biyux",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "15% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Maria La Biyux / Joya de Innovación Social. Marca de Diseño y Joyería textil elaborado por mujeres privadas de libertad en Chile. Impacta y Empodera.",
+        "15% dto. descuento válido en el valor del producto, el valor del envío o despacho se mantiene según las tarifas de los curies.",
+        "Ingresa el código BANCODECHILE como código de dcto.",
+        "No acumulable con otras promociones.",
+        "Instagram: @marialabiyux"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "La Fortaleza",
+      "categoria": "Entretención y Deportes",
+      "descuento": "Hasta 15% dto.",
+      "dia": [
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "martes y miércoles",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "La Fortaleza es un espacio pensado para personas que creen que el juego es una oportunidad de compartir, de aprender y pensar. Para ello ofrecemos una amplia variedad de juegos de mesa, cartas, puzzles y miniaturas de última generación que incluyen diversas temáticas, así como un espacio confortable para que nuestros visitantes se diviertan.",
+        "Solicita 15% dto. al momento de pagar con tus tarjetas del Banco en tus compras presenciales todos los martes y miércoles.",
+        "Obtén 10% de descuento al en fortalezapuq.cl ingresando FORTALEZABCH como cupón de descuento.",
+        "Descuento no es acumulable con otras promociones y no aplica para el valor del despacho."
+      ],
+      "sucursales": [
+        "Balmaceda #441, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
+        "Av Bulnes #02195 Zona Franca, Módulo central local 2227-230, Región de Magallanes y de la Antártica Chilena, Punta Arenas"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Ma Griffe",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compras",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Ma Griffe es una marca de vestuario femenino para mujeres que valoran la elegancia y la sofisticación en su estilo personal. Nos enfocamos en entregar prendas de alta calidad, con cortes y diseños que realzan la figura de la mujer, utilizando tejidos y materiales que brindan comodidad y durabilidad. Nuestros estándares de estilo, calidad y comodidad te permitirán lucir con confianza y distinción en cualquier ocasión.",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento al momento de finalizar la compra en magriffe.cl",
+        "Para compras presencial solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho.",
+        "Beneficio es válido solo para personas naturales."
+      ],
+      "sucursales": [
+        "Mall Los Dominicos, Local C-1049, Región Metropolitana, Las Condes",
+        "Mall Alto Las Condes, local 2147, Región Metropolitana, Las Condes",
+        "Mall Plaza Egaña, Local A-1060, Región Metropolitana, La Reina",
+        "Mall Open Kennedy, Av. Kennedy 5601 Local L1-04, Región Metropolitana, Las Condes",
+        "Agustinas #966, Región Metropolitana, Santiago",
+        "Mall Vivo Panorámico, Av. Nueva Providencia #2155 Local 213, Región Metropolitana, Providencia",
+        "Mall Marina Arauco, Local 163, Región de Valparaíso, Viña del Mar",
+        "Mall Plaza Maule, Av. Circunvalación Oriente #1055 local 1143-1144, Región del Maule, Talca",
+        "Mall Arauco Chillán, local 324 A, Región de Ñuble, Chillán",
+        "Mall Plaza el Trébol, Local F 108, Región del Biobío, Talcahuano",
+        "Mall Plaza Los Ríos, Local 279, Región de los Ríos, Valdivia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "iO",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "20% dto. Todos los días en compra presencial y online.",
+        "Para compra online obtén tu descuento ingresando el código IOBCH como cupón de descuento al finalizar compa en el sitio iochile.cl",
+        "Obtén tu descuento de manera presencial al momento de pagar.",
+        "No acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "Av. José Pedro Alessandri 1098, RM, ÑUÑOA",
+        "Av. Pdte. Kennedy Lateral 9001, RM, LAS CONDES",
+        "Av. Andrés Bello 2425, RM, PROVIDENCIA",
+        "Av. Vicuña Mackenna Ote. 6100, RM, LA FLORIDA",
+        "Av. Américo Vespucio 399, RM, MAIPU",
+        "Av. Larraín 5862, RM, LA REINA",
+        "Av. Balmaceda 2355,, ANTOFAGASTA, ANTOFAGASTA",
+        "Alberto Solari 1400, COQUIMBO, LA SERENA",
+        "Av. Circunvalación Ote. 1055, Maule, TALCA",
+        "Barros Arana 1068, BIO-BIO, CONCEPCION",
+        "Av. Pdte. Jorge Alessandri Rodriguez, BIO-BIO, TALCAHUANO",
+        "El Roble N 770, Ñuble, CHILLAN",
+        "Av. Héroes de la Concepción 2555, TARAPACA, IQUIQUE",
+        "Av. Alemania 671, ARAUCANIA, TEMUCO",
+        "Arauco 561, Valdivia, LOS RIOS, VALDIVIA",
+        "Av. Libertad 1348, Valparaiso, VIÑA DEL MAR",
+        "Av. Padre Hurtado Sur 875, RM, LAS CONDES",
+        "Huérfanos 830, RM, SANTIAGO",
+        "Illapel 10, LOS LAGOS, PUERTO MONTT"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "PALIKOS",
+      "categoria": "Entretención y Deportes",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Nuestro objetivo principal es satisfacer las necesidades de nuestros clientes, creando una comunidad sólida y fiel en el ámbito deportivo y de la nutrición. Ofrecemos productos y servicios de alta calidad para ayudarles a alcanzar sus metas de rendimiento y bienestar.",
+        "Obtén tu descuento ingresando el código bancodechile como cupón de descuento al momento de finalizar la compra en palikostienda.com",
+        "Solicita tu descuento en tus compras presenciales al momento de pagar con tus tarjetas del Banco.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": [
+        "Von Schroeders #273 local 6, Región de Valparaíso, Viña del Mar"
       ]
     },
     {
@@ -23173,6 +22203,69 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "PLANT ME",
+      "categoria": "Sustentable",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Plant Me, el primer Garden Delivery de Chile. Encontrarás plantas, maceteros y accesorios de jardinería para darle vida a tus espacios. Te ayudamos con la elección de tu planta y te asesoraremos en su cuidado.",
+        "20% dto. los martes en compra presencial y en plantme.cl",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
+        "Descuento no aplica para valor del despacho.",
+        "Revisa cobertura de despacho en Plantme.cl",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Francisco de Riveros 4375, RM, Vitacura"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Pitísimas",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "¿No encuentras el match perfecto entre la salud visual y el estilo que quieres llevar? Somos Lentes Pitísimas, óptica online, combinamos perfectamente el diseño y la funcionalidad de nuestros lentes ópticos y de sol para que le den a tu personalidad, el espacio para expresarse por sí misma, tal como tú eres o quieres ser.",
+        "20% dto en todos los lentes ópticos (Marcos + Cristales), lentes de sol y sol óptico.",
+        "Despacho GRATIS por compras desde $74.990 a todo Chile, pagando con las tarjetas de Banco.",
+        "Obtén descuento ingresando los 6 primeros dígitos de tu tarjeta del Banco al momento de finalizar compra en pitisimas.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "NANOLIFE",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compras",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Nanolife es una innovadora empresa chilena en el ámbito de la limpieza del hogar, destacando por el uso de nanotecnología desarrollada en Chile. Sus productos incluyen Limpiapisos Desinfectante, Antigrasa, Limpiador Multiusos Desinfectante y Limpiavidrios. Todos los productos Nanolife utilizan nanocápsulas derivadas del aceite de cáscara de naranja para penetrar y eliminar manchas difíciles. Comprometidos con la sostenibilidad, sus productos son elaborados con ingredientes naturales y se enfocan en minimizar el impacto medioambiental desde la producción hasta la biodegradabilidad, sin por ello reducir su poder de limpieza. Además, Nanolife promueve la reducción del uso de plásticos de un solo uso, ofreciendo sus productos en formato de NanoRecargas diluibles, lo que permite no volver a comprar botellas plásticas, traspasando el ahorro en costo a los clientes, alineándose con su filosofía de cuidado ambiental y eficiencia en la limpieza.",
+        "Obtén tu descuento ingresa los 6 primeros dígitos de tu Tarjeta cómo código de dcto. al momento de finalizar la compra en deysananolife.com",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Mathland",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -23184,6 +22277,113 @@
         "Mathland Es una plataforma y academia para aprender matemáticas en forma divertida y aplicada a contexto real ofrece plataforma de aprendizaje, clases grupales y personalizadas que ayudan a desarrollar el pensamiento lógico matemático.",
         "Obtén tu descuento ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento en mathland.cl",
         "No acumulable con otras promociones."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Knog",
+      "categoria": "Entretención y Deportes",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Knog es reconocida mundialmente por sus luces para bicicleta de alta tecnología LED y recarga USB. Encontrarás el modelo indicado según tus necesidades.",
+        "20% dto todos los días.",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta cómo código de descuento.",
+        "No acumulable con otros descuentos y/o promociones.",
+        "Descuento no aplica en valor de despacho.",
+        "Revisa cobertura en knog.cl",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Guiño Óptica",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Óptica Guiño es una óptica de alta tecnología y automatización en cristales biométricos, cuentan con un equipo profesional de asesores que te ayuda a elegir el armazón ideal. \"Guiño óptica, todos los estilos para todas las edades\".",
+        "30% dto. en cristales multifocales.",
+        "25% dto. en lentes monofocales de laboratorio y en lentes de sol.",
+        "Descuento aplicable en armazones y cristales.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "BARROS ARANA 514, BIO-BIO, CONCEPCION",
+        "COLO COLO 451, BIO-BIO, LOS ANGELES",
+        "OHIGGINS 680 local 18, BIO-BIO, CONCEPCION"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Dropit",
+      "categoria": "Sustentable",
+      "descuento": "20% dto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compras",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Dropit reinventa los productos de limpieza del hogar, transformándolos en una simple pastilla, así es como luchamos contra los plásticos de un solo uso. Dropit el único producto que limpia nuestras casas, montañas y costas.",
+        "20% dto en compras sobre $12.990 en dropit.cl todos los días",
+        "Obtén tu descuento ingresando el código SOYDELCHILE al finalizar la compra.",
+        "No acumulable con otras promociones.",
+        "Instagram: @dropit.cl | Facebook: @dropitchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Aguas del Monte Hotel & Spa",
+      "categoria": "Entretención y Deportes",
+      "descuento": "Hasta 50% dto.",
+      "dia": [],
+      "dia_texto": "En tus compras",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Aguas del Monte Hotel & Spa , ofrece espacios de desconexión rodeados de naturaleza a tan sólo 25 minutos de Concepción.",
+        "Somos un lugar que te permitirá desconectarte, relajarte y disfrutar; en espacios de tranquilidad y armonía creados pensando en ti.",
+        "Obtén 20% de descuento en en la lista de masajes & terapias del Spa, todos los días .",
+        "Obtén 50% de descuento en Ticket \"Day Use\" adultos todos los días domingos .",
+        "No acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "Km 7.5 camino a Rafael, Tomé, Región del Biobío, Concepción"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Caktus",
+      "categoria": "Sustentable",
+      "descuento": "25% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Caktus es una marca chilena, que trabaja con artesanos locales, sus productos están hechos a mano y utilizan el cuero de cactus para su confección. El cuero de cactus es un cuero ecológico, vegano, de origen vegetal, que a diferencia de los cueros naturales o sintéticos , no hay maltrato animal, tiene un consumo casi cero de agua, no hay utilización de químicos tóxicos ni derivados del petróleo para su confección.",
+        "Obtén 25% dto en caktus.cl ingresando cupón de descuento Caktusbch al momento de finalizar compra.",
+        "Beneficio no aplica para el valor del despacho del producto.",
+        "Descuento no es acumulable a otras promociones."
       ],
       "sucursales": []
     },
@@ -23275,6 +22475,125 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "ASH",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "ASH es actitud, estilo y sofisticación, cada prenda refleja la esencia de una mujer auténtica, segura y moderna. Diseños que fusionan elegancia atemporal con las tendencias del momento, pensados para acompañarte en cada paso.",
+        "20% dto todos los días en compra presencial y online.",
+        "Para compra presencial solicita tu dto. al momento de pagar.",
+        "Para compra online ingresa ASHBCH como cupón de dto. en ashchile.cl",
+        "No acumulable con otras promociones y/o descuento.",
+        "Excluye colección Cueros.",
+        "Descuento no aplica sobre el valor del despacho.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "AV. PADRE HURTADO SUR #875, DEPTO #C1025, Región Metropolitana, Las Condes",
+        "JORGE ALESSANDRI #3177, Local #E130, Región del Biobío, Talcahuano",
+        "14 NORTE #880, Local #8-B, Región Metropolitana, Independencia",
+        "AVDA JOSE PEDRO ALESSANDRI #1166, Local #3016, Región Metropolitana, Ñuñoa",
+        "ROSARIO NORTE #969, Local #L1-05, Región Metropolitana, Las Condes",
+        "AVDA ANDRES BELLO #2465, DEPTO #2185, Región Metropolitana, Providencia",
+        "AVDA HUANHUALI #105, BLOCK #BA DEPTO #149, Región de Valparaíso, Valparaíso",
+        "BALMACEDA #2355, DEPTO #134, Región Metropolitana, Santiago",
+        "EL ROBLE #770, DEPTO #327 A, Región Metropolitana, Recoleta",
+        "AVDA. RAMÓN PICARTE #422, Local 203, Región de Valparaíso, Viña del Mar"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Bacinari",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "10% dto adicional.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Calzado de cuero hecho en Chile. Diseños de autor únicos donde prima la calidad y la originalidad. Empresa familiar con más de 40 años de experiencia.",
+        "Obtén tu descuento ingresando el código BACINARI10CHILE como cupón de descuento al momento de finalizar la compra en bacinari.com",
+        "Para compras presenciales solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": [
+        "Av. Italia #1449, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Azaleia",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles",
+        "Jueves",
+        "Viernes"
+      ],
+      "dia_texto": "miércoles a viernes",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "20% dto. miércoles a viernes presencial",
+        "Tope de dto. $50.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "LAUTARO 1320, ARAUCANIA, TEMUCO",
+        "Local A-1069 / A-1073, CALLE MAIPU Nro 0110, ATACAMA, COPIAPO",
+        "Local C 241 - 245, ALBERTO SOLARI # 1400, COQUIMBO, LA SERENA",
+        "Local 19, 13 NORTE 871, Valparaiso, VIÑA DEL MAR",
+        "Local 1044, AV. KENNEDY 9001, RM, SANTIAGO",
+        "Local 1092, AV LA DEHESA 1445, RM, SANTIAGO",
+        "Local 283-284, VICUNA MACKENNA 7110, RM, SANTIAGO",
+        "Local 1045, AV.VICU?A MACKENNA #6100, RM, SANTIAGO",
+        "Local 210, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
+        "Local A 106 - 110, AV AMERICO VESPUCIO # 1501, RM, SANTIAGO",
+        "Local 204, CALLE SERRANO N#395, RM, MELIPILLA",
+        "Local 1082, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
+        "Local 116-118-120, SARGENTO CUEVAS #483, OHIGGINS, RANCAGUA",
+        "Local 2180, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
+        "Local 118, AV CIRCUNVALACION ORIENTE N1055, MAULE, TALCA",
+        "Local 54, AV BERNARDO OHIGGINS N201, MAULE, CURICO",
+        "Local 1007, AV. ALEMANIA 0671, ARAUCANIA, TEMUCO",
+        "Local N2084, PLAZA YUNGAY N609, LOS LAGOS, OSORNO",
+        "Local C213 217 221 225, AV. AMERICO VESPUCIO N1501, RM, SANTIAGO"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Burano",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "10% dto. adicional",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Calzado de cuero hecho en Chile. Diseños de autor únicos donde prima la calidad y la originalidad. Empresa familiar con más de 40 años de experiencia.",
+        "Obtén tu descuento ingresando el código BURANO10CHILE como cupón de descuento al momento de finalizar la compra en burano.cl",
+        "Para compras presenciales solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": [
+        "AVENIDA ITALIA 1449, RM, PROVIDENCIA"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Travel Viajes",
       "categoria": "Viajes",
       "descuento": null,
@@ -23283,6 +22602,27 @@
       "canal": null,
       "vigencia": "Promoción válida hasta el 31 de dic de 2026",
       "condiciones": [],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Ducha Segura",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "El rebaje de la tina es un sistema que consiste en adaptar la tina de baño existente de manera que las personas que tienen problemas de movilidad reducida, en especial adultos mayores de tercera y cuarta edad puedan acceder y salir de la ducha de manera segura.",
+        "20% dto. todos los días.",
+        "Agenda visita en duchasegura.cl",
+        "Solicita tu descuento al momento de pagar con tus Tarjetas del Banco.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile.",
+        "No acumulable con otras promociones."
+      ],
       "sucursales": []
     },
     {
@@ -23305,6 +22645,130 @@
       ],
       "sucursales": [
         "Av. Providencia #2124 Local 59, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "ENGINTEL",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto",
+      "dia": [],
+      "dia_texto": "en programas Let´s learn together",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de octubre de 2027.",
+      "condiciones": [
+        "ENGINTEL: The Languages Expert - hace del aprendizaje del idioma un proceso activo mediante el desarrollo de las 4 habilidades, construyendo una solución a la medida de las necesidades del participante. Nuestro sello es diseñar un programa que te permita alcanzar tus metas en forma efectiva y usar el idioma para comunicarte profesional y socialmente. Contamos con un calificado equipo de profesores que hacen posible tu aprendizaje y facilitan la incorporación del idioma en forma efectiva, acompañados de un completo kit de herramientas, plataformas interactivas & amistosas y dashboards de seguimiento & monitoreo de tu progreso. En ENGINTEL podrás encontrar, excelentes programas para profesionales, cursos en áreas especializadas y la mejor metodología.",
+        "Business English 20% descuento, todos los niveles.",
+        "Investment & Finance 20% descuento (requisito de entrada nivel de inglés B1)",
+        "IT & Tech 20% descuento (requisito de entrada nivel de inglés B1)",
+        "Presentations in English 20% descuento (requisito de entrada nivel de inglés B1)",
+        "Let’s Talk 12% descuento todos los niveles",
+        "Obtén tu descuento al momento de pagar con tus tarjetas del Banco, una vez seleccionado el curso, se pondrán en contacto para confirmar curso de interés y requisitos para acceder al mismo.",
+        "No acumulable con otras promociones."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Fabrics",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "Hasta 40% dto.",
+      "dia": [
+        "Martes",
+        "Sábado"
+      ],
+      "dia_texto": "en ropa de cama y baño martes y sábado",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "En Fabrics, encuentras una completa propuesta para ambientar los espacios de tu hogar. Ropa de cama, Telas, Toallas, Sofás, Muebles, Cortinas, Rollers y mucho más.",
+        "Beneficio en compra presencial.",
+        "40% dto. en ropa de cama y baño los días martes.",
+        "Solicita tu dto. al momento de pagar con tus Tarjetas del Chile.",
+        "Beneficio en compra online.",
+        "20% dto. adicional todos los sábados en ropa de cama y baño ingresando los 6 primeros dígitos de tu tarjeta como cupón de descuento en fabrics.cl al momento de finalizar compra.",
+        "No aplica sobre el valor de despacho.",
+        "No acumulable con otros códigos o cupones de descuento.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "San Ignacio #500 Y #300, Local 014-A, Región Metropolitana, Quilicura",
+        "Avda. Andrés Bello #2425, Local 4148 (Cuarto Piso), Región Metropolitana, Providencia",
+        "Avenida Kennedy #9001, Local 3105 (Tercer Piso), Región Metropolitana, Las Condes",
+        "Av. Angamos #02170, Local 126, Región de Antofagasta, Antofagasta",
+        "Avenida Vicente Méndez #1545, Local 1120-1124, Región de Ñuble, Chillán",
+        "Avenida Kennedy #9001, Local 3105 (Tercer Piso), Región Metropolitana, Las Condes",
+        "Avda. Presidente Frei Montalva #9709, Local 103, Región Metropolitana, Quilicura",
+        "Avenida La Dehesa #1445, Local 2062 (Segundo Piso), Región Metropolitana, Lo Barnechea",
+        "Luis Pasteur #6371, Región Metropolitana, Vitacura",
+        "Avenida Kennedy #5413, Local 565 - Piso Diseño (Tercer Piso), Región Metropolitana, Las Condes",
+        "Avda. Larrain #5862, Local A 2085/2089 (Segundo Piso), Región Metropolitana, La Reina",
+        "Avda. Portal de San Pedro #4850, Local 17, Región del Biobío, San Pedro de la Paz",
+        "Avenida Vicuña Mackenna #1681, Región Metropolitana, Santiago",
+        "Avenida Libertad #305 (esquina 4 norte), Región de Valparaíso, Viña del Mar",
+        "Avenida Libertad #1348 - Local 108 (Segundo Piso), Región de Valparaíso, Viña del Mar",
+        "Avenida Jorge Alessandri #3177, Local 105, Región del Biobío, Talcahuano",
+        "Avenida Américo Vespucio #1501, Local B-114b - 118ab-122ab, Región Metropolitana, Cerrillos",
+        "Av. Circunvalación Oriente #1055, Local 2238 -2239, Región del Maule, Talca"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "FCO Motor Services",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "En FCO Motor Services te damos el mejor nivel de calidad en mantenimiento rápido del sector. Entregamos garantía de satisfacción, transparencia y diagnósticos más certeros. Ofrecemos Neumáticos, Balanceo, Alineación, Frenos, Suspensión, Lubricación, Diagnóstico por Scanner y Mantención por Kilometraje multimarca entre muchos otros.",
+        "Obtén 25% dto ingresando el código BCHFCO25 como cupón de descuento al momento de finalizar la compra en fco.cl",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho.",
+        "Descuento valido en el total de la boleta exclusivamente para compras en el local (Av. Las Condes 9285) y en la página web."
+      ],
+      "sucursales": [
+        "Av. Las Condes 9285, RM, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Fondo de Cultura Económica",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [],
+      "dia_texto": "en compra",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "El Fondo de Cultura Económica es una institución editorial del Estado mexicano, que edita, produce, comercializa y promueve obras de la cultura nacional, iberoamericana y universal, a través de redes de distribución propias y ajenas, dentro y fuera de las fronteras mexicanas.",
+        "25% dto en las librerías del Fondo de cultura económica, en editoriales seleccionadas.",
+        "Fondo de cultura económica.",
+        "Editorial Común.",
+        "Libros Mac-Kay.",
+        "Ediciones Godot.",
+        "Ampersand.",
+        "El gato y la caja.",
+        "Editorial Sigilo.",
+        "Leetra.",
+        "Fera.",
+        "Pequeño editor.",
+        "Editorial Columba.",
+        "Ediciones El Naranjo.",
+        "Chai Editora.",
+        "Además",
+        "Obtén 15% dto en el resto de las editoriales.",
+        "Obtén tu dto ingresando los 6 primeros dígitos de tu tarjeta.",
+        "Descuento no aplica en el despacho de la compra.",
+        "Para compra presencial solicita tu descuento al momento de pagar con tus tarjetas del Chile.",
+        "Descuento no es acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "Paseo Bulnes 152, RM, Santiago",
+        "Paseo yugoslavo 176, Valparaíso, Valparaíso"
       ]
     },
     {
@@ -23397,6 +22861,99 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "HEAD",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Marca líder en equipaje, ofrece la mayor variedad de mochilas, maletas, bolsos y accesorios de viaje. Diseñamos productos resistentes, innovadores y funcionales para acompañarte cada día.",
+        "20% dto. todos los días en headchile.com",
+        "Obtén tu descuento ingresando HEADBCH20 como código de dto.",
+        "Descuento no aplica para valor del despacho.",
+        "No acumulable con otras promociones.",
+        "Revisa cobertura de despacho en headchile.com",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Humana",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "30% dto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "jueves",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Humana es una marca chilena de accesorios y carteras femeninas. Nuestras colecciones combinan tendencias globales con un sello propio, ofreciendo bolsos, carteras, joyería y complementos pensados para mujeres que buscan diseño, funcionalidad y un toque distintivo en su día a día.",
+        "30% dto. los jueves en compra presencial y en humanastore.cl",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
+        "Beneficio excluye los días HumanaDays, Cyber Day, Cyber Monday, Black Friday, Gran bazar.",
+        "No acumulable con otras promociones como 2x1, 3x2, 40% o en la segunda unidad y cupones promocionales.",
+        "Descuento no es válido para corners Paris.",
+        "Descuento no aplica para valor del despacho.",
+        "Revisa cobertura de despacho en humanastore.cl",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Cenco Costanera, Andres Bello 2447 nivel 1 local 1509, Región Metropolitana, Providencia",
+        "Mall plaza Egaña, Av. Larraín 5862 nivel 1 local A-1012, Región Metropolitana, La Reina",
+        "Mall Cenco Portal la dehesa, La Dehesa 1445, Región Metropolitana, Lo barnechea",
+        "Mall marina Oriente, Calle 14 norte 976 local 245, Región de Valparaíso, Viña del mar",
+        "Mall plaza Trébol, Av pdte. Jorge Alessandri Rodriguez 3177 nivel 1 Sector Aires local H-120, Región del Bíobio, Talcahuano",
+        "Cenco Osorno, Plaza yungay 609 nivel 2 local 2060, Región de Los Lagos, Osorno"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "ISTANWOOL",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "10% dto. adicional",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Istanwool, un concepto nuevo de alfombras de origen Turco, cuya fabricación mantiene y conserva viva su identidad en cada uno de sus diseños.",
+        "Solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
+        "10% dto. adicional en compra presencial todos los días"
+      ],
+      "sucursales": [
+        "Las Condes Design, Av. Las Condes #9765 Local 112, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Minata Clean Beauty",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "martes",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "MINATA clean beauty es una marca chilena de skincare, reconocida por ofrecer productos de excelente calidad, desarrollados en Estados Unidos y completamente libres de ingredientes tóxicos.",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta del Banco como cupón de descuento al momento de finalizar la compra en minata.cl",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Natura",
       "categoria": "Salud y Belleza",
       "descuento": "10% dto. adicional",
@@ -23465,6 +23022,50 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "AV ODONTOLOGÍA",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta un 60% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Clínica AV Odontología se creó con el propósito de entregar un servicio de excelencia, ubicados en AV Presidente Kennedy 7100, Of 403 en la comuna de Vitacura. Nuestra principal misión es prevenir y resolver las dolencias de los pacientes con la metodología de mínima intervención, ayudándolos de igual forma a mejorar su funcionalidad Bucodental a través de las distintas especialidades que ofrecemos en la clínica, mejorando así la confianza y autoestima al sonreír, con tecnología de vanguardia para poder brindarte una atención de calidad y una grata experiencia en cada visita.",
+        "INCLUYE: DE LUNES A VIERNES",
+        "60% Primera limpieza dental subgingival + Flúor barniz total.",
+        "LUNES:",
+        "30% Odontopediatría.",
+        "25% Estética facial (Botox, Acido Hialurónico, Pink Glow, Mesoterapias, Lipopapadas).",
+        "LUNES, MIÉRCOLES Y VIERNES:",
+        "30% Rehabilitación Oral (Restauraciones en resina, Caries, Coronas, Incrustaciones, Sellantes). Blanqueamiento Dental.",
+        "25% Diseño de Sonrisa (carillas de resina o porcelana) y Prótesis fijas y Removibles.",
+        "LUNES, MARTES Y JUEVES:",
+        "30% Tratamientos de Ortodoncia",
+        "MIÉRCOLES:",
+        "30% Endodoncia y Re tratamientos de Conducto.",
+        "MIÉRCOLES Y JUEVES:",
+        "30% Tratamientos Periodontales.",
+        "VIERNES:",
+        "30% Cirugía Bucal.",
+        "25% Implantes y regeneraciones maxilares.",
+        "CONDICIONES:",
+        "Tratamiento sujeto a previa evaluación clínica.",
+        "Exclusiones: Gastos de laboratorio, Radiografía, pabellón, material de implante, material regenerativo hueso y/o membrana.",
+        "Descuentos NO acumulables con otras promociones.",
+        "Obtén tu descuento al agendar hora vía telefónica indicando ser cliente del Banco de Chile y al pagar con tus tarjetas del Banco de manera presencial.",
+        "No acumulable con otras promociones.",
+        "Los descuentos son asumidos por el comercio.",
+        "Aplica para todas las tarjetas Banco de Chile / Edwards.",
+        "Horarios de Atención: Lunes a viernes de 9:00 a 19:00"
+      ],
+      "sucursales": [
+        "Kennedy #7100 of 403, Región Metropolitana, Vitacura, Correo: vysortodoncia@gmail.com, Teléfono: +56 9 4005 5432"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Salón Mimi",
       "categoria": "Salud y Belleza",
       "descuento": "20% dto",
@@ -23476,7 +23077,7 @@
       ],
       "dia_texto": "lunes a jueves",
       "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
       "condiciones": [
         "En Mimi nos destacamos por ofrecer un servicio excepcional, de alta calidad y personalizado. Nos esforzamos por crear un ambiente relajante y acogedor donde puedas desconectar del estrés diario y disfrutar de un momento de relajación y cuidado personal.",
         "20% dto. lunes a jueves en compra presencial.",
@@ -23502,7 +23103,7 @@
       ],
       "dia_texto": "miércoles",
       "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
       "condiciones": [
         "Sebastian Hair Design, nace el año 2018 como respuesta a un anhelado sueño de su socio fundador Sebastian Gordillo, estilista Argentino que cruza la cordillera buscando mejores horizontes. En sus inicios el salón, se ubico en un pequeño local que llamaba la atención por la calidad de sus estilistas y el diseño interior de sus espacios. Al año de su inauguración y con una creciente clientela, el salón emigra a su nuevas instalaciones en Salvador Reyes 1137, en la ciudad de Antofagasta. Este nuevo salón, cuenta con espacios mucho mas amplios y cómodos, para atender a su distinguida clientela, pero siempre manteniendo la calidez, la confortabilidad y el diseño de sus distintos espacios interiores.",
         "Obtén 20% dto. miércoles en servicios de estilista y compra de productos presencial pagando con tus Tarjetas del Banco.",
@@ -24289,6 +23890,82 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Jansport",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "viernes",
+      "canal": "Online",
+      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. viernes en jansport.cl",
+        "Genera tu código e ingrésalo como cupón en jansport.cl",
+        "Tope de dto. $35.000",
+        "500 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en jansport.cl",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Crocs",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Online",
+      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. domingo en crocs.cl",
+        "Genera tu código e ingrésalo como cupón en crocs.cl",
+        "Tope de dto. $35.000",
+        "3.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica en Colaboraciones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en crocs.cl",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "BURTON",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Online",
+      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. domingo en burton.cl",
+        "Genera tu código e ingrésalo como cupón en burton.cl",
+        "Tope de dto. $35.000",
+        "500 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en burton.cl",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Columbia",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dto.",
@@ -24381,6 +24058,135 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "CAT",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "jueves",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida jueves 3 y 10 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. jueves en compras presenciales.",
+        "Tope de dto. $35.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "2.250 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Local 1B, CALLE OHIGGINS 463, LOS LAGOS, VALDIVIA",
+        "Local 234- L 236, AV. BALMACEDA # 2355, ANTOFAGASTA, ANTOFAGASTA",
+        "Local C-129/C-133/C-137, AV. BALMACEDA # 3242 ., ANTOFAGASTA, CALAMA",
+        "Local BA-126-130, AV. HUANHUALI 105, COQUIMBO, LA SERENA",
+        "Local C-1020 / C-1024 / C1028, CALLE MAIPU N# 0110, ATACAMA, COPIAPO",
+        "Local 287-289, AV. HEROES DE LA CONCEPCION N2555, TARAPACA, IQUIQUE",
+        "Local 9, AVDA. 13 NORTE 853, Valparaiso, VIÑA DEL MAR",
+        "Local 387, AV. KENNEDY 5413, RM, SANTIAGO",
+        "Local 3132, AV. ANDRES BELLO 2425, RM, SANTIAGO",
+        "Local 3170, AV. KENNEDY 9001, RM, SANTIAGO",
+        "Local B3028-3032-B3036, AV. PADRE HURTADO SUR N#875, RM, SANTIAGO",
+        "Local 1077, AV. VICU?A MACKENA N?6100, RM, SANTIAGO",
+        "Local 2016, AV. JOSE PEDRO ALESSANDRI # 1166, RM, SANTIAGO",
+        "Local P-1312/P1308, AV. AMERICO VESPUCIO # 1737, RM, SANTIAGO",
+        "AV. CAMILO HENRIQUEZ 3296 D108-112-116, RM, SANTIAGO",
+        "AV. VICUnA MACKENNA ORIENTE N#7110, RM, SANTIAGO",
+        "Local 386, AV. AMERICO VESPUCIO #399, RM, SANTIAGO",
+        "Local B-3056 / B-3060, AV. LARRAIN N# 5862, RM, SANTIAGO",
+        "Local BA-124/BA-128, AV. AMERICO VESPUCIO N# 1501, RM, SANTIAGO",
+        "Local J1, CARLOS VALDOVINOS 200, RM, SANTIAGO",
+        "Local A2070, AV. JORGE ALESSANDRI 20040, RM, SANTIAGO",
+        "Local 124, AVENIDA INDEPENDENCIA 565, RM, SANTIAGO",
+        "Local 142, CALLE SAN IGNACIO N300, RM, SANTIAGO",
+        "Local 1081, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
+        "Local E 114 - E 116, AV. J. ALESSANDRI #3177, BIO-BIO, TALCAHUANO",
+        "Local 10, AV. BERNARDO O`HIGGINS N# 201, MAULE, CURICO",
+        "Local 107, UNO SUR 1533, MAULE, TALCA",
+        "Local 3046, AV. ALEMANIA # 0671, ARAUCANIA, TEMUCO",
+        "Local 08-02, BARROS ARANA #1068, BIO-BIO, CONCEPCION",
+        "Local 317 A, CALLE EL ROBLE N#770, BIO-BIO, CHILLAN",
+        "Local 1001, CARRETERA EL COBRE PRESIDENTE FREI N750, OHIGGINS, RANCAGUA",
+        "CALLE OHIGGINS N467, LOS RIOS, VALDIVIA",
+        "Local 314-315, VALDIVIA 440, BIO-BIO, LOS ANGELES",
+        "Local 244, CALLE ILLAPEL N#10, LOS LAGOS, PUERTO MONTT",
+        "Local 2032, PLAZA YUNGAY 609, LOS LAGOS, OSORNO"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Azaleia",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Sábado"
+      ],
+      "dia_texto": "sábado",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. sábado en compras presenciales.",
+        "Tope de dto. $35.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "900 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "LAUTARO 1320, ARAUCANIA, TEMUCO",
+        "Local A-1069 / A-1073, CALLE MAIPU Nro 0110, ATACAMA, COPIAPO",
+        "Local C 241 - 245, ALBERTO SOLARI # 1400, COQUIMBO, LA SERENA",
+        "Local 19, 13 NORTE 871, Valparaiso, VIÑA DEL MAR",
+        "Local 1044, AV. KENNEDY 9001, RM, SANTIAGO",
+        "Local 1092, AV LA DEHESA 1445, RM, SANTIAGO",
+        "Local 283-284, VICUNA MACKENNA 7110, RM, SANTIAGO",
+        "Local 1045, AV.VICU?A MACKENNA #6100, RM, SANTIAGO",
+        "Local 210, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
+        "Local A 106 - 110, AV AMERICO VESPUCIO # 1501, RM, SANTIAGO",
+        "Local 204, CALLE SERRANO N#395, RM, MELIPILLA",
+        "Local 1082, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
+        "Local 116-118-120, SARGENTO CUEVAS #483, OHIGGINS, RANCAGUA",
+        "Local 2180, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
+        "Local 118, AV CIRCUNVALACION ORIENTE N1055, MAULE, TALCA",
+        "Local 54, AV BERNARDO OHIGGINS N201, MAULE, CURICO",
+        "Local 1007, AV. ALEMANIA 0671, ARAUCANIA, TEMUCO",
+        "Local N2084, PLAZA YUNGAY N609, LOS LAGOS, OSORNO",
+        "Local C213 217 221 225, AV. AMERICO VESPUCIO N1501, RM, SANTIAGO"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Crocs",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida domingo 6 y 13 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. domingo en compras presenciales.",
+        "Tope de dto. $35.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "1.150 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica en Colaboraciones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "AV PRESIDENTE KENNEDY #9001, LOCAL 2012 ALTO LAS CONDES, Región Metropolitana, Las Condes",
+        "AV. LIBERTAD #1348, LOCAL 236 MARINA ARAUCO, Región de Valparaíso, Viña del Mar"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Raindoor",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -24421,6 +24227,24 @@
         "Alemania 0671, Depto. N°1217 Temuco, Región de La Araucanía, Temuco",
         "Av. San Juan 131, Local 22 Paseo Parque Machalí, Región de O´Higgins, Machalí"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Visa Days | Navidad",
+      "categoria": "Entretención y Deportes",
+      "descuento": "Hasta 40% dto.",
+      "dia": [],
+      "dia_texto": "en Tiendas Adheridas pagando con tus Tarjetas VISA Banco de Chile",
+      "canal": null,
+      "vigencia": "Promoción válida únicamente para compras presenciales realizadas los días 4 y 5 de diciembre de 2026.",
+      "condiciones": [
+        "Celebra esta Navidad con descuentos exclusivos pagando con tus Tarjetas Visa. Promoción válida viernes 4 y sábado 5 de diciembre de 2026 pagando con tus Tarjetas de Crédito y Débito Banco de Chile.",
+        "HASTA 40% dto en TIENDAS ADHERIDAS en compras presenciales.",
+        "Pagar presencialmente con una tarjeta Visa en los comercios adheridos participantes.",
+        "Viernes 4 y sábado 5 de diciembre de 2026 en Mall Marina, Mall Curicó, Mall del Centro Concepción, Parque Arauco, Arauco Maipú.",
+        "Marcas Adheridas: The Body Shop, Lippi, HOKA, Bamers, Oakley, Haka Honu, Ésika, Sei, KARÜN y Studio F ¡Entre muchas más!"
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -25168,6 +24992,267 @@
       ]
     },
     {
+      "banco": "Banco de Chile",
+      "comercio": "Azaleia",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles",
+        "Jueves",
+        "Viernes"
+      ],
+      "dia_texto": "miércoles, jueves y viernes en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "Descarga de códigos no se encuentra disponible por Cyber. Obtén 20% de descuento con un tope de $50.000 en azaleia.cl",
+        "Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con factura y en cambios."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Azaleia",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Sábado"
+      ],
+      "dia_texto": "sábado",
+      "canal": "Online",
+      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. sábado en azaleia.cl",
+        "Genera tu código e ingrésalo como cupón en azaleia.cl",
+        "Tope de dto. $35.000",
+        "1.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en azaleia.cl",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "KEYPA",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Productos concentrados en ácido hialurónico, Sérum de rostro para pieles jóvenes y maduras, Contorno de ojos y labios, Crema facial reafirmante, Sérum despigmentante.",
+        "Obtén tu descuento ingresando el código KeypaBCH como cupón de descuento al momento de finalizar la compra en keypacosmeticos.cl",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Varvacoa",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "Hasta 20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días en compra",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Varvacoa es una empresa chilena que se especializa en la fabricación de parrillas premium a medida, ofreciendo una amplia gama de productos, desde parrillas de quincho clásicas hasta modelos portátiles y de camping. Sus parrillas destacan por la alta calidad de los materiales, especialmente el acero inoxidable, y un diseño que combina funcionalidad y durabilidad. Además, Varvacoa proporciona un servicio personalizado, asegurándose de que cada cliente obtenga una parrilla adaptada a sus necesidades específicas.",
+        "Compras presenciales:",
+        "20% de descuento en categoría Stove.",
+        "10% de descuento en equipamientos quincho estándar.",
+        "10% de descuento en Kit Modulares.",
+        "7% de descuento en Parrillas a Carbón.",
+        "7% de descuento en Parrillas a gas.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho.",
+        "Para obtener beneficio en sucursales, solicita tu descuento al momento de pagar con tus tarjetas del Banco.",
+        "Comprar online:",
+        "12% dcto. en todo el sitio.",
+        "Descuento no aplica al valor del despacho.",
+        "Para obtener beneficio en varvacoa.cl ingresa los seis primeros dígitos de tus tarjetas del banco como cupón de descuento al finalizar compra."
+      ],
+      "sucursales": [
+        "Parque Arauco, Local 339A (Piso 3, Saliendo de Falabella), Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Bsoul",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "viernes",
+      "canal": "Online",
+      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. viernes en bsoul.com",
+        "Genera tu código e ingrésalo como cupón en bsoul.com",
+        "Tope de dto. $35.000",
+        "2.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en bsoul.com",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "BSoul",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "viernes",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida viernes 4 y 11 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. viernes en compras presenciales.",
+        "Tope de dto. $35.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "850 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Local 108 NIVEL2, JUAN SOLER MANFREDINI N131, LOS LAGOS, PUERTO MONTT",
+        "Local 133 2DO NIVEL, AV. LIBERTAD #1348, Valparaiso, VIÑA DEL MAR",
+        "Local 274, AV. KENNEDY N5413, RM, SANTIAGO",
+        "Local 119, AVDA LAS CONDES # 13451, RM, SANTIAGO",
+        "Local 3083, AV. KENNEDY #9001, RM, SANTIAGO"
+      ]
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Hertz",
+      "categoria": "Viajes",
+      "descuento": "30% dcto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Rent a car",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en tiendas y www.hertz.cl",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Solo es a la tarifa tiempo / kilometro. No se extiende a otros productos ofrecidos por Hertz Chile.",
+        "Cupón de descuento: SANTANDER30",
+        "No acumulable a otros descuentos.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "La Mesa",
+      "categoria": "Sabores",
+      "descuento": null,
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "50% de dcto. todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Restaurante de comfort food con una carta de carnes, pescados, mariscos y vegetales pensada para compartir.",
+        "Exclusivo con tus Tarjetas de Crédito Santander American Express.",
+        "Válido para consumo en local.",
+        "Alonso de Córdova 2767, Vitacura.",
+        "El descuento no aplica en tienda ni botellas.",
+        "Tope de descuento de $50.000.",
+        "No acumulable a otras promociones.",
+        "Se excluyen propinas, menús, happy hours.",
+        "Descuento válido todos los miércoles desde el 01 de diciembre de 2026 hasta el 28 de febrero de 2027, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Teatro Municipal 2027",
+      "categoria": "Musica",
+      "descuento": "20% dcto.",
+      "dia": [],
+      "dia_texto": "en entradas más 3 cuotas sin intéres",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Nueva temporada 2027, preventa exclusiva clientes Banco Santander.",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido online o en la ticketera del Teatro Municipal.",
+        "Tope de 2 entradas por RUT de cliente.",
+        "(CAE) de 1,19% y Monto Total a pagar de $1.001.980 anunciados son ejemplares y corresponden a compra de monto de $1.000.000, cursada en modalidad de pago de 3 cuotas mensuales",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "No acumulable con otras promociones.",
+        "Promoción válida para compras realizadas vía web o presencialmente en Ticketera del Municipal con tope de 2 entradas por RUT de cliente, exclusivo pagando con Tarjetas Santander ingresando los primeros 6 dígitos de la Tarjeta o presentando tu tarjeta al momento de la compra. Descuento no aplica al cargo por servicio. Teatro Municipal de Santiago no se responsabiliza por transacciones realizadas fuera del canal de venta oficial. La garantía, servicio y calidad del producto es de exclusiva responsabilidad de Teatro Municipal de Santiago y de la venta de entradas es Ticketera del Municipal, sin responsabilidad para Banco Santander Chile ni en la ulterior atención que ello demande. Promoción válida entre el 27 de noviembre al 31 de diciembre de 2026, exclusiva para Clientes titulares de Tarjeta de Crédito The Platinum Card American Express, WorldMember Limited, WorldMember, Platinum, Gold Santander LATAM Pass y Santander Life. Carga Anual Equivalente (CAE) de 1,19% y Monto Total a pagar de $1.001.980 anunciados son ejemplares y corresponden a compra de monto de $1.000.000, cursada en modalidad de pago de 3 cuotas mensuales, y consideran impuestos. Las compras en cuotas están afectas a impuesto al crédito el cual será de cargo del Cliente. Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto, son de exclusiva responsabilidad del comercio adherido a la promoción no cabiéndole a Banco Santander Chile intervención alguna en ello, ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "VIDACEL",
+      "categoria": "Cuotas Sin Interés",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "25 a 36 cuotas sin interés",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "VIDACEL",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Válido en sucursales",
+        "CAE 1,53% Calculado por un monto referencial de compra de $1.000.000 en 36 cuotas. Costo total del Crédito: $1.023.760. Operación afecta a impuesto al crédito a cargo del cliente.",
+        "No acumulable a otras promociones.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Fork",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "todos los viernes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Platos preparados todos los días, frescos y sin conservantes!",
+        "40% descuento:",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en tiendas Fork pagando con tu tarjeta Santander. Y en Forkchile.cl ingresando los primeros 6 dígitos de tu tarjeta en el botón \"CÓDIGO PROMO\" al momento de pagar.",
+        "Tope de dcto. de $40.000.",
+        "No acumulable con otras promociones; Productos seleccionados en https://forkchile.cl/categoria/191/descuento-santander",
+        "Aplica a productos Fork seleccionados: platos refrigerados individuales y familiares (excepto ensaladas, wraps y platos livianos, salmón a la gremolata y beef bourguignon), sopas, quiches individuales y familiares, sándwiches, cocktail congelado Fork, postres individuales y postres familiares (excepto tortas).",
+        "Descuento aplicable únicamente a los productos incluidos en la categoría \"Descuento Santander\", no incluye productos de otras categorías.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
       "banco": "Banco Santander",
       "comercio": "Farmex",
       "categoria": "Retail y Otras Marcas",
@@ -25236,30 +25321,6 @@
         "Tope de descuento de $50.000",
         "Para hacer efectivo el descuento debe ser solicitado mostrando y pagando con tus Tarjetas Santander.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "La Mesa",
-      "categoria": "Sabores",
-      "descuento": null,
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "50% de dcto. todos los miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Restaurante de comfort food con una carta de carnes, pescados, mariscos y vegetales pensada para compartir.",
-        "Exclusivo con tus Tarjetas de Crédito Santander American Express.",
-        "Válido para consumo en local.",
-        "Alonso de Córdova 2767, Vitacura.",
-        "El descuento no aplica en tienda ni botellas.",
-        "Tope de descuento de $50.000.",
-        "No acumulable a otras promociones.",
-        "Se excluyen propinas, menús, happy hours.",
-        "Descuento válido todos los miércoles desde el 01 de diciembre de 2026 hasta el 28 de febrero de 2027, ambas fechas inclusive, para consumos realizados en el establecimiento en el horario de atención de público del restaurante. Exclusivo para clientes que paguen con las Tarjetas de Crédito Santander de American Express indicadas seguidamente y que soliciten el descuento al momento de pagar presencialmente. Beneficio consistente en un descuento de un 50% del total del consumo (excluida propina) con un tope de $50.000.- diarios por cuenta y por mes. Beneficio no aplicable: (a) Al consumo de cigarrillos y de cualquier otro producto de tabaco y, (b) A consumos hechos por un mismo grupo de personas que pagan el total dividido o por mesa. El consumo podrá pagarse utilizando más de una de las Tarjetas American Express® incluidas en el beneficio. Las Tarjetas Santander de American Express admitidas son: The Platinum Card®, WorldMember Limited ECO, WorldMember ECO y Platinum LATAM Pass ECO. No se aceptarán las tarjetas de formato horizontal. Ni American Express ni Servicios Empresariales Orsan S.A. se responsabilizan por los productos y/o servicios ofrecidos por los establecimientos y/o adquiridos en ellos. Descuento no acumulable e intransferible. No válido para consumos para llevar, delivery o pedidos a través de plataformas externas. El comercio se reserva el derecho de aplicar el beneficio en días festivos, feriados y con significancia comercial, sea general o particular del restorán. Listado de establecimientos adheridos en www.AmericanExpress.cl. American Express es una marca de American Express. Las Tarjetas son emitidas por Banco Santander bajo licencia de American Express."
       ],
       "sucursales": []
     },
@@ -28662,29 +28723,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Hertz",
-      "categoria": "Viajes",
-      "descuento": "30% dcto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Rent a car",
-        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en tiendas y www.hertz.cl",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Solo es a la tarifa tiempo / kilometro. No se extiende a otros productos ofrecidos por Hertz Chile.",
-        "Cupón de descuento: SANTANDER30",
-        "No acumulable a otros descuentos.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Hair complements",
       "categoria": "Salud y Belleza",
       "descuento": "20% dcto",
@@ -30805,24 +30843,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Bipsolar",
-      "categoria": "Cuotas Sin Interés",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "3 a 48 cuotas sin interés",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Instala paneles solares en tu hogar y disfruta de energía limpia, sostenible y económica.",
-        "Exclusivo pagando con tus Tarjetas de Crédito Santander y Tarjetas de Crédito Santander Empresas.",
-        "Válido online",
-        "CAE 1,54% y Monto Total a pagar de $1.031.680, anunciados son ejemplares y corresponden a compra de monto de $1.000.000 cursada en modalidad de pago de 48 cuotas mensuales, y consideran impuestos.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Solei",
       "categoria": "Cuotas Sin Interés",
       "descuento": null,
@@ -30977,26 +30997,6 @@
         "Sin tope de descuento.",
         "Exclusivo en Pasta dental Natural Menta S/Flúor con adición de Hidroxiapatita (HA).",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "VIDACEL",
-      "categoria": "Cuotas Sin Interés",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "25 a 36 cuotas sin interés",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "VIDACEL",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido en sucursales",
-        "Acumulación de 1 milla adicional por dólar gastado exclusivo pagando con tarjetas de crédito Santander LATAM Pass.",
-        "CAE 1,53% Calculado por un monto referencial de compra de $1.000.000 en 36 cuotas. Costo total del Crédito: $1.023.760. Operación afecta a impuesto al crédito a cargo del cliente.",
-        "No acumulable a otras promociones.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
       ],
       "sucursales": []
     },
