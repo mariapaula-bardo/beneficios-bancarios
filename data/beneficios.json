@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T19:30",
+  "actualizado": "2026-12-05T19:00",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -24230,24 +24230,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Visa Days | Navidad",
-      "categoria": "Entretención y Deportes",
-      "descuento": "Hasta 40% dto.",
-      "dia": [],
-      "dia_texto": "en Tiendas Adheridas pagando con tus Tarjetas VISA Banco de Chile",
-      "canal": null,
-      "vigencia": "Promoción válida únicamente para compras presenciales realizadas los días 4 y 5 de diciembre de 2026.",
-      "condiciones": [
-        "Celebra esta Navidad con descuentos exclusivos pagando con tus Tarjetas Visa. Promoción válida viernes 4 y sábado 5 de diciembre de 2026 pagando con tus Tarjetas de Crédito y Débito Banco de Chile.",
-        "HASTA 40% dto en TIENDAS ADHERIDAS en compras presenciales.",
-        "Pagar presencialmente con una tarjeta Visa en los comercios adheridos participantes.",
-        "Viernes 4 y sábado 5 de diciembre de 2026 en Mall Marina, Mall Curicó, Mall del Centro Concepción, Parque Arauco, Arauco Maipú.",
-        "Marcas Adheridas: The Body Shop, Lippi, HOKA, Bamers, Oakley, Haka Honu, Ésika, Sei, KARÜN y Studio F ¡Entre muchas más!"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Farmacias Cruz Verde",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta 40% dto.",
@@ -25140,6 +25122,43 @@
         "Local 119, AVDA LAS CONDES # 13451, RM, SANTIAGO",
         "Local 3083, AV. KENNEDY #9001, RM, SANTIAGO"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Visa Days | Navidad",
+      "categoria": "Entretención y Deportes",
+      "descuento": "Hasta 40% dto.",
+      "dia": [],
+      "dia_texto": "en Tiendas Adheridas pagando con tus Tarjetas VISA Banco de Chile",
+      "canal": null,
+      "vigencia": "Promoción válida únicamente para compras presenciales realizadas los días 4 y 5 de diciembre de 2026.",
+      "condiciones": [
+        "Celebra esta Navidad con descuentos exclusivos pagando con tus Tarjetas Visa. Promoción válida viernes 4 y sábado 5 de diciembre de 2026 pagando con tus Tarjetas de Crédito y Débito Banco de Chile.",
+        "HASTA 40% dto en TIENDAS ADHERIDAS en compras presenciales.",
+        "Pagar presencialmente con una tarjeta Visa en los comercios adheridos participantes.",
+        "Viernes 4 y sábado 5 de diciembre de 2026 en Mall Marina, Mall Curicó, Mall del Centro Concepción, Parque Arauco, Arauco Maipú.",
+        "Marcas Adheridas: The Body Shop, Lippi, HOKA, Bamers, Oakley, Haka Honu, Ésika, Sei, KARÜN y Studio F ¡Entre muchas más!"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Visa Days",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dcto.",
+      "dia": [],
+      "dia_texto": "Hasta  en tiendas adheridas",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Hasta 40% de descuento en tiendas adheridas",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander Visa.",
+        "Válido en tiendas seleccionadas de mall marina, mall curicó, mall centro Concepción, Parque Arauco y Arauco Maipú.",
+        "Marcas destacadas: The Body Shop, Lippi, HOKA, Bamers, Oakley, Haka Honu, Ésika, Sei, KARÜN y Studio F , ¡entre muchas más!",
+        "No acumulable a otras promociones.",
+        "Válido solo para compras presenciales realizadas en Mall Marina (Av. Libertad 1348, Viña del Mar), Mall Curicó (Av. O’Higgins 201, Curicó), Mall del Centro Concepción (Barros Arana 1068, Concepción), Mall Parque Arauco (Av. Pdte. Kennedy 5413, Las Condes) y Mall Arauco Maipú (Av. Américo Vespucio 399, Maipú) en comercios adheridos, pagando con Tarjetas de Crédito, Débito y Prepago Visa. Vigencia: 4 y 5 de diciembre de 2026. Descuentos y promociones entregados por las tiendas son de su exclusiva responsabilidad. Visa no es responsable de los descuentos ni promociones entregados por las tiendas."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco Santander",
