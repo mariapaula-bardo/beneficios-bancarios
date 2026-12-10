@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T22:09",
+  "actualizado": "2026-12-10T01:11",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -1652,30 +1652,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Pristino",
-      "categoria": "Sabores",
-      "descuento": "50% dto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "viernes de diciembre",
-      "canal": null,
-      "vigencia": "Promoción válida desde el 01 al 31 de diciembre de 2026.",
-      "condiciones": [
-        "Válido para consumo presencial 50% dto pagando con Tarjetas Visa Infinite. todos los viernes de diciembre",
-        "Descuento no válido sábado 4 de abril (cierre por feriado)",
-        "Solicita el descuento al momento de pagar en el restaurant.",
-        "Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA INFINITE del Chile.",
-        "No acumulable con otras promociones.",
-        "Te sugerimos realizar reserva para consumo presencial.",
-        "Tope dto. $65.000 por mesa"
-      ],
-      "sucursales": [
-        "El Coihue 3807, Región Metropolitana, El Coihue 3807"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "The Wall",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -1949,31 +1925,6 @@
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Orquídea",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [
-        "Lunes"
-      ],
-      "dia_texto": "lunes en todos los hilados Orquídea y Retwisst",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Sumérgete en el placer de crear con Lanas Orquídea! Aquí encontrarás todo lo que necesitas para tus tejidos, bordados, costuras y manualidades.",
-        "25% dto. lunes en todos los hilados Orquídea y Retwisst.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica en accesorios.",
-        "Solicita tu descuento al momento de pagar con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "El Roble #1077, Región Metropolitana, Recoleta",
-        "Av.Manquehue Sur #31, Local 437 primer piso, Región Metropolitana, Las Condes",
-        "Av. Andrés Bello #2447, Local 248 PB, Región Metropolitana, Providencia",
-        "Av. Jorge Alessandri #3177, Local C-207 segundo piso, Región del Biobío, Concepción"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -7365,49 +7316,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "CONEY JUMP + YUKIDS",
-      "categoria": "Entretención y Deportes",
-      "descuento": "35% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "En los 40 minutos de juego todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "¡Descubre la magia de Coney Park! Nuestros centros de entretenimiento familiar son el lugar perfecto para disfrutar al máximo con tus seres queridos. Sumérgete en un mundo lleno de diversión, alegría y color. ¡Ven y vive la experiencia Coney Park!",
-        "Obtén descuento al momento de pagar con tus tarjetas del Banco.",
-        "No acumulable con otras promociones.",
-        "Es necesario contar con calcetines antideslizantes.",
-        "Solicita descuento al momento de pagar.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Av. Pedro Aguirre Cerda #10578, Región de Antofagasta, Antofagasta",
-        "Av. Balmaceda #3242 Modulo MP 215, Región de Antofagasta, Calama",
-        "Calle Maipú #0110, Local A2016, Región de Atacama, Copiapó",
-        "Varela #1524, Región de Coquimbo, Coquimbo",
-        "Barros Luco #105, Región de Valparaíso, San Antonio",
-        "Av. La Florida #8988, Región Metropolitana, La Florida",
-        "Av. Jose Alcalde Delano #10492, Región Metropolitana, Lo Barnechea",
-        "Mar Tirreno #3349, Modulo 05, Región Metropolitana, Peñalolén",
-        "Pdte. Jorge Alessandri Rodríguez #20040, Región Metropolitana, San Bernardo",
-        "Av. Camilo Henríquez #3692 MP 2040, Región Metropolitana, Puente Alto",
-        "Av. Carlos Valdovinos #200, Región Metropolitana, San Joaquín",
-        "Av. Libertador Bernardo OHiggins #3470, Región Metropolitana, Estación Central",
-        "Av. Lo Espejo #943, Región Metropolitana, Maipú",
-        "Camino A Melipilla #15900, Región Metropolitana, Maipú",
-        "Av. Américo Vespucio #399, Región Metropolitana, Maipú",
-        "Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
-        "Carretera General San Martín #050, Local 3, Región Metropolitana, Quilicura",
-        "Av. Los Carrera #754, Piso 4 Local 409, Región de Valparaíso, Quilpué",
-        "Paseo Ross Valparaíso Patio De Comidas, Región de Valparaíso, Valparaíso",
-        "Av. Argentina #540, Región de Valparaíso, Valparaíso",
-        "Sta. Teresa #638, Región de Valparaíso, Los Andes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Cinépolis",
       "categoria": "Entretención y Deportes",
       "descuento": "Canjea tus Dólares-Premio",
@@ -7489,33 +7397,6 @@
       ],
       "sucursales": [
         "Ilanes 86, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Marathon",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto. adicional",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles en categoría zapatillas",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Marathon es una marca especializada en la venta de productos deportivos de las principales marcas internacionales, ofreciendo una amplia gama de artículos para diversas disciplinas, como zapatillas, ropa deportiva y accesorios.",
-        "20% dto. adicional miércoles presencial y online en categoría zapatillas.",
-        "Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile.",
-        "Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl",
-        "Descuento no aplica sobre el valor del despacho.",
-        "Beneficio no es válido para el Outlet de Estación Central."
-      ],
-      "sucursales": [
-        "Parque Arauco Nivel 1, Avenida Presidente Kennedy #5413, Región Metropolitana, Las Condes",
-        "Costanera Center Nivel 3, Avenida Andrés Bello #2425, Región Metropolitana, Providencia",
-        "Avenida Vicuña Mackena Oriente #6100, Local 2203 Cenco Florida (Ex florida center), Región Metropolitana, La Florida",
-        "Av. Américo Vespucio #399, local 415-B, Región Metropolitana, Maipú",
-        "Benidorm #961, Local 278 - 280, Región de Valparaíso, Viña del Mar"
       ]
     },
     {
@@ -8372,37 +8253,6 @@
         "Nueva Costanera #3900, MOD 292, Región Metropolitana, Vitacura",
         "Vitacura #6195, Local 74, Región Metropolitana, Vitacura",
         "Av. Presidente Kenney #5413, Nivel 1 Local 87-A, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Portal Ortodoncia de Chile",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta 77% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Portal de Ortodoncia de Chile cuenta con sedes en Santiago y Providencia, ofreciendo tratamientos especializados en ortodoncia y odontología integral. Sus convenios y descuentos permiten un acceso más amplio a la atención dental.",
-        "Instalación Brackets metálicos.",
-        "Control Brackets estéticos",
-        "Control Brackets metálicos.",
-        "Estudio inicial ortodoncia quirúrgica.",
-        "Control de contención.",
-        "Micro tornillos.",
-        "65% dto. en restauración que incluye implante, un control, conexión Quirúrgica, corona+ control de Rehabilitación",
-        "46% dto en Higiene + diagnóstico",
-        "33% dto en instalación Brackets Metálicos",
-        "33% dto en Diagnóstico + Flúor + 4 sellantes",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "ANTONIO VARAS 445, Región Metropolitana, PROVIDENCIA"
       ]
     },
     {
@@ -10153,31 +10003,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "La Pesca De Los Mekis",
-      "categoria": "Sabores",
-      "descuento": "30% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre 2026.",
-      "condiciones": [
-        "La Pesca De Los Mekis ofrece una gran variedad de mariscos frescos, congelados y platos preparados, destacando por su calidad y frescura.",
-        "30% dto. lunes a miércoles presencial.",
-        "Solicita tu descuento de pagar con tus Tarjetas del Chile.",
-        "Excluye festivos.",
-        "No acumulable con otras promociones.",
-        "Excluye días feriados, Semana del día de los enamorados, Semana Santa, Semana Fiestas Patrias, Semana Pascua y Semana Año Nuevo."
-      ],
-      "sucursales": [
-        "Camino Los Trapenses #2140, local 103C Megacentro Los Trapenses, Región Metropolitana, Lo Barnechea"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Rauka",
       "categoria": "Retail y Otras Marcas",
       "descuento": "15% dto adicional.",
@@ -10956,26 +10781,6 @@
       "sucursales": [
         "Volcán Hornopirén #549, Región de Los Lagos, Osorno"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Salones VIP Banco de Chile Lounge Internacional",
-      "categoria": "Viajes",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Conoce tus beneficios",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Tenemos 4 Salones VIP Banco de Chile Lounge en el Aeropuerto internacional de Santiago. Estos salones estan inspirados en el paisaje de nuestro país, fueron diseñados por la reconocida oficina de Pininfarina estando a la vanguardia en diseño, modernidad y comodidad, brindado la más cómoda experiencia antes de abordar tu vuelo. Cuentan con un servicio gastronómico de primer nivel, espacios de descanso, barra y más. Se ubican en los espigones C, D, E y F del nuevo Aeropuerto Internacional. Te invitamos a vivir esta nueva experiencia de diseño y comodidad en tu próximo viaje.",
-        "Puedes comprar tu acceso a tarifa preferencial por $22.990",
-        "Puedes comprar tu acceso a tarifa preferencial si tienes Tarjeta Black, Signature o Infinite por $15.990",
-        "Puedes canjear tu acceso por 40 Dólares-Premio",
-        "Precio referencial $63.000",
-        "Además, si lo necesitas puedes comprar tu acceso en tienda.travel.cl o con tu ejecutiva Travel Club.",
-        "Puedes canjear tu acceso por 40 Dólares-Premio Precio referencial $63.000"
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -13491,6 +13296,26 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Salones VIP Banco de Chile Lounge Internacional",
+      "categoria": "Viajes",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Conoce tus beneficios",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "Tenemos 4 Salones VIP Banco de Chile Lounge en el Aeropuerto internacional de Santiago. Estos salones estan inspirados en el paisaje de nuestro país, fueron diseñados por la reconocida oficina de Pininfarina estando a la vanguardia en diseño, modernidad y comodidad, brindado la más cómoda experiencia antes de abordar tu vuelo. Cuentan con un servicio gastronómico de primer nivel, espacios de descanso, barra y más. Se ubican en los espigones C, D, E y F del nuevo Aeropuerto Internacional. Te invitamos a vivir esta nueva experiencia de diseño y comodidad en tu próximo viaje.",
+        "Puedes comprar tu acceso a tarifa preferencial por $22.990",
+        "Puedes comprar tu acceso a tarifa preferencial si tienes Tarjeta Black, Signature o Infinite por $15.990",
+        "Puedes canjear tu acceso por 40 Dólares-Premio",
+        "Precio referencial $63.000",
+        "Además, si lo necesitas puedes comprar tu acceso en tienda.travel.cl o con tu ejecutiva Travel Club.",
+        "Puedes canjear tu acceso por 40 Dólares-Premio Precio referencial $63.000"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Liola",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -14822,6 +14647,26 @@
       "sucursales": [
         "Km 3 Ruta F30-E,Quintero, (Punta Piedra ,Playa Ritoque), Región de Valparaiso, Ritoque"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "La Barra",
+      "categoria": "Sabores",
+      "descuento": "20% dto. adicional",
+      "dia": [],
+      "dia_texto": "del 9 al 11 de diciembre",
+      "canal": null,
+      "vigencia": "Promoción válida del 9 al 11 de diciembre de 2026.",
+      "condiciones": [
+        "20% dto. adicional a otros descuentos pagando con tus Tarjetas del Chile del 9 al 11 de diciembre en labarra.cl y App La Barra.",
+        "Ingresa a labarra.cl o App La Barra.",
+        "Paga a través del Botón de Pago Banco de Chile con tus Tarjetas de Crédito o Débito del Banco de Chile. ¡Recibe tu pedido y disfruta!",
+        "2 transacciones por cliente durante la vigencia de la promoción.",
+        "Tope de dto. $60.000 por transacción.",
+        "Paga en 3 cuotas sin interés.",
+        "Tus compras en esta campaña tienen doble acumulación de Dólares-Premio."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -17703,26 +17548,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "DBS",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre 2026.",
-      "condiciones": [
-        "20% dto. miércoles en dbs.cl , ingresando los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "No acumulable con otras promociones, descuentos y/o cupones.",
-        "Excluye campañas Cyber, Black Friday y Giftcards.",
-        "Revisa cobertura de despacho en dbs.cl",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Aethos",
       "categoria": "Salud y Belleza",
       "descuento": "20% dto.",
@@ -18410,6 +18235,26 @@
       "sucursales": [
         "Terrazas San Cristobal, Constitución #241, Región Metropolitana, Providencia"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "DBS",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre 2027.",
+      "condiciones": [
+        "20% dto. miércoles en dbs.cl , ingresando los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
+        "No acumulable con otras promociones, descuentos y/o cupones.",
+        "Excluye campañas Cyber, Black Friday y Giftcards.",
+        "Revisa cobertura de despacho en dbs.cl",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -19144,25 +18989,6 @@
         "Mall Vivo Imperio, Huerfanos #830 Local 1048, Región Metropolitana, Santiago",
         "EVERLAST PLAZA EL TREBOL, AV. JORGE ALESANDRI N° 3177 LOCAL H164-168, Región del Biobío, TALCAHUANO"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Pichara",
-      "categoria": "Salud y Belleza",
-      "descuento": "Hasta 40% dto.",
-      "dia": [],
-      "dia_texto": "en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal.",
-        "40% dto. los jueves en maquillaje.",
-        "20% dto. los martes en el resto de la tienda online.",
-        "Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl",
-        "No acumulable con otras promociones.",
-        "Excluye productos eléctricos y muebles."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -21559,6 +21385,31 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "La Pesca De Los Mekis",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre 2027.",
+      "condiciones": [
+        "La Pesca De Los Mekis ofrece una gran variedad de mariscos frescos, congelados y platos preparados, destacando por su calidad y frescura.",
+        "30% dto. lunes a miércoles presencial.",
+        "Solicita tu descuento de pagar con tus Tarjetas del Chile.",
+        "Excluye festivos.",
+        "No acumulable con otras promociones.",
+        "Excluye días feriados, Semana del día de los enamorados, Semana Santa, Semana Fiestas Patrias, Semana Pascua y Semana Año Nuevo."
+      ],
+      "sucursales": [
+        "Camino Los Trapenses #2140, local 103C Megacentro Los Trapenses, Región Metropolitana, Lo Barnechea"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Geomar",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -21641,6 +21492,37 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Portal Ortodoncia de Chile",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 77% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Portal de Ortodoncia de Chile cuenta con sedes en Santiago y Providencia, ofreciendo tratamientos especializados en ortodoncia y odontología integral. Sus convenios y descuentos permiten un acceso más amplio a la atención dental.",
+        "Instalación Brackets metálicos.",
+        "Control Brackets estéticos",
+        "Control Brackets metálicos.",
+        "Estudio inicial ortodoncia quirúrgica.",
+        "Control de contención.",
+        "Micro tornillos.",
+        "65% dto. en restauración que incluye implante, un control, conexión Quirúrgica, corona+ control de Rehabilitación",
+        "46% dto en Higiene + diagnóstico",
+        "33% dto en instalación Brackets Metálicos",
+        "33% dto en Diagnóstico + Flúor + 4 sellantes",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "ANTONIO VARAS 445, Región Metropolitana, PROVIDENCIA"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Tortas Amelia",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -21717,6 +21599,76 @@
         "Midmall, Camino a Melipilla #15.600, Región Metropolitana, Maipú",
         "Mall easton, Av.Presidente Eduardo Frei Montalva #9709, Región Metropolitana, Quilicura",
         "Los domínicos, Av. Padre Hurtado Sur #875, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Marathon",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto. adicional",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles en categoría zapatillas",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Marathon es una marca especializada en la venta de productos deportivos de las principales marcas internacionales, ofreciendo una amplia gama de artículos para diversas disciplinas, como zapatillas, ropa deportiva y accesorios.",
+        "20% dto. adicional miércoles presencial y online en categoría zapatillas.",
+        "Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile.",
+        "Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl",
+        "Descuento no aplica sobre el valor del despacho.",
+        "Beneficio no es válido para el Outlet de Estación Central."
+      ],
+      "sucursales": [
+        "Parque Arauco Nivel 1, Avenida Presidente Kennedy #5413, Región Metropolitana, Las Condes",
+        "Costanera Center Nivel 3, Avenida Andrés Bello #2425, Región Metropolitana, Providencia",
+        "Avenida Vicuña Mackena Oriente #6100, Local 2203 Cenco Florida (Ex florida center), Región Metropolitana, La Florida",
+        "Av. Américo Vespucio #399, local 415-B, Región Metropolitana, Maipú",
+        "Benidorm #961, Local 278 - 280, Región de Valparaíso, Viña del Mar"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "CONEY JUMP + YUKIDS",
+      "categoria": "Entretención y Deportes",
+      "descuento": "35% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "En los 40 minutos de juego todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "¡Descubre la magia de Coney Park! Nuestros centros de entretenimiento familiar son el lugar perfecto para disfrutar al máximo con tus seres queridos. Sumérgete en un mundo lleno de diversión, alegría y color. ¡Ven y vive la experiencia Coney Park!",
+        "Obtén descuento al momento de pagar con tus tarjetas del Banco.",
+        "No acumulable con otras promociones.",
+        "Es necesario contar con calcetines antideslizantes.",
+        "Solicita descuento al momento de pagar.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. Pedro Aguirre Cerda #10578, Región de Antofagasta, Antofagasta",
+        "Av. Balmaceda #3242 Modulo MP 215, Región de Antofagasta, Calama",
+        "Calle Maipú #0110, Local A2016, Región de Atacama, Copiapó",
+        "Varela #1524, Región de Coquimbo, Coquimbo",
+        "Barros Luco #105, Región de Valparaíso, San Antonio",
+        "Av. La Florida #8988, Región Metropolitana, La Florida",
+        "Av. Jose Alcalde Delano #10492, Región Metropolitana, Lo Barnechea",
+        "Mar Tirreno #3349, Modulo 05, Región Metropolitana, Peñalolén",
+        "Pdte. Jorge Alessandri Rodríguez #20040, Región Metropolitana, San Bernardo",
+        "Av. Camilo Henríquez #3692 MP 2040, Región Metropolitana, Puente Alto",
+        "Av. Carlos Valdovinos #200, Región Metropolitana, San Joaquín",
+        "Av. Libertador Bernardo OHiggins #3470, Región Metropolitana, Estación Central",
+        "Av. Lo Espejo #943, Región Metropolitana, Maipú",
+        "Camino A Melipilla #15900, Región Metropolitana, Maipú",
+        "Av. Américo Vespucio #399, Región Metropolitana, Maipú",
+        "Av. Vicuña Mackenna #7110, Región Metropolitana, La Florida",
+        "Carretera General San Martín #050, Local 3, Región Metropolitana, Quilicura",
+        "Av. Los Carrera #754, Piso 4 Local 409, Región de Valparaíso, Quilpué",
+        "Paseo Ross Valparaíso Patio De Comidas, Región de Valparaíso, Valparaíso",
+        "Av. Argentina #540, Región de Valparaíso, Valparaíso",
+        "Sta. Teresa #638, Región de Valparaíso, Los Andes"
       ]
     },
     {
@@ -21948,6 +21900,31 @@
         "Américo Vespucio Norte #1737, Local 1028-1032 Primer nivel, Región Metropolitana, Vitacura",
         "Américo Vespucio Norte #1501, Local D-246-242-238 Segundo Nivel, Región Metropolitana, Vitacura",
         "Américo Vespucio #3300 Local 1026, Región Metropolitana, Peñalolén"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Orquídea",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [
+        "Lunes"
+      ],
+      "dia_texto": "lunes en todos los hilados Orquídea y Retwisst",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Sumérgete en el placer de crear con Lanas Orquídea! Aquí encontrarás todo lo que necesitas para tus tejidos, bordados, costuras y manualidades.",
+        "25% dto. lunes en todos los hilados Orquídea y Retwisst.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica en accesorios.",
+        "Solicita tu descuento al momento de pagar con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "El Roble #1077, Región Metropolitana, Recoleta",
+        "Av.Manquehue Sur #31, Local 437 primer piso, Región Metropolitana, Las Condes",
+        "Av. Andrés Bello #2447, Local 248 PB, Región Metropolitana, Providencia",
+        "Av. Jorge Alessandri #3177, Local C-207 segundo piso, Región del Biobío, Concepción"
       ]
     },
     {
@@ -22690,28 +22667,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "FCO Motor Services",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
-      "condiciones": [
-        "En FCO Motor Services te damos el mejor nivel de calidad en mantenimiento rápido del sector. Entregamos garantía de satisfacción, transparencia y diagnósticos más certeros. Ofrecemos Neumáticos, Balanceo, Alineación, Frenos, Suspensión, Lubricación, Diagnóstico por Scanner y Mantención por Kilometraje multimarca entre muchos otros.",
-        "Obtén 25% dto ingresando el código BCHFCO25 como cupón de descuento al momento de finalizar la compra en fco.cl",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho.",
-        "Descuento valido en el total de la boleta exclusivamente para compras en el local (Av. Las Condes 9285) y en la página web."
-      ],
-      "sucursales": [
-        "Av. Las Condes 9285, RM, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Fondo de Cultura Económica",
       "categoria": "Retail y Otras Marcas",
       "descuento": "25% dto.",
@@ -22998,6 +22953,25 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Pichara",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 40% dto.",
+      "dia": [],
+      "dia_texto": "en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal.",
+        "40% dto. los jueves en maquillaje.",
+        "20% dto. los martes en el resto de la tienda online.",
+        "Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl",
+        "No acumulable con otras promociones.",
+        "Excluye productos eléctricos y muebles."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "AV ODONTOLOGÍA",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta un 60% dto.",
@@ -23212,6 +23186,30 @@
       ],
       "sucursales": [
         "Av. Pdte. Kennedy Lateral 5600, Region Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Pristino",
+      "categoria": "Sabores",
+      "descuento": "50% dto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "viernes de diciembre",
+      "canal": null,
+      "vigencia": "Promoción válida desde el 01 al 31 de diciembre de 2026.",
+      "condiciones": [
+        "Válido para consumo presencial 50% dto pagando con Tarjetas Visa Infinite. todos los viernes de diciembre",
+        "Descuento no válido sábado 4 de abril (cierre por feriado)",
+        "Solicita el descuento al momento de pagar en el restaurant.",
+        "Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA INFINITE del Chile.",
+        "No acumulable con otras promociones.",
+        "Te sugerimos realizar reserva para consumo presencial.",
+        "Tope dto. $65.000 por mesa"
+      ],
+      "sucursales": [
+        "El Coihue 3807, Región Metropolitana, El Coihue 3807"
       ]
     },
     {
@@ -23522,178 +23520,6 @@
       ],
       "sucursales": [
         "Avenida Alemania #01765, Región de la Araucanía, Temuco"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bata",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dto.",
-      "dia": [
-        "Jueves",
-        "Viernes"
-      ],
-      "dia_texto": "jueves y viernes",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 30 de abril de 2027.",
-      "condiciones": [
-        "Una marca icónica que acerca moda, comodidad y calidad a toda la familia. Bata ofrece calzado para cada etapa de la vida, combinando estilo, confianza y excelente relación precio-calidad.",
-        "25% dto. jueves y viernes en compra presencial y en bata.com",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en bata.com",
-        "Descuento válido solo en productos de la marca Bata.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "21 de Mayo N° 225, Región de Arica y Parinacota, Arica",
-        "21 de Mayo N° 447, Región de Arica y Parinacota, Arica",
-        "21 de Mayo N° 417 - 419, Región de Arica y Parinacota, Arica",
-        "Pasaje Los Pomelos N° 3059, Región de Tarapacá, Alto Hospicio",
-        "Tarapacá N° 625, Región de Tarapacá, Iquique",
-        "Vivar N° 711, Región de Tarapacá, Iquique",
-        "21 de Mayo N° 1406, Región de Antofagasta, Tocopilla",
-        "Av. Diego Portales N° 640, Región de Arica y Parinacota, Arica",
-        "Zenteno N° 21, Región de Antofagasta, Antofagasta",
-        "Av. Balmaceda N° 3242, Región de Antofagasta, Calama",
-        "Arturo Prat N° 529, Región de Antofagasta, Antofagasta",
-        "Paseo Ramírez N° 2088, Región de Antofagasta, Calama",
-        "Av. Balmaceda N° 2355, Región de Antofagasta, Antofagasta",
-        "Arturo Prat N° 681, Región de Antofagasta, Taltal",
-        "Chacabuco N° 326, Región de Atacama, Copiapó",
-        "Arturo Prat N° 1046, Región de Atacama, Vallenar",
-        "Arturo Prat N° 675, Región de Coquimbo, La Serena",
-        "Gregorio Cordovez N° 560, Región de Coquimbo, La Serena",
-        "José Santiago Aldunate N° 1371, Región de Coquimbo, Coquimbo",
-        "Arturo Prat N° 204, Región de Coquimbo, Vicuña",
-        "José Santiago Aldunate N° 1541, Región de Coquimbo, Coquimbo",
-        "Prolongación Benavente N° 1075, Región de Coquimbo, Ovalle",
-        "Vicuña Mackenna N° 69, Región de Coquimbo, Ovalle",
-        "Constitución N° 381, Región de Coquimbo, Illapel",
-        "Manuel Bulnes N° 488, Región de Coquimbo, Salamanca",
-        "Almirante J. Latorre N° 1947, Región de Antofagasta, Calama",
-        "Arturo Prat N° 697 - 699, Región de Antofagasta, Antofagasta",
-        "Merino Jarpa N° 555, Región de Atacama, Chañaral",
-        "Carretera General San Martín N° 068, Región Metropolitana, Colina",
-        "Maipú N° 242, Región de Valparaíso, Los Andes",
-        "Av. Santa Teresa N° 683, Región de Valparaíso, Los Andes",
-        "Combate de Las Coimas N° 236, Región de Valparaíso, San Felipe",
-        "Av. Valparaíso N° 1070, Región de Valparaíso, Viña del Mar",
-        "Ortiz de Rozas N° 434, Región de Valparaíso, La Ligua",
-        "Carrera N° 602, Región de Valparaíso, La Calera",
-        "Prolongación J. J. Pérez N° 12010, Región de Valparaíso, La Calera",
-        "Chacabuco N° 236, Región de Valparaíso, Quillota",
-        "Urmeneta N° 72 - 80, Región de Valparaíso, Limache",
-        "Av. Constitución N° 211, Región de Valparaíso, Casablanca",
-        "Andrés Bello N° 696, Región de Valparaíso, Quilpué",
-        "Paseo Los Héroes 24, Región de Valparaíso, Villa Alemana",
-        "Freire N° 2414, Región de Valparaíso, Quilpué",
-        "Av. Pedro Montt N° 2090, Región de Valparaíso, Valparaíso",
-        "Av. Valparaíso N° 317-319, Región de Valparaíso, Viña del Mar",
-        "Av. Valparaíso N° 485, Región de Valparaíso, Viña del Mar",
-        "Av. Libertad N° 1348, Región de Valparaíso, Viña del Mar",
-        "Ortúzar N° 514-520, Región Metropolitana, Melipilla",
-        "Serrano N° 395, Región Metropolitana, Melipilla",
-        "Av. Bernardo O´Higgins N° 1044, Región Metropolitana, Talagante",
-        "Av. Los Pajaritos N° 2689, Región Metropolitana, Maipú",
-        "Av. Ramón Barros Luco N° 105, Región de Valparaíso, San Antonio",
-        "Centenario N° 168, Región de Valparaíso, San Antonio",
-        "Puente N° 689, Región Metropolitana, Santiago",
-        "Av. Carlos Condell N° 1687, Región de Valparaíso, Quillota",
-        "Estado N° 223-229-235, Región Metropolitana, Santiago",
-        "Carretera General San Martín N° 050, Región Metropolitana, Colina",
-        "Vicuña Mackenna N° 6100, Región Metropolitana, La Florida",
-        "Av. Independencia N° 565, Región Metropolitana, Independencia",
-        "Av. Irarrázaval N° 3076, Región Metropolitana, Ñuñoa",
-        "José Pedro Alessandri N° 1166, Región Metropolitana, Ñuñoa",
-        "Av. Américo Vespucio N° 1737, Región Metropolitana, Huechuraba",
-        "Av. Concha y Toro N° 302, Región Metropolitana, Puente Alto",
-        "Av. Libertador Bernardo O´Higgins N° 933, Región Metropolitana, Santiago",
-        "Av. Libertador Bernardo O´Higgins N° 3023, Región Metropolitana, Santiago",
-        "Camilo Henríquez N° 3692, Región Metropolitana, Puente Alto",
-        "Eyzaguirre N° 680, Región Metropolitana, San Bernardo",
-        "Av. Américo Vespucio N° 399, Región Metropolitana, Maipú",
-        "Av. 5 de Abril N° 33, Región Metropolitana, Maipú",
-        "Compañía N° 1214, Región Metropolitana, Santiago",
-        "Mar Tirreno N° 3349, Región Metropolitana, Peñalolén",
-        "Av. Manquehue Sur N° 31, Región Metropolitana, Las Condes",
-        "Ahumada N° 345, Región Metropolitana, Santiago",
-        "Av. Américo Vespucio N° 1501, Región Metropolitana, Cerrillos",
-        "Av. Larraín N° 5862, Región Metropolitana, La Reina",
-        "Av. Libertador Bernardo O´Higgins N° 581, Región Metropolitana, Quilicura",
-        "Av. José Manuel Balmaceda N° 112, Región Metropolitana, Buin",
-        "San Borja N° 122, Región Metropolitana, Estación Central",
-        "Gran Av. José Miguel Carrera N° 6150, Región Metropolitana, San Miguel",
-        "Av. Concha y Toro N° 1149, Región Metropolitana, Puente Alto",
-        "Eyzaguirre N° 650, Región Metropolitana, San Bernardo",
-        "Av. Libertador Bernardo O´Higgins N° 3470, Región Metropolitana, Estación Central",
-        "Av. Pdte. Jorge Alessandri Rodríguez N° 20040, Región Metropolitana, San Bernardo",
-        "Av. Américo Vespucio N° 33 - 75, Región Metropolitana, La Cisterna",
-        "Gran Av. José Miguel Carrera N° 10375, Región Metropolitana, El Bosque",
-        "Av. Libertador Bernardo O´Higgins N° 3121, Región Metropolitana, Estación Central",
-        "Paseo Independencia N° 583 - 585, Región del Libertador General Bernardo O´Higgins, Rancagua",
-        "Arturo Prat N° 111, Región del Libertador General Bernardo O´Higgins, Rengo",
-        "Av. Manuel Rodríguez N° 955, Región del Libertador General Bernardo O´Higgins, San Fernando",
-        "Av. Presidente Eduardo Frei N° 750, Región del Libertador General Bernardo O´Higgins, Rancagua",
-        "Av. Manuel Rodríguez N° 920, Región del Libertador General Bernardo O´Higgins, San Fernando",
-        "Exequiel González N° 231, Región del Libertador General Bernardo O´Higgins, San Vicente",
-        "Av. Bernardo O´Higgins N° 701, Región del Libertador General Bernardo O´Higgins, San Fernando",
-        "Peña N° 755, Región del Maule, Curicó",
-        "Uno Sur N° 1554, Región del Maule, Talca",
-        "Av. Aníbal León Bustos N° 280, Región del Maule, Linares",
-        "Independencia N° 614-a, Región del Maule, Linares",
-        "Aníbal Pinto N° 500, Región del Maule, Parral",
-        "El Roble N° 681, Región de Ñuble, Chillán",
-        "Manuel Montt N° 1080, Región del Biobío, Tomé",
-        "Río Claro N° 198, Región del Biobío, Cabrero",
-        "Barros Arana N° 857, Región del Biobío, Concepción",
-        "Jorge Alessandri N° 3177, Región del Biobío, Talcahuano",
-        "Barros Arana N° 1068, Región del Biobío, Concepción",
-        "Colón N° 306, Región del Biobío, Talcahuano",
-        "Av. Los Carrera Poniente N° 301, Región del Biobío, Concepción",
-        "Carlos Pratt González N° 913, Región del Biobío, Coronel",
-        "Arturo Prat N° 496, Región del Maule, Curicó",
-        "Rafael Casanova N° 157, Región del Libertador General Bernardo O´Higgins, Santa Cruz",
-        "Maipón N° 850, Región de Ñuble, Chillán",
-        "Freire N° 667, Región del Maule, Constitución",
-        "Arturo Prat N° 2362, Región del Maule, San Javier",
-        "Balmaceda N° 481, Región del Maule, Cauquenes",
-        "Uno Sur N° 1468, Región del Maule, Talca",
-        "Freire N° 639, Región del Biobío, Concepción",
-        "Aníbal Pinto N° 618, Región del Biobío, Concepción",
-        "Serrano N° 590, Región de Ñuble, San Carlos",
-        "Pedro Aguirre Cerda N° 689, Región del Biobío, Lota",
-        "Lautaro N° 146, Región de La Araucanía, Angol",
-        "Valdivia N° 440, Región del Biobío, Los Ángeles",
-        "Av. Alemania N° 671, Región de La Araucanía, Temuco",
-        "Manuel Bulnes N° 428, Región de La Araucanía, Temuco",
-        "Manuel Montt N° 998, Región de La Araucanía, Temuco",
-        "Fresia N° 295, Región de La Araucanía, Pucón",
-        "Av. Ramón Picarte N° 399, Región de Los Ríos, Valdivia",
-        "Arauco N° 561, Región de Los Ríos, Valdivia",
-        "Eleuterio Ramírez N° 1099, Región de Los Lagos, Osorno",
-        "Eleuterio Ramírez N° 960, Región de Los Lagos, Osorno",
-        "Antonio Varas N° 690, Región de Los Lagos, Puerto Montt",
-        "Illapel N° 10, Región de Los Lagos, Puerto Montt",
-        "Urmeneta 580, Región de Los Lagos, Puerto Montt",
-        "Quechereguas N° 1936, Región del Maule, Molina",
-        "San Martín N° 593, Región de Los Lagos, Castro",
-        "Arturo Prat N° 347, Región de Aysén del General Carlos Ibáñez del Campo, Coyhaique",
-        "Av. Eduardo Frei Montalva N° 01110, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
-        "Bories N° 877, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
-        "Sargento Aldea N° 1200, Región de Aysén del General Carlos Ibáñez del Campo, Puerto Aysén",
-        "Juan Soler Manfredini 131, Región de Los Lagos, Puerto Montt",
-        "Pisagua N° 1266, Región de La Araucanía, Victoria",
-        "Manuel Montt N° 999, Región de La Araucanía, Temuco",
-        "Almagro N° 402, Región del Biobío, Los Ángeles",
-        "Esmeralda N° 515, Región de Los Ríos, La Unión",
-        "Camilo Henríquez N° 501, Región de La Araucanía, Villarrica",
-        "Santa Rosa N° 307, Región de Los Lagos, Puerto Varas",
-        "Pudeto N° 251, Región de Los Lagos, Ancud",
-        "Manuel Rodríguez N° 1038, Región de La Araucanía, Temuco",
-        "Vicuña Mackenna N° 7110, Región Metropolitana, La Florida"
       ]
     },
     {
@@ -24203,6 +24029,46 @@
         "Alemania 0671, Depto. N°1217 Temuco, Región de La Araucanía, Temuco",
         "Av. San Juan 131, Local 22 Paseo Parque Machalí, Región de O´Higgins, Machalí"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "No Pago Luz",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta en 36 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "Genera tu propia electricidad con paneles solares, almacena energía en baterías y reduce tu cuenta de luz.",
+        "Exclusivo para Tarjetas de Crédito Banco de Chile.",
+        "Servicio disponible para hogares de la Región Metropolitana.",
+        "Incluye evaluación, diseño, instalación de paneles y baterías, conexión a la red bajo el esquema de Net Billing y monitoreo del sistema.",
+        "Compra: $1.500.000",
+        "36 cuotas de $41.667",
+        "CAE: 0,52%",
+        "Costo total del crédito: $1.512.000"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "ClearPRO",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta en 36 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "Exclusivo para Tarjetas de Crédito Banco de Chile.",
+        "Válido en clearprochile.cl",
+        "Compra de $1.000.000",
+        "36 cuotas de $27.778",
+        "CAE de 0,52%",
+        "Costo total del crédito de $1.008.000"
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -24951,6 +24817,76 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Clínica Pasteur",
+      "categoria": "Salud y Belleza",
+      "descuento": "Hasta 25% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de noviembre de 2027.",
+      "condiciones": [
+        "Clínica Oftalmológica Pasteur cuenta con más de 30 años de trayectoria y un equipo de más de 100 oftalmólogos y especialistas. En sus sedes de Vitacura y Providencia, ofrece atención integral en salud visual, desde consultas y exámenes hasta cirugías de cataratas y procedimientos como LASIK.",
+        "25% dto. en copago de consulta oftalmológica.",
+        "25% dto. en exámenes de tecnología médica.",
+        "10% dto. en cirugías oftalmológicas.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. Luis Pasteur 5917, Región Metropolitana, Vitacura",
+        "Av. Luis Pasteur 5719 (Centro de Oftalmología Pediátrica), Región Metropolitana, Vitacura",
+        "Padre Mariano 210, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "La Calesa Valdivia",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 1 de diciembre de 2027.",
+      "condiciones": [
+        "La Calesa Valdivia es un restaurante con 30 años de tradición en la cocina peruana. Su carta ofrece más de 70 opciones, entre entradas frías y calientes platos principales postres. Por segundo período consecutivo, recibió el reconocimiento Marca Perú, otorgado por PROMPERÚ .",
+        "20% dto . miércoles en compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Avenida Pedro Montt 2501, Región de Los Ríos., Valdivia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "FCO Motor Services",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "En FCO Motor Services te damos el mejor nivel de calidad en mantenimiento rápido del sector. Entregamos garantía de satisfacción, transparencia y diagnósticos más certeros. Ofrecemos Neumáticos, Balanceo, Alineación, Frenos, Suspensión, Lubricación, Diagnóstico por Scanner y Mantención por Kilometraje multimarca entre muchos otros.",
+        "Obtén 25% dto ingresando el código BCHFCO25 como cupón de descuento al momento de finalizar la compra en fco.cl",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho.",
+        "Descuento valido en el total de la boleta exclusivamente para compras en el local (Av. Las Condes 9285) y en la página web."
+      ],
+      "sucursales": [
+        "Av. Las Condes 9285, RM, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Azaleia",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -25123,6 +25059,305 @@
       ]
     },
     {
+      "banco": "Banco de Chile",
+      "comercio": "Bata",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "25% dto.",
+      "dia": [
+        "Jueves",
+        "Viernes"
+      ],
+      "dia_texto": "jueves y viernes",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 30 de abril de 2027.",
+      "condiciones": [
+        "Una marca icónica que acerca moda, comodidad y calidad a toda la familia. Bata ofrece calzado para cada etapa de la vida, combinando estilo, confianza y excelente relación precio-calidad.",
+        "25% dto. jueves y viernes en compra presencial y en bata.com",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
+        "Descuento no aplica para valor del despacho.",
+        "Revisa cobertura de despacho en bata.com",
+        "No aplica sobre productos de marcas de terceras (Skechers, Adidas, Puma, Reebok, Flex Metatarsal, Adaptative Widh, Zero Drop).",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "21 de Mayo N° 225, Región de Arica y Parinacota, Arica",
+        "21 de Mayo N° 447, Región de Arica y Parinacota, Arica",
+        "21 de Mayo N° 417 - 419, Región de Arica y Parinacota, Arica",
+        "Pasaje Los Pomelos N° 3059, Región de Tarapacá, Alto Hospicio",
+        "Tarapacá N° 625, Región de Tarapacá, Iquique",
+        "Vivar N° 711, Región de Tarapacá, Iquique",
+        "21 de Mayo N° 1406, Región de Antofagasta, Tocopilla",
+        "Av. Diego Portales N° 640, Región de Arica y Parinacota, Arica",
+        "Zenteno N° 21, Región de Antofagasta, Antofagasta",
+        "Av. Balmaceda N° 3242, Región de Antofagasta, Calama",
+        "Arturo Prat N° 529, Región de Antofagasta, Antofagasta",
+        "Paseo Ramírez N° 2088, Región de Antofagasta, Calama",
+        "Av. Balmaceda N° 2355, Región de Antofagasta, Antofagasta",
+        "Arturo Prat N° 681, Región de Antofagasta, Taltal",
+        "Chacabuco N° 326, Región de Atacama, Copiapó",
+        "Arturo Prat N° 1046, Región de Atacama, Vallenar",
+        "Arturo Prat N° 675, Región de Coquimbo, La Serena",
+        "Gregorio Cordovez N° 560, Región de Coquimbo, La Serena",
+        "José Santiago Aldunate N° 1371, Región de Coquimbo, Coquimbo",
+        "Arturo Prat N° 204, Región de Coquimbo, Vicuña",
+        "José Santiago Aldunate N° 1541, Región de Coquimbo, Coquimbo",
+        "Prolongación Benavente N° 1075, Región de Coquimbo, Ovalle",
+        "Vicuña Mackenna N° 69, Región de Coquimbo, Ovalle",
+        "Constitución N° 381, Región de Coquimbo, Illapel",
+        "Manuel Bulnes N° 488, Región de Coquimbo, Salamanca",
+        "Almirante J. Latorre N° 1947, Región de Antofagasta, Calama",
+        "Arturo Prat N° 697 - 699, Región de Antofagasta, Antofagasta",
+        "Merino Jarpa N° 555, Región de Atacama, Chañaral",
+        "Carretera General San Martín N° 068, Región Metropolitana, Colina",
+        "Maipú N° 242, Región de Valparaíso, Los Andes",
+        "Av. Santa Teresa N° 683, Región de Valparaíso, Los Andes",
+        "Combate de Las Coimas N° 236, Región de Valparaíso, San Felipe",
+        "Av. Valparaíso N° 1070, Región de Valparaíso, Viña del Mar",
+        "Ortiz de Rozas N° 434, Región de Valparaíso, La Ligua",
+        "Carrera N° 602, Región de Valparaíso, La Calera",
+        "Prolongación J. J. Pérez N° 12010, Región de Valparaíso, La Calera",
+        "Chacabuco N° 236, Región de Valparaíso, Quillota",
+        "Urmeneta N° 72 - 80, Región de Valparaíso, Limache",
+        "Av. Constitución N° 211, Región de Valparaíso, Casablanca",
+        "Andrés Bello N° 696, Región de Valparaíso, Quilpué",
+        "Paseo Los Héroes 24, Región de Valparaíso, Villa Alemana",
+        "Freire N° 2414, Región de Valparaíso, Quilpué",
+        "Av. Pedro Montt N° 2090, Región de Valparaíso, Valparaíso",
+        "Av. Valparaíso N° 317-319, Región de Valparaíso, Viña del Mar",
+        "Av. Valparaíso N° 485, Región de Valparaíso, Viña del Mar",
+        "Av. Libertad N° 1348, Región de Valparaíso, Viña del Mar",
+        "Ortúzar N° 514-520, Región Metropolitana, Melipilla",
+        "Serrano N° 395, Región Metropolitana, Melipilla",
+        "Av. Bernardo O´Higgins N° 1044, Región Metropolitana, Talagante",
+        "Av. Los Pajaritos N° 2689, Región Metropolitana, Maipú",
+        "Av. Ramón Barros Luco N° 105, Región de Valparaíso, San Antonio",
+        "Centenario N° 168, Región de Valparaíso, San Antonio",
+        "Puente N° 689, Región Metropolitana, Santiago",
+        "Av. Carlos Condell N° 1687, Región de Valparaíso, Quillota",
+        "Estado N° 223-229-235, Región Metropolitana, Santiago",
+        "Carretera General San Martín N° 050, Región Metropolitana, Colina",
+        "Vicuña Mackenna N° 6100, Región Metropolitana, La Florida",
+        "Av. Independencia N° 565, Región Metropolitana, Independencia",
+        "Av. Irarrázaval N° 3076, Región Metropolitana, Ñuñoa",
+        "José Pedro Alessandri N° 1166, Región Metropolitana, Ñuñoa",
+        "Av. Américo Vespucio N° 1737, Región Metropolitana, Huechuraba",
+        "Av. Concha y Toro N° 302, Región Metropolitana, Puente Alto",
+        "Av. Libertador Bernardo O´Higgins N° 933, Región Metropolitana, Santiago",
+        "Av. Libertador Bernardo O´Higgins N° 3023, Región Metropolitana, Santiago",
+        "Camilo Henríquez N° 3692, Región Metropolitana, Puente Alto",
+        "Eyzaguirre N° 680, Región Metropolitana, San Bernardo",
+        "Av. Américo Vespucio N° 399, Región Metropolitana, Maipú",
+        "Av. 5 de Abril N° 33, Región Metropolitana, Maipú",
+        "Compañía N° 1214, Región Metropolitana, Santiago",
+        "Mar Tirreno N° 3349, Región Metropolitana, Peñalolén",
+        "Av. Manquehue Sur N° 31, Región Metropolitana, Las Condes",
+        "Ahumada N° 345, Región Metropolitana, Santiago",
+        "Av. Américo Vespucio N° 1501, Región Metropolitana, Cerrillos",
+        "Av. Larraín N° 5862, Región Metropolitana, La Reina",
+        "Av. Libertador Bernardo O´Higgins N° 581, Región Metropolitana, Quilicura",
+        "Av. José Manuel Balmaceda N° 112, Región Metropolitana, Buin",
+        "San Borja N° 122, Región Metropolitana, Estación Central",
+        "Gran Av. José Miguel Carrera N° 6150, Región Metropolitana, San Miguel",
+        "Av. Concha y Toro N° 1149, Región Metropolitana, Puente Alto",
+        "Eyzaguirre N° 650, Región Metropolitana, San Bernardo",
+        "Av. Libertador Bernardo O´Higgins N° 3470, Región Metropolitana, Estación Central",
+        "Av. Pdte. Jorge Alessandri Rodríguez N° 20040, Región Metropolitana, San Bernardo",
+        "Av. Américo Vespucio N° 33 - 75, Región Metropolitana, La Cisterna",
+        "Gran Av. José Miguel Carrera N° 10375, Región Metropolitana, El Bosque",
+        "Av. Libertador Bernardo O´Higgins N° 3121, Región Metropolitana, Estación Central",
+        "Paseo Independencia N° 583 - 585, Región del Libertador General Bernardo O´Higgins, Rancagua",
+        "Arturo Prat N° 111, Región del Libertador General Bernardo O´Higgins, Rengo",
+        "Av. Manuel Rodríguez N° 955, Región del Libertador General Bernardo O´Higgins, San Fernando",
+        "Av. Presidente Eduardo Frei N° 750, Región del Libertador General Bernardo O´Higgins, Rancagua",
+        "Av. Manuel Rodríguez N° 920, Región del Libertador General Bernardo O´Higgins, San Fernando",
+        "Exequiel González N° 231, Región del Libertador General Bernardo O´Higgins, San Vicente",
+        "Av. Bernardo O´Higgins N° 701, Región del Libertador General Bernardo O´Higgins, San Fernando",
+        "Peña N° 755, Región del Maule, Curicó",
+        "Uno Sur N° 1554, Región del Maule, Talca",
+        "Av. Aníbal León Bustos N° 280, Región del Maule, Linares",
+        "Independencia N° 614-a, Región del Maule, Linares",
+        "Aníbal Pinto N° 500, Región del Maule, Parral",
+        "El Roble N° 681, Región de Ñuble, Chillán",
+        "Manuel Montt N° 1080, Región del Biobío, Tomé",
+        "Río Claro N° 198, Región del Biobío, Cabrero",
+        "Barros Arana N° 857, Región del Biobío, Concepción",
+        "Jorge Alessandri N° 3177, Región del Biobío, Talcahuano",
+        "Barros Arana N° 1068, Región del Biobío, Concepción",
+        "Colón N° 306, Región del Biobío, Talcahuano",
+        "Av. Los Carrera Poniente N° 301, Región del Biobío, Concepción",
+        "Carlos Pratt González N° 913, Región del Biobío, Coronel",
+        "Arturo Prat N° 496, Región del Maule, Curicó",
+        "Rafael Casanova N° 157, Región del Libertador General Bernardo O´Higgins, Santa Cruz",
+        "Maipón N° 850, Región de Ñuble, Chillán",
+        "Freire N° 667, Región del Maule, Constitución",
+        "Arturo Prat N° 2362, Región del Maule, San Javier",
+        "Balmaceda N° 481, Región del Maule, Cauquenes",
+        "Uno Sur N° 1468, Región del Maule, Talca",
+        "Freire N° 639, Región del Biobío, Concepción",
+        "Aníbal Pinto N° 618, Región del Biobío, Concepción",
+        "Serrano N° 590, Región de Ñuble, San Carlos",
+        "Pedro Aguirre Cerda N° 689, Región del Biobío, Lota",
+        "Lautaro N° 146, Región de La Araucanía, Angol",
+        "Valdivia N° 440, Región del Biobío, Los Ángeles",
+        "Av. Alemania N° 671, Región de La Araucanía, Temuco",
+        "Manuel Bulnes N° 428, Región de La Araucanía, Temuco",
+        "Manuel Montt N° 998, Región de La Araucanía, Temuco",
+        "Fresia N° 295, Región de La Araucanía, Pucón",
+        "Av. Ramón Picarte N° 399, Región de Los Ríos, Valdivia",
+        "Arauco N° 561, Región de Los Ríos, Valdivia",
+        "Eleuterio Ramírez N° 1099, Región de Los Lagos, Osorno",
+        "Eleuterio Ramírez N° 960, Región de Los Lagos, Osorno",
+        "Antonio Varas N° 690, Región de Los Lagos, Puerto Montt",
+        "Illapel N° 10, Región de Los Lagos, Puerto Montt",
+        "Urmeneta 580, Región de Los Lagos, Puerto Montt",
+        "Quechereguas N° 1936, Región del Maule, Molina",
+        "San Martín N° 593, Región de Los Lagos, Castro",
+        "Arturo Prat N° 347, Región de Aysén del General Carlos Ibáñez del Campo, Coyhaique",
+        "Av. Eduardo Frei Montalva N° 01110, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
+        "Bories N° 877, Región de Magallanes y de la Antártica Chilena, Punta Arenas",
+        "Sargento Aldea N° 1200, Región de Aysén del General Carlos Ibáñez del Campo, Puerto Aysén",
+        "Juan Soler Manfredini 131, Región de Los Lagos, Puerto Montt",
+        "Pisagua N° 1266, Región de La Araucanía, Victoria",
+        "Manuel Montt N° 999, Región de La Araucanía, Temuco",
+        "Almagro N° 402, Región del Biobío, Los Ángeles",
+        "Esmeralda N° 515, Región de Los Ríos, La Unión",
+        "Camilo Henríquez N° 501, Región de La Araucanía, Villarrica",
+        "Santa Rosa N° 307, Región de Los Lagos, Puerto Varas",
+        "Pudeto N° 251, Región de Los Lagos, Ancud",
+        "Manuel Rodríguez N° 1038, Región de La Araucanía, Temuco",
+        "Vicuña Mackenna N° 7110, Región Metropolitana, La Florida"
+      ]
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Samsung - Santander Week",
+      "categoria": "Cuotas Sin Interés",
+      "descuento": "50% dcto.",
+      "dia": [],
+      "dia_texto": "4 a 24 y 36 cuotas sin interés y Hasta",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Saca el máximo provecho a tu día a día con todos los productos de tecnología en Samsung!",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Dcto válido en productos seleccionados",
+        "Cuotas sin interés válido con Tarjeta de Crédito.",
+        "Válido en www.samsung.com/cl/santander/.",
+        "Para acceder a www.samsung.com/cl/santander, debes ingresar los 6 primeros dígitos de tu tarjeta.",
+        "No es acumulable con otras promociones.",
+        "CAE 1,53% Calculado por un monto referencial de compra de $1.000.000 en 36 cuotas. Costo total del Crédito: $1.023.760. Operación afecta a impuesto al crédito a cargo del cliente.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "PC Factory",
+      "categoria": "Cuotas Sin Interés",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "3 a 12 cuotas sin interés",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Encuentra todo lo que necesitas en tecnología!",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Válido en tiendas y en www.pcfactory.cl",
+        "No acumulable a otras promociones.",
+        "Válido solo para productos seleccionados.",
+        "CAE 1,46% Calculado por un monto referencial de compra de $1.000.000 en 12 cuotas. Costo total del Crédito: $1.007.920 . Operación afecta a impuesto al crédito a cargo del cliente.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Sony - Santander Week",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "10% dcto.",
+      "dia": [],
+      "dia_texto": "Hasta  en productos seleccionados",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Encuentra los mejores productos con precios especiales.",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en tiendas físicas y store.sony.cl",
+        "10% de descuento exclusivo en categoría Audio, TV y fotografía. No acumulable a promociones flash u otros cupones.",
+        "5% de descuento exclusivo en video juegos. No acumulable a promociones flash u otros cupones.",
+        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "No acumulable a descuentos y promociones vigentes",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Oakley - Santander Week",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos lo miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Gafas de sol, ropa deportiva, máscaras, relojes y accesorios innovadores de hombre y mujer.",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Valido en tiendas.",
+        "No acumulable a otras promociones.",
+        "Tope de descuento: $50.000 por boleta.",
+        "Excluye anteojos META.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Bamers - Santander Week",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "todos los jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Zuecos, sandalias y zapatillas para mujer, hombre y niño.",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "valido en tiendas.",
+        "Tope de descuento $40.000",
+        "No acumulable a otros descuentos.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Hoka - Santander week",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Zapatillas ultra acolchadas para running y trail",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Valido en tiendas.",
+        "Tope de descuento $60.000",
+        "No acumulable a otros descuentos.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
       "banco": "Banco Santander",
       "comercio": "miCoca-Cola.cl",
       "categoria": "Retail y Otras Marcas",
@@ -25212,73 +25447,6 @@
         "Acumula 1 milla LATAM Pass adicional por dólar gastado pagando con tus Tarjetas de Crédito Santander LATAM Pass",
         "CAE 1,54% Calculado por un monto referencial de compra de $1.000.000 en 48 cuotas. Costo total del Crédito: $1.031.680. Operación afecta a impuesto al crédito a cargo del cliente.",
         "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Oakley - Santander Week",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos lo miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Gafas de sol, ropa deportiva, máscaras, relojes y accesorios innovadores de hombre y mujer.",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Valido en tiendas.",
-        "No acumulable a otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento",
-        "Tope de descuento: $50.000 por boleta.",
-        "Excluye anteojos META.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Bamers - Santander Week",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "todos los jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Zuecos, sandalias y zapatillas para mujer, hombre y niño.",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "valido en tiendas.",
-        "Tope de descuento $40.000",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "No acumulable a otros descuentos.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Hoka - Santander week",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Zapatillas ultra acolchadas para running y trail",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Valido en tiendas.",
-        "Tope de descuento $60.000",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "No acumulable a otros descuentos.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
     },
@@ -29592,25 +29760,6 @@
         "Válido en compra de unidades nuevas, no aplica a repuestos o accesorios.",
         "No es acumulable con otras promociones.",
         "1,51% Calculado por un monto referencial de compra de $1.000.000 en 24 cuotas. Costo total del Crédito: $1.015.840. Operación afecta a impuesto al crédito a cargo del cliente.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "PC Factory",
-      "categoria": "Cuotas Sin Interés",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "3 a 12 cuotas sin interés",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Encuentra todo lo que necesitas en tecnología!",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido en tiendas y en www.pcfactory.cl",
-        "No acumulable a otras promociones.",
-        "CAE 1,46% Calculado por un monto referencial de compra de $1.000.000 en 12 cuotas. Costo total del Crédito: $1.007.920 . Operación afecta a impuesto al crédito a cargo del cliente.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
