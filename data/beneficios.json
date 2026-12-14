@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:29",
+  "actualizado": "2026-12-14T02:15",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -7696,31 +7696,6 @@
       "sucursales": [
         "Avenida Angamos #1605, Región de Antofagasta, Antofagasta"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Keds",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "sábado",
-      "canal": "Online",
-      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto . sábado en keds.cl",
-        "Genera tu código e ingrésalo como cupón en keds.cl",
-        "Tope de dto. $35.000",
-        "1.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en keds.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -22934,49 +22909,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "sábado",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. sábado en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "900 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "LAUTARO 1320, ARAUCANIA, TEMUCO",
-        "Local A-1069 / A-1073, CALLE MAIPU Nro 0110, ATACAMA, COPIAPO",
-        "Local C 241 - 245, ALBERTO SOLARI # 1400, COQUIMBO, LA SERENA",
-        "Local 19, 13 NORTE 871, Valparaiso, VIÑA DEL MAR",
-        "Local 1044, AV. KENNEDY 9001, RM, SANTIAGO",
-        "Local 1092, AV LA DEHESA 1445, RM, SANTIAGO",
-        "Local 283-284, VICUNA MACKENNA 7110, RM, SANTIAGO",
-        "Local 1045, AV.VICU?A MACKENNA #6100, RM, SANTIAGO",
-        "Local 210, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
-        "Local A 106 - 110, AV AMERICO VESPUCIO # 1501, RM, SANTIAGO",
-        "Local 204, CALLE SERRANO N#395, RM, MELIPILLA",
-        "Local 1082, AV EL LLANO SUBERCASEAUX N3519 A, RM, SANTIAGO",
-        "Local 116-118-120, SARGENTO CUEVAS #483, OHIGGINS, RANCAGUA",
-        "Local 2180, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
-        "Local 118, AV CIRCUNVALACION ORIENTE N1055, MAULE, TALCA",
-        "Local 54, AV BERNARDO OHIGGINS N201, MAULE, CURICO",
-        "Local 1007, AV. ALEMANIA 0671, ARAUCANIA, TEMUCO",
-        "Local N2084, PLAZA YUNGAY N609, LOS LAGOS, OSORNO",
-        "Local C213 217 221 225, AV. AMERICO VESPUCIO N1501, RM, SANTIAGO"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Crocs",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dto.",
@@ -23963,31 +23895,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Azaleia",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "sábado",
-      "canal": "Online",
-      "vigencia": "Promoción válida sábado 5 y 12 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. sábado en azaleia.cl",
-        "Genera tu código e ingrésalo como cupón en azaleia.cl",
-        "Tope de dto. $35.000",
-        "1.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en azaleia.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "KEYPA",
       "categoria": "Salud y Belleza",
       "descuento": "20% dto.",
@@ -24918,28 +24825,6 @@
         "Válido en tiendas físicas y www.only.cl",
         "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
         "No acumulable a otros descuentos. Excluye tienda outlet.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "MICRO - Santander Week",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dcto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "MICRO",
-        "Exclusivo pagando con tus Tarjetas de Crédito Santander.",
-        "Válido en www.microchile.cl.",
-        "Válido en scooters y accesorios",
-        "No acumulable con otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
@@ -31212,26 +31097,6 @@
         "Válido en www.tefalstore.cl y tiendas físicas.",
         "No es acumulable con otras promociones.",
         "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. La bonificación de millas estructural se realizará según nivel y tarjeta de Crédito Santander LATAM Pass del cliente, más 1 milla adicional por dólar gastado por compras realizadas en campaña. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "FestiGame 2026",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "25% dcto.",
-      "dia": [],
-      "dia_texto": "Hasta  hasta agotar stock",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Festival de video juegos, tecnología y cultura geek más grande de Chile.",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Hasta 10 tickets por rut, hasta agotar stock de 5.000 tickets.",
-        "Cenco Mall Florida, La Florida.",
-        "Evento Jueves 10 al domingo 13 de diciembre",
-        "Descuento en tienda oficial de FestiGame (merch oficial)",
-        "Hasta 25% de descuento en pagando con Tarjetas Santander Mastercard, exclusivo para clientes Santander hasta agotar stock. Aplican T&C. Entradas exclusivamente a través de Fever. Infórmese sobre la garantía estatal de los depósitos en su banco o en cmfchile.cl"
       ],
       "sucursales": []
     },
