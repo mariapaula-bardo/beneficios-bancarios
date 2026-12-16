@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T04:54",
+  "actualizado": "2026-12-16T20:06",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -17959,31 +17959,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "DESI AVOCCO",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre del 2026.",
-      "condiciones": [
-        "DESI Outdoor te acompaña en rutas outdoor y senderos: impermeable, respirable y con planta Vibram. La italiana AVOCCO Running potencia tus carreras más extremas con su planta de fibra de carbono y sólo 200 gramos de peso.",
-        "30% dto. todos los días presencial y en desi.cl",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en desi.cl",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Almagro #593, Región de la Araucanía, Purén"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "IZIPIZI",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -22476,6 +22451,107 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Hush Puppies",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida domingo 20 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. domingo en compras presenciales.",
+        "Tope de dto. $45.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "5.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Local 012, AV. LOS HEROES DE LA CONCEPCION #2555, TARAPACA, IQUIQUE",
+        "Local 134-133 1ER NIVEL, AV. BALMACEDA 3242, ANTOFAGASTA, CALAMA",
+        "CORDOVEZ 590, COQUIMBO, LA SERENA",
+        "Local C 109-113, AV. ALBERTO SOLARI 1400, COQUIMBO, LA SERENA",
+        "VICUNA MACKENNA 161, COQUIMBO, OVALLE",
+        "Local 130- 132, AV BALMACEDA N 2355, ANTOFAGASTA, ANTOFAGASTA",
+        "Local A-1084 / A-1088, CALLE MAIPU N# 0110, ATACAMA, COPIAPO",
+        "Local 15-17, 15 NORTE #871, Valparaiso, VIÑA DEL MAR",
+        "Local 1072, AV. LA DEHESA 1445, RM, SANTIAGO",
+        "Local 2064, AV. KENNEDY 9001, RM, SANTIAGO",
+        "Local 245-246, AV. KENNEDY 5413, RM, SANTIAGO",
+        "Local 3157 PISO 4, AV. ANDRES BELLO 2447, RM, SANTIAGO",
+        "Local A1012-A1016, AV. PADRE HURTADO SUR N#875, RM, SANTIAGO",
+        "Local B 109-113, AV. AMERICO VESPUCIO 1501, RM, SANTIAGO",
+        "Local 258-259, AV. V. MACKENNA 7110, RM, SANTIAGO",
+        "Local 1082, VICUNA MACKENNA #6100, RM, SANTIAGO",
+        "Local 109, SERRANO #395, RM, MELIPILLA",
+        "Local 359, AV AMERICO VESPUCIO 399, RM, SANTIAGO",
+        "Local 2017, AV. JOSE PEDRO ALESSANDRI # 1166, RM, SANTIAGO",
+        "Local 133, CALLE SAN IGNACIO 300, RM, SANTIAGO",
+        "Local 238, EL ROBLE #770, BIO-BIO, CHILLAN",
+        "Local C 101-105, J. ALESSANDRI # 3.177, BIO-BIO, TALCAHUANO",
+        "COLON 515, BIO-BIO, LOS ANGELES",
+        "Local 209-210, VALDIVIA # 440, BIO-BIO, LOS ANGELES",
+        "Local 13, AV BDO OHIGGINS #201, MAULE, CURICO",
+        "RAFAEL CASANOVA 158 - C, OHIGGINS, SANTA CRUZ",
+        "Local A-1021 / A1025, LOS CARRERAS PONIENTE 301, BIO-BIO, CONCEPCION",
+        "Local 17-01, BARROS ARANA 1038, BIO-BIO, CONCEPCION",
+        "Local 1236-1240, AV. BERNARDO OHIGGINS 701, OHIGGINS, SAN FERNANDO",
+        "Local 1003, CARRETERA EL COBRE PRESIDENTE FREI N750, OHIGGINS, RANCAGUA",
+        "Local 116 A, CALLE UNO SUR N1537, MAULE, TALCA",
+        "BULNES 466, ARAUCANIA, TEMUCO",
+        "CAMILO HENRIQUEZ 446, ARAUCANIA, VILLARRICA",
+        "LETELIER 202, LOS RIOS, VALDIVIA",
+        "RAMIREZ 1007, LOS LAGOS, OSORNO",
+        "Local 117-118, URMENETA # 582, LOS LAGOS, PUERTO MONTT",
+        "Local 1018, AV ALEMANIA 671, ARAUCANIA, TEMUCO",
+        "Local 220 A, ILLAPEL 10, LOS LAGOS, PUERTO MONTT",
+        "Local 144 - 146, AV EDO FREI MONTALVA 1110, MAGALLANES, PUNTA ARENAS",
+        "CALLE 21 DE MAYO # 419, AYSEN, COYHAIQUE",
+        "Local 115, CALLE SAN FRANCISCO N#666, LOS LAGOS, PUERTO VARAS"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Hush Puppies Kids",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida domingo 20 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto . domingo en compras presenciales.",
+        "Tope de dto. $45.000",
+        "Genera tu código de descuento y preséntalo al momento de pagar.",
+        "1.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Local 2078, PLAZA YUNGAY 609, LOS LAGOS, OSORNO",
+        "Local 147-149, AV.BALMACEDA Nro 2355, ANTOFAGASTA, ANTOFAGASTA",
+        "Local 14, 13 NORTE #871, Valparaiso, VIÑA DEL MAR",
+        "Local 1069, AV. KENNEDY 9001, RM, SANTIAGO",
+        "Local 303-30, AV. KENNEDY 5413, RM, SANTIAGO",
+        "Local 1098, VICU?A MACKENNA #6100, RM, SANTIAGO",
+        "Local 359 - A, AV. AMERICO VESPUCIO N# 399, RM, SANTIAGO",
+        "Local E221-223, J. ALESSANDRI #3.177, BIO-BIO, TALCAHUANO",
+        "Local 30, AV. BDO O HIGGINS Nro 201, MAULE, CURICO",
+        "Local 359, CALLE ISABEL RIQUELME Nro709-745, BIO-BIO, CHILLAN",
+        "BULNES Nro472, ARAUCANIA, TEMUCO",
+        "AV. ALEMANIA 0671 L1034, ARAUCANIA, TEMUCO"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "EL VOLCAN",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -22596,6 +22672,29 @@
         "Alemania 0671, Depto. N°1217 Temuco, Región de La Araucanía, Temuco",
         "Av. San Juan 131, Local 22 Paseo Parque Machalí, Región de O´Higgins, Machalí"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "MacOnline - Apple",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida del 16 al 18 de diciembre de 2026.",
+      "condiciones": [
+        "20% dto. en la web exclusiva de MacOnline del 16 al 18 de diciembre de 2026.",
+        "Válido en el sitio web exclusivo de MacOnline.",
+        "Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar.",
+        "Tope de descuento $100.000.",
+        "Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose.",
+        "Un uso por RUT.",
+        "Stock de 700 códigos usados.",
+        "No acumulable con otras promociones o descuentos."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -23841,6 +23940,25 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Turbo Solar",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta en 36 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Exclusivo para Tarjetas de Crédito Banco de Chile.",
+        "Válido en turbosolar.cl",
+        "Compra de $5.000.000",
+        "36 cuotas de $138.889",
+        "CAE de 0,52%",
+        "Costo total del crédito de $5.040.000"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Majestic",
       "categoria": "Sabores",
       "descuento": "25% dto.",
@@ -24303,25 +24421,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "BUKA",
-      "categoria": "Sabores",
-      "descuento": "30% dto.",
-      "dia": [],
-      "dia_texto": "en compra",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Tienda Oficial de BUKA.",
-        "Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías.",
-        "30% dto. en www.buka.cl.",
-        "Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto.",
-        "No acumulable con otras promociones.",
-        "Instagram: @bukaoficial"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Tika",
       "categoria": "Sabores",
       "descuento": "30% dto.",
@@ -24420,6 +24519,25 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "BUKA",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [],
+      "dia_texto": "en compra",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Tienda Oficial de BUKA.",
+        "Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías.",
+        "30% dto. en www.buka.cl.",
+        "Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto.",
+        "No acumulable con otras promociones.",
+        "Instagram: @bukaoficial"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Juanes - 29 de octubre",
       "categoria": "Entretención y Deportes",
       "descuento": null,
@@ -24457,24 +24575,24 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Hush Puppies Kids",
+      "comercio": "Hush Puppies",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dto.",
       "dia": [
-        "Martes"
+        "Domingo"
       ],
-      "dia_texto": "martes",
+      "dia_texto": "domingo",
       "canal": "Online",
-      "vigencia": "Promoción válida martes 08 y 15 de diciembre de 2026.",
+      "vigencia": "Promoción válida domingo 20 de diciembre de 2026.",
       "condiciones": [
-        "40% dto. martes en hushpuppieskids.cl",
-        "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl",
-        "Tope de dto. $35.000",
-        "1.000 códigos disponibles para esta promoción.",
+        "40% dto . domingo en hushpuppies.cl",
+        "Genera tu código e ingrésalo como cupón en hushpuppies.cl",
+        "Tope de dto. $45.000",
+        "5.000 códigos disponibles para esta promoción.",
         "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
         "No acumulable con otras promociones.",
         "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en hushpuppieskids.cl",
+        "Revisa cobertura de despacho en hushpuppies.cl",
         "Descuento no aplica para compras con facturas y en cambios.",
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
@@ -24508,6 +24626,56 @@
         "José Domingo Cañas #595, Región Metropolitana, Ñuñoa",
         "Gath y Chaves #2426, Región Metropolitana, Providencia"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "DESI AVOCCO",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de diciembre del 2027.",
+      "condiciones": [
+        "DESI Outdoor te acompaña en rutas outdoor y senderos: impermeable, respirable y con planta Vibram. La italiana AVOCCO Running potencia tus carreras más extremas con su planta de fibra de carbono y sólo 200 gramos de peso.",
+        "30% dto. todos los días presencial y en desi.cl",
+        "Para compra presencial solicita tu descuento al momento de pagar.",
+        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
+        "Descuento no aplica para valor del despacho.",
+        "Revisa cobertura de despacho en desi.cl",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Almagro #593, Región de la Araucanía, Purén"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Hush Puppies Kids",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "40% dto.",
+      "dia": [
+        "Domingo"
+      ],
+      "dia_texto": "domingo",
+      "canal": "Online",
+      "vigencia": "Promoción válida domingo 20 de diciembre de 2026.",
+      "condiciones": [
+        "40% dto. domingo en hushpuppieskids.cl",
+        "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl",
+        "Tope de dto. $45.000",
+        "1.000 códigos disponibles para esta promoción.",
+        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica para el valor del despacho.",
+        "Revisa cobertura de despacho en hushpuppieskids.cl",
+        "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco Santander",
