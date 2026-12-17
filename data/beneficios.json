@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:06",
+  "actualizado": "2026-12-17T17:00",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -9121,41 +9121,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Rosselot Rent a Car",
-      "categoria": "Viajes",
-      "descuento": "Hasta 30% dto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Para obtener dto online indica que eres cliente del Banco en las observaciones al momento de completar el formulario de reserva.",
-        "Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco.",
-        "30% dto. Sobre tarifa neta día base en todas las categorías de automóviles.",
-        "20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo).",
-        "Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo."
-      ],
-      "sucursales": [
-        "Limache 3865, Región de Valparaíso, Viña del mar",
-        "21 de Mayo 361, Región de Valparaíso, Quillota",
-        "Divina Providencia 2367, Llolleo, Región de Valparaíso, San Antonio",
-        "Aeropuerto Internacional A.M.B, Región Metropolitana, Santiago",
-        "Av. Américo Vespucio 981, Región Metropolitana, Santiago",
-        "Av. Manso de Velasco 1118, Región del Maule, Curicó",
-        "Av. San Miguel Cruce Varoli 2710, Región del Maule, Talca",
-        "Av. León Bustos 039, Región del Maule, Linares",
-        "Aeropuerto Carriel Sur, Región del Biobío, Concepción",
-        "Palcaví 2073, Región del Biobío, Concepción",
-        "Av. Alemania 149, Región del Biobío, Los Ángeles",
-        "Aeropuerto La Araucanía, Región de La Araucanía, Temuco",
-        "Arturo Prat 1160, Región de La Araucanía, Temuco",
-        "Aeropuerto El Tepual, Región de Los Lagos, Puerto Montt"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "TRAVEL SKY PLUS",
       "categoria": "Viajes",
       "descuento": null,
@@ -11969,29 +11934,6 @@
         "Padre Hurtado Norte #75, piso 2, Región Metropolitana, Las Condes",
         "Amércio Vespucio #747, Local 2, Región Metropolitana, La Florida",
         "1/2 Oriente #1040, entre 11 y 12 Norte, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Yoga Studio Chile",
-      "categoria": "Entretención y Deportes",
-      "descuento": "Hasta 40% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Yogastudio Chile es uno de los centros de yoga más grandes de Santiago. Contamos con 2 sucursales en donde recibimos a más de 100 practicantes por día. Ofrecemos más de 50 clases a la semana, distribuidas por niveles (Principiante, Intermedio, Avanzado) para que puedas comenzar tu práctica en cualquier momento, sin importar si tienes experiencia. Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina.",
-        "Solicita tu descuento al momento de pagar con tus Tarjetas del Chile.",
-        "40% dto. en la primera clase.",
-        "30% dto. en planes M´LTISEDE sobre 8 clases (descuento exclusivo para alumnos nuevos.",
-        "15% dto. en todos los planes M´LTISEDE sobre 8 clases. (sin restricciones de uso)"
-      ],
-      "sucursales": [
-        "Valenzuela Castillo #1660, Región Metropolitana, Providencia",
-        "Evaristo Lillo #133, Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -17673,31 +17615,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "AVIS® Rent a Car",
-      "categoria": "Viajes",
-      "descuento": "30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Avis Rent a Car es líder global de servicios de arriendo de vehículos con más de 5.000 oficinas de alquiler en cerca de 165 países de todo el mundo. En Chile la marca cuenta con presencia en las más importantes ciudades y aeropuertos nacionales. Además, Avis cuenta con una variada flota de vehículos que permiten satisfacer diversos requerimientos del mercado.",
-        "30% dto sobre T+K (Tarifa de Tiempo + Kilometraje) en reservas nacionales prepagadas en avis.cl o a través de Contact Center +56 2 27953900",
-        "No aplica sobre CDW (seguro obligatorio).",
-        "No aplica sobre opcionales y servicios adicionales (seguros, TAG, bencina, cargo aeropuerto, impuesto).",
-        "Descuento válido para personas naturales, sólo con boleta.",
-        "No acumulable con otras promociones.",
-        "1. Ingresa a avis.cl",
-        "2. Al momento de cotizar y elegir tu vehículo, haz click en “Selección de Descuento” y luego “Banco de Chile”.",
-        "3. Ingresa los primeros 6 dígitos de tu Tarjeta.",
-        "4. Haz click en elegir auto y ¡listo! Ya podrás elegir tu próximo arriendo con el descuento Banco de Chile en Avis."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Creado en Chile",
       "categoria": "Retail y Otras Marcas",
       "descuento": "15% dto. adicional",
@@ -19289,6 +19206,29 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Yoga Studio Chile",
+      "categoria": "Entretención y Deportes",
+      "descuento": "Hasta 40% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Yogastudio Chile es uno de los centros de yoga más grandes de Santiago. Contamos con 2 sucursales en donde recibimos a más de 100 practicantes por día. Ofrecemos más de 50 clases a la semana, distribuidas por niveles (Principiante, Intermedio, Avanzado) para que puedas comenzar tu práctica en cualquier momento, sin importar si tienes experiencia. Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina.",
+        "Solicita tu descuento al momento de pagar con tus Tarjetas del Chile.",
+        "40% dto. en la primera clase.",
+        "30% dto. en planes M´LTISEDE sobre 8 clases (descuento exclusivo para alumnos nuevos.",
+        "15% dto. en todos los planes M´LTISEDE sobre 8 clases. (sin restricciones de uso)"
+      ],
+      "sucursales": [
+        "Valenzuela Castillo #1660, Región Metropolitana, Providencia",
+        "Evaristo Lillo #133, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Mountain Hardwear",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -19928,6 +19868,41 @@
         "Av. Los Pablos 2050, Región de La Araucanía, Temuco",
         "Estoril 450, Región Metropolitana, Las Condes",
         "Las Rastras Km 5,5, Región del Maule, talca"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Rosselot Rent a Car",
+      "categoria": "Viajes",
+      "descuento": "Hasta 30% dto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Para obtener dto online indica que eres cliente del Banco en las observaciones al momento de completar el formulario de reserva.",
+        "Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco.",
+        "30% dto. Sobre tarifa neta día base en todas las categorías de automóviles.",
+        "20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo).",
+        "Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo."
+      ],
+      "sucursales": [
+        "Limache 3865, Región de Valparaíso, Viña del mar",
+        "21 de Mayo 361, Región de Valparaíso, Quillota",
+        "Divina Providencia 2367, Llolleo, Región de Valparaíso, San Antonio",
+        "Aeropuerto Internacional A.M.B, Región Metropolitana, Santiago",
+        "Av. Américo Vespucio 981, Región Metropolitana, Santiago",
+        "Av. Manso de Velasco 1118, Región del Maule, Curicó",
+        "Av. San Miguel Cruce Varoli 2710, Región del Maule, Talca",
+        "Av. León Bustos 039, Región del Maule, Linares",
+        "Aeropuerto Carriel Sur, Región del Biobío, Concepción",
+        "Palcaví 2073, Región del Biobío, Concepción",
+        "Av. Alemania 149, Región del Biobío, Los Ángeles",
+        "Aeropuerto La Araucanía, Región de La Araucanía, Temuco",
+        "Arturo Prat 1160, Región de La Araucanía, Temuco",
+        "Aeropuerto El Tepual, Región de Los Lagos, Puerto Montt"
       ]
     },
     {
@@ -20919,6 +20894,31 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "AVIS® Rent a Car",
+      "categoria": "Viajes",
+      "descuento": "30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Avis Rent a Car es líder global de servicios de arriendo de vehículos con más de 5.000 oficinas de alquiler en cerca de 165 países de todo el mundo. En Chile la marca cuenta con presencia en las más importantes ciudades y aeropuertos nacionales. Además, Avis cuenta con una variada flota de vehículos que permiten satisfacer diversos requerimientos del mercado.",
+        "30% dto sobre T+K (Tarifa de Tiempo + Kilometraje) en reservas nacionales prepagadas en avis.cl o a través de Contact Center +56 2 27953900",
+        "No aplica sobre CDW (seguro obligatorio).",
+        "No aplica sobre opcionales y servicios adicionales (seguros, TAG, bencina, cargo aeropuerto, impuesto).",
+        "Descuento válido para personas naturales, sólo con boleta.",
+        "No acumulable con otras promociones.",
+        "1. Ingresa a avis.cl",
+        "2. Al momento de cotizar y elegir tu vehículo, haz click en “Selección de Descuento” y luego “Banco de Chile”.",
+        "3. Ingresa los primeros 6 dígitos de tu Tarjeta.",
+        "4. Haz click en elegir auto y ¡listo! Ya podrás elegir tu próximo arriendo con el descuento Banco de Chile en Avis."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Bacinari",
       "categoria": "Retail y Otras Marcas",
       "descuento": "10% dto adicional.",
@@ -21760,32 +21760,6 @@
       "sucursales": [
         "Av. Costanera #5425, La Serena, Coquimbo"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Puma",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "Hasta 30% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "PUMA es una de las marcas deportivas más reconocidas a nivel mundial, conocida por combinar rendimiento, innovación y estilo urbano. En puma.cl encontrarás miles de productos, desde zapatillas, ropa deportiva, accesorios y moda urbana. Diseñado para atletas, pensados para el día a día.",
-        "Hasta 30% dto. lunes a miércoles online",
-        "30% dto. en productos sin descuento.",
-        "15% dto. en productos con descuento.",
-        "Exclusivo en cl.puma.com/alianzas.html ingresando tu código descargado.",
-        "Descuento no aplica para valor del despacho.",
-        "Beneficio no aplica para cyber.",
-        "Revisa cobertura de despacho en cl.puma.com/alianzas.html",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -23887,59 +23861,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Crocs",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida miércoles 16 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. miércoles en compras presenciales.",
-        "Tope de dto. $35.000",
-        "Genera tu código de descuento y preséntalo al momento de pagar.",
-        "1.000 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica en Colaboraciones.",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "AV PRESIDENTE KENNEDY #9001, LOCAL 2012 ALTO LAS CONDES, Región Metropolitana, Las Condes",
-        "AV. LIBERTAD #1348, LOCAL 236 MARINA ARAUCO, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Crocs",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "40% dto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles",
-      "canal": "Online",
-      "vigencia": "Promoción válida miércoles 16 de diciembre de 2026.",
-      "condiciones": [
-        "40% dto. miércoles en crocs.cl",
-        "Genera tu código e ingrésalo como cupón en crocs.cl",
-        "Tope de dto. $35.000",
-        "2.500 códigos disponibles para esta promoción.",
-        "Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs.",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica en Colaboraciones.",
-        "Descuento no aplica para el valor del despacho.",
-        "Revisa cobertura de despacho en crocs.cl",
-        "Descuento no aplica para compras con facturas y en cambios.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Turbo Solar",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -24673,6 +24594,32 @@
         "Descuento no aplica para el valor del despacho.",
         "Revisa cobertura de despacho en hushpuppieskids.cl",
         "Descuento no aplica para compras con facturas y en cambios.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Puma",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "Hasta 30% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "PUMA es una de las marcas deportivas más reconocidas a nivel mundial, conocida por combinar rendimiento, innovación y estilo urbano. En puma.cl encontrarás miles de productos, desde zapatillas, ropa deportiva, accesorios y moda urbana. Diseñado para atletas, pensados para el día a día.",
+        "Hasta 30% dto. lunes a miércoles online",
+        "30% dto. en productos sin descuento.",
+        "15% dto. en productos con descuento.",
+        "Exclusivo en cl.puma.com/alianzas ingresando tu código descargado.",
+        "Descuento no aplica para valor del despacho.",
+        "Beneficio no aplica para cyber.",
+        "Revisa cobertura de despacho en cl.puma.com/alianzas",
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
