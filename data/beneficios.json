@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:33",
+  "actualizado": "2026-12-19T15:39",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -22537,29 +22537,6 @@
         "Alemania 0671, Depto. N°1217 Temuco, Región de La Araucanía, Temuco",
         "Av. San Juan 131, Local 22 Paseo Parque Machalí, Región de O´Higgins, Machalí"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "MacOnline - Apple",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida del 16 al 18 de diciembre de 2026.",
-      "condiciones": [
-        "20% dto. en la web exclusiva de MacOnline del 16 al 18 de diciembre de 2026.",
-        "Válido en el sitio web exclusivo de MacOnline.",
-        "Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar.",
-        "Tope de descuento $100.000.",
-        "Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose.",
-        "Un uso por RUT.",
-        "Stock de 700 códigos usados.",
-        "No acumulable con otras promociones o descuentos."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
