@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T15:39",
+  "actualizado": "2026-12-20T15:54",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -7367,18 +7367,6 @@
         "Vitacura #6195, Local 74, Región Metropolitana, Vitacura",
         "Av. Presidente Kenney #5413, Nivel 1 Local 87-A, Región Metropolitana, Las Condes"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Fede Vigevani - 19 de diciembre",
-      "categoria": "Entretención y Deportes",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
