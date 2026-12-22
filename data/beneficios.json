@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T19:59",
+  "actualizado": "2026-12-22T17:47",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -2559,33 +2559,6 @@
       ],
       "sucursales": [
         "Los Queltehues #460, Región de Valparaíso, Reñaca"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "CLINICA ESTÉTICA MI MANTRA",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Clínica de Nutrición y medicina estética de primer nivel. Abordamos las afecciones de la piel de manera integral tanto facial como corporal con técnicas y protocolos personalizados, probados y respaldados científicamente. Contamos con equipos de alta gama, certificado y la mejor tecnología actual en dermoestética. Realizamos tratamientos faciales cómo lifting, mesoterapia, alteraciones cutáneas (melasma, acné, rosácea), y corporales para reafirmar, reducir, tratar celulitis. Todo enfocado para mejorar salud desde adentro hacia afuera con orientación en nutrición, nutricosmetica, dermocosmética. Contamos con profesionales de salud (nutrición, bioquímica, cosmiatría y medicina)que aman lo que hacen y se capacitan constantemente para actualizar e innovar en medicina estética.",
-        "30% de dcto 1 sesión de Rejuvenecimiento íntimo (enygma) Precio BCH $154.000 Precio normal $220.00",
-        "30% de dcto en Blefaroplastía sin cirugía Precio rebajado $245.000 Precio normal $350.000",
-        "20% de dcto en Tratamiento 10 sesiones celulitis Precio rebajado $760.000 Precio normal $950.000",
-        "20% de dcto 1 sesión de Inyección de vitaminas (microneedling) Precio rebajado $64.000 Precio normal $80.000",
-        "20% de dcto en Reductivo papada 5 sesiones Precio rebajado $300.000 Precio normal $375.000",
-        "20% de dcto en Tratamiento antiage 5 sesiones Precio rebajado $300.000 Precio normal $375.000",
-        "20% de dcto en Depilación triláser origen Alemán",
-        "15% de dcto en Tratamiento reafirmante 8 sesiones (criofrecuencia) Precio BCH $476.000 Precio normal $560.000",
-        "15% de dcto en Tratamiento reductivo 8 sesiones Precio rebajado $573.000 Precio normal $675.000"
-      ],
-      "sucursales": [
-        "TORRE LAGUNA 412, RM, COLINA"
       ]
     },
     {
@@ -15773,30 +15746,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "CIRCUS BARBER SHOP",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Saca a relucir tu lado más atractivo con nuestros servicios de BARBERIA Y PELUQUERIA. Somos especialistas en el cuidado del cabello, barba y cutis, incorporamos en los servicios productos adecuados según las necesidades de cada cliente. Contamos con 3 locales en Santiago.",
-        "20% dto en todos los servicios y productos los días Lunes, Martes y Miércoles pagando con tus tarjetas del Chile.",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Malaquías Concha #0375 (Barrio Italia), Región Metropolitana, Providencia",
-        "Manquehue Norte #1695, local 110 (Pueblo del Inglés), Región Metropolitana, Vitacura",
-        "Río de Janeiro #278, (Barrio Patronato), Región Metropolitana, Recoleta"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Kine Ceci Pereira",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta 50% dto.",
@@ -15941,6 +15890,30 @@
         "5 Norte #352, entre 3 y 4 Poniente, Región de Valparaíso, Viña Del Mar",
         "Embajador Doussinague #1772, Local B, Región Metropolitana, Vitacura",
         "Encomenderos #264, Local 2, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "CIRCUS BARBER SHOP",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Saca a relucir tu lado más atractivo con nuestros servicios de BARBERIA Y PELUQUERIA. Somos especialistas en el cuidado del cabello, barba y cutis, incorporamos en los servicios productos adecuados según las necesidades de cada cliente. Contamos con 3 locales en Santiago.",
+        "20% dto en todos los servicios y productos los días Lunes, Martes y Miércoles pagando con tus tarjetas del Chile.",
+        "No acumulable con otras promociones."
+      ],
+      "sucursales": [
+        "Malaquías Concha #0375 (Barrio Italia), Región Metropolitana, Providencia",
+        "Manquehue Norte #1695, local 110 (Pueblo del Inglés), Región Metropolitana, Vitacura",
+        "Río de Janeiro #278, (Barrio Patronato), Región Metropolitana, Recoleta"
       ]
     },
     {
@@ -18214,25 +18187,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Inspect Home",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [],
-      "dia_texto": "en Plan Full y Vivienda Usada en Inspect Home",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "20% de descuento en Plan FULL, Compra / Venta y Super Pack.",
-        "Ingresa los 6 primeros dígitos de tu tarjeta en Código de Descuento; al momento de cotizar o pagar con tus Tarjetas del Banco de Chile en www.inspecthome.cl",
-        "Contáctanos al teléfono +56222250137 o escríbenos a servicio.cliente@inspecthome.cl para programar tu servicio de inspección, conforme a disponibilidad Inspect Home.",
-        "No acumulable con otras ofertas y promociones.",
-        "No aplicable para control de reparaciones.",
-        "Inspección en regiones, tienen cargo adicional por concepto de traslado de inspector."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Home Life",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto",
@@ -20087,6 +20041,33 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "CLINICA ESTÉTICA MI MANTRA",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Clínica de Nutrición y medicina estética de primer nivel. Abordamos las afecciones de la piel de manera integral tanto facial como corporal con técnicas y protocolos personalizados, probados y respaldados científicamente. Contamos con equipos de alta gama, certificado y la mejor tecnología actual en dermoestética. Realizamos tratamientos faciales cómo lifting, mesoterapia, alteraciones cutáneas (melasma, acné, rosácea), y corporales para reafirmar, reducir, tratar celulitis. Todo enfocado para mejorar salud desde adentro hacia afuera con orientación en nutrición, nutricosmetica, dermocosmética. Contamos con profesionales de salud (nutrición, bioquímica, cosmiatría y medicina)que aman lo que hacen y se capacitan constantemente para actualizar e innovar en medicina estética.",
+        "30% de dcto 1 sesión de Rejuvenecimiento íntimo (enygma) Precio BCH $154.000 Precio normal $220.00",
+        "30% de dcto en Blefaroplastía sin cirugía Precio rebajado $245.000 Precio normal $350.000",
+        "20% de dcto en Tratamiento 10 sesiones celulitis Precio rebajado $760.000 Precio normal $950.000",
+        "20% de dcto 1 sesión de Inyección de vitaminas (microneedling) Precio rebajado $64.000 Precio normal $80.000",
+        "20% de dcto en Reductivo papada 5 sesiones Precio rebajado $300.000 Precio normal $375.000",
+        "20% de dcto en Tratamiento antiage 5 sesiones Precio rebajado $300.000 Precio normal $375.000",
+        "20% de dcto en Depilación triláser origen Alemán",
+        "15% de dcto en Tratamiento reafirmante 8 sesiones (criofrecuencia) Precio BCH $476.000 Precio normal $560.000",
+        "15% de dcto en Tratamiento reductivo 8 sesiones Precio rebajado $573.000 Precio normal $675.000"
+      ],
+      "sucursales": [
+        "TORRE LAGUNA 412, RM, COLINA"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Lee",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -21011,6 +20992,25 @@
         "No acumulable con otras promociones.",
         "Revisa cobertura de despacho en headchile.com",
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Inspect Home",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [],
+      "dia_texto": "en Plan Full y Vivienda Usada en Inspect Home",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "20%.dto en Plan FULL, Compra / Venta y Super Pack.",
+        "Ingresa los 6 primeros dígitos de tu tarjeta en Código de Descuento; al momento de cotizar o pagar con tus Tarjetas del Banco de Chile en www.inspecthome.cl",
+        "Contáctanos al teléfono +56222250137 o escríbenos a servicio.cliente@inspecthome.cl para programar tu servicio de inspección, conforme a disponibilidad Inspect Home.",
+        "No acumulable con otras ofertas y promociones.",
+        "No aplicable para control de reparaciones.",
+        "Inspección en regiones, tienen cargo adicional por concepto de traslado de inspector."
       ],
       "sucursales": []
     },
@@ -23577,33 +23577,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Marathon",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto. adicional",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles en categoría zapatillas",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
-      "condiciones": [
-        "Marathon es una marca especializada en la venta de productos deportivos de las principales marcas internacionales, ofreciendo una amplia gama de artículos para diversas disciplinas, como zapatillas, ropa deportiva y accesorios.",
-        "20% dto. adicional miércoles presencial y online en categoría zapatillas.",
-        "Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile.",
-        "Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl",
-        "Descuento no aplica sobre el valor del despacho.",
-        "Beneficio no es válido para el Outlet de Estación Central."
-      ],
-      "sucursales": [
-        "Parque Arauco Nivel 1, Avenida Presidente Kennedy #5413, Región Metropolitana, Las Condes",
-        "Costanera Center Nivel 3, Avenida Andrés Bello #2425, Región Metropolitana, Providencia",
-        "Avenida Vicuña Mackena Oriente #6100, Local 2203 Cenco Florida (Ex florida center), Región Metropolitana, La Florida",
-        "Av. Américo Vespucio #399, local 415-B, Región Metropolitana, Maipú",
-        "Benidorm #961, Local 278 - 280, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "CONEY JUMP + YUKIDS",
       "categoria": "Entretención y Deportes",
       "descuento": "35% dto.",
@@ -23815,6 +23788,29 @@
         "Pudeto N° 251, Región de Los Lagos, Ancud",
         "Manuel Rodríguez N° 1038, Región de La Araucanía, Temuco",
         "Vicuña Mackenna N° 7110, Región Metropolitana, La Florida"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Clínica Esden",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de noviembre de 2027.",
+      "condiciones": [
+        "Clínica Dental y Estética Esden, ubicada en Concepción, ofrece servicios odontológicos y tratamientos de estética facial, brindando una atención profesional, integral y personalizada",
+        "20% dto. todos los días en compra presencial.",
+        "Beneficio válido para todos los procedimientos.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "O´Higgins Poniente #77, Edificio Futuro Fenter oficina 801, Región del Bío-Bío, Concepción"
       ]
     },
     {
@@ -24082,6 +24078,33 @@
         "Camino El Alba #12620, San Carlos de Apoquindo, Región Metropolitana, Las Condes",
         "San Ignacio #1624, Región Metropolitana, Padre Hurtado",
         "Los Carrera #4723, Región de Atacama, Copiapó"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Marathon",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto. adicional",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles en categoría zapatillas",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 31 de enero de 2027.",
+      "condiciones": [
+        "Marathon es una marca especializada en la venta de productos deportivos de las principales marcas internacionales, ofreciendo una amplia gama de artículos para diversas disciplinas, como zapatillas, ropa deportiva y accesorios.",
+        "20% dto. adicional miércoles presencial y online en categoría zapatillas.",
+        "Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile.",
+        "Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl",
+        "Descuento no aplica sobre el valor del despacho.",
+        "Beneficio no es válido para el Outlet de Estación Central."
+      ],
+      "sucursales": [
+        "Parque Arauco Nivel 1, Avenida Presidente Kennedy #5413, Región Metropolitana, Las Condes",
+        "Costanera Center Nivel 3, Avenida Andrés Bello #2425, Región Metropolitana, Providencia",
+        "Avenida Vicuña Mackena Oriente #6100, Local 2203 Cenco Florida (Ex florida center), Región Metropolitana, La Florida",
+        "Av. Américo Vespucio #399, local 415-B, Región Metropolitana, Maipú",
+        "Benidorm #961, Local 278 - 280, Región de Valparaíso, Viña del Mar"
       ]
     },
     {
