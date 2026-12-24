@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:40",
+  "actualizado": "2026-12-24T17:29",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -19000,99 +19000,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "La Fête Chocolat",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes"
-      ],
-      "dia_texto": "lunes",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "20% dto. los lunes en tiendas y online pagando con tus Tarjetas del Chile.",
-        "En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar",
-        "Uso de un cupón diario por cliente.",
-        "Tope de descuento $20.000 por compra.",
-        "No válido en Clínica Las Condes, Puerto Natales.",
-        "Obtén despacho express gratis por compras sobre $30.000 en productos."
-      ],
-      "sucursales": [
-        "Av. La Dehesa 457, Local 5, Piso 1, Región Metropolitana, Lo Barnechea",
-        "Avenida Luis Pasteur 6666, Local B-2, Piso 1, Región Metropolitana, Vitacura",
-        "Isidora Goyenechea 2932, Local B, Piso 1, Región Metropolitana, Las Condes",
-        "Avenida Chamisero 10290, Local 7, Piso 1, Región Metropolitana, Colina",
-        "Cordillera 331, Módulo D-19, Piso 1, Región Metropolitana, Quilicura",
-        "Ricardo Lyon 21, Local 3, Piso 1, Región Metropolitana, Providencia",
-        "Eliodoro Yañez 2638, Local 110, Piso 1, Región Metropolitana, Providencia",
-        "Lofontecilla 441, Piso 1, Región Metropolitana, Las Condes",
-        "Príncipe de Gales 9140, Local 209, Piso 2, Región Metropolitana, La Reina",
-        "Nueva York 52, Local B-1, Piso 1, Región Metropolitana, Santiago Centro",
-        "Av. Presidente Kennedy 5.413, Local 112, Piso 2, Región Metropolitana, Las Condes",
-        "Camino El Alba 11969, Local 206-2, Piso 1, Región Metropolitana, Las Condes",
-        "Av. Pdte Kennedy 9001, Local 1120, Piso 1, Región Metropolitana, Las Condes",
-        "Agustinas 859, Piso 1, Región Metropolitana, Santiago Centro",
-        "Avenida Larraín 5862, Local A 1044, Piso 2, Región Metropolitana, La Reina",
-        "Avenida Andrés Bello 2465, Local 2212, Piso 2, Región Metropolitana, Providencia",
-        "El Llano Subercaseaux 3519 A, Local 1097, Piso 1, Región Metropolitana, San Miguel",
-        "Avenida Vicuña Mackenna 6100, Local 1073, Piso 1, Región Metropolitana, La Florida",
-        "Av. La Florida 8220, Local 18, Piso 2, Región Metropolitana, La Florida",
-        "Avenida Américo Vespucio 399, Local 510, Piso 1, Región Metropolitana, Maipú",
-        "Zona Embarque Nacional Aeropuerto, Zona de Embarque Nacional, Región Metropolitana, Pudahuel",
-        "Zona Embarque Internacional Aeropuerto, Zona de Embarque Internacional, Región Metropolitana, Pudahuel",
-        "Avenida Vicuña Mackenna 7110, Local 52, Piso 1, Región Metropolitana, La Florida",
-        "Camino La Paloma 5, Local 1, Piso 1, Región Metropolitana, Lo Barnechea",
-        "Av. Padre Hurtado Sur 875, Local B1020/B1024, Piso 1, Región Metropolitana, Las Condes",
-        "Los Trapenses 3145, Piso 1, Región Metropolitana, Lo Barnechea",
-        "Nueva Costanera 3900, Local TM 190, Piso 1, Región Metropolitana, Vitacura",
-        "Av. Pie Andino 4850, Local 116, Piso 1, Región Metropolitana, Lo Barnechea",
-        "Ñuble 1055, Local 3, Región Metropolitana, Santiago Centro",
-        "Avenida Apoquindo 2730, Local L-110, Piso 1, Región Metropolitana, Las Condes",
-        "Av. Angamos 02170, Local 120, Piso 1, Región de Antofagasta, Antofagasta",
-        "6 Poniente 150, Local 3, Piso 1, Región de Valparaíso, Viña del Mar",
-        "Paseo Las Rastras 1695, Local 2, Piso 1, Región del Maule, Talca",
-        "San Francisco 320, Piso 1, Región de Los Lagos, Puerto Varas",
-        "Carretera del Cobre Presidente Frei 750, Local 101, Región OHiggins, Rancagua",
-        "Av. San Juan 133, Local 43, Piso 1, Región OHiggins, Machalí",
-        "Av. Alemania 671, Local 2054, Piso 2, Región de La Araucanía, Temuco",
-        "Errázuriz 1040, Local 1009, Piso 1, Región de Los Ríos, Valdivia",
-        "Ruta F 30 E, Local 1, Piso 1, Región de Valparaíso, Puchuncaví",
-        "Blanca Estela 58, Local 2, Piso 1, Región de Valparaíso, Concón",
-        "Av. del Golf 5, Local 2, Piso 1, Región de Valparaíso, Santo Domingo",
-        "Avenida Bernardo OHiggins 201, Local 020, Piso 1, Región del Maule, Curicó",
-        "Av. Balmaceda 2355, Local 279, Piso 2, Región de Antofagasta, Antofagasta",
-        "Avda. Chorrillos 1759, Local 1020, Piso 1, Región de Antofagasta, Calama",
-        "Avenida Huanhualí 105, Local BA158 / BA162A, Piso 1, Región de Coquimbo, La Serena",
-        "Avda. Jorge Alessandri 3177, Local H-176/180, Piso 1, Región del Biobío, Talcahuano",
-        "Los Carrera Poniente 301, Local A 1049, Piso 1, Región del Biobío, Concepción",
-        "Diego Portales 640, Local B1009, Piso 1, Región de Arica, Arica",
-        "Moisés Chacón 149, Local 1, Piso 1, Región de Valparaíso, Zapallar",
-        "Avenida Las Brisas 11, Local 3, Piso 1, Región de Valparaíso, Santo Domingo",
-        "Pedro Sarmiento de Gamboa 399, Local 5, Piso 1, Región de Magallanes, Punta Arenas",
-        "Magallanes 46, Piso 1, Región de Magallanes, Puerto Natales",
-        "Barros Arana 1068, Local 21-01, Piso 1, Región del Biobío, Concepción",
-        "Juan Soler Manfredini 131, Local 304, Piso 1, Región de Los Lagos, Puerto Montt",
-        "Avenida Consistorial 2100, Módulo 1, Piso 2, Región Metropolitana, Peñalolén",
-        "Avenida Américo Vespucio 1501, Local B-114a, Piso 1, Región Metropolitana, Cerrillos",
-        "Av. Bernardo OHiggins 774, Local 1104, Piso 1, Región de La Araucanía, Pucón",
-        "Av. Héroes de la Concepción 2855, Local 11, Región de Tarapacá, Iquique",
-        "Av. Ramón Picarte 422, Local 106, Piso 1, Región de Los Ríos, Valdivia",
-        "Calle Mar Tirreno 3349, Local 1080, Piso 1, Región Metropolitana, Macul",
-        "Maipú 109, Local A-1184, Región de Atacama, Copiapó",
-        "Avenida Américo Vespucio 1737, Local A-1140 / A-1144, Piso 1, Región Metropolitana, Huechuraba",
-        "Avenida Independencia 565, Local TM-115A, Región Metropolitana, Independencia",
-        "Av. Apoquindo 4411, Local 155, Región Metropolitana, Las Condes",
-        "Avenida Varela 1524, Local 2140, Piso 2, Región de Coquimbo, Coquimbo",
-        "Av. Benidorm 805 y 961, Local 241, Región de Valparaíso, Viña del Mar",
-        "José Joaquín Pérez 12010, Local 1430, Piso 1, Región de Valparaíso, La Calera",
-        "Ruta F-30 esquina F-124, Local 6, Región de Valparaíso, Puchuncaví",
-        "14 Norte 976, Local 230, Región de Valparaíso, Viña del Mar",
-        "Av. Camilo Henríquez 3692, Local C-130 / C-134, Región Metropolitana, Puente Alto",
-        "Avenida Presidente Jorge Alessandri Rodríguez 20040, Local 1035, Región Metropolitana, San Bernardo"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Xtrem",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -19724,6 +19631,58 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Roggendorf",
+      "categoria": "Sabores",
+      "descuento": "15% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Pastelería Roggendorf es una empresa familiar fundada en 1955 en Concepción por inmigrantes alemanes. Con más de 70 años de tradición, destaca por sus recetas originales, calidad y sabor, consolidándose como una de las pastelerías más reconocidas del sur de Chile.",
+        "15% dto. lunes a miércoles compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Avenida Los Carrera #1985, Región del Biobío, Concepción",
+        "O´Higgins #832, Región del Biobío, Concepción",
+        "Av. Los Aromos #1461, Región del Biobío, San Pedro de la Paz",
+        "Av. Pedro de Valdivia #721, Región del Biobío, Concepción",
+        "Arturo Junge #137, Región del Biobío, Concepción",
+        "Av. Francesa #97, Región del Biobío, Concepción",
+        "Rosario Sur #95, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Kuna Foods",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Kuna Foods es una empresa chilena dedicada a la creación de snacks infantiles de etiqueta limpia, ricos para familias con niños que les importa entregar amor y cariño a través de alimentos saludables y que necesiten disfrutar la crianza sin culpa en una era de sobreexigencia.",
+        "20% dto. miércoles online kunafoods.cl",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tus Tarjetas del Chile como código de dto.",
+        "Descuento no aplica para valor del despacho.",
+        "No acumulable con otras promociones.",
+        "Revisa cobertura de despacho en kunafoods.cl",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "CONEY PARK",
       "categoria": "Entretención y Deportes",
       "descuento": "Paga $15.000 y juega $30.000",
@@ -19879,44 +19838,6 @@
         "Cerro el Plomo #5931, Región Metropolitana, Las Condes",
         "Pio XI #1615, Región Metropolitana, Vitacura",
         "8 Norte #404, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "MARLEY COFFEE",
-      "categoria": "Sabores",
-      "descuento": "35% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "martes",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida todos los martes hasta el 29 de diciembre de 20‍26.",
-      "condiciones": [
-        "Marley Coffee fue fundado por Rohan Marley en las tierras de Jamaica. En este lugar su padre, el legendario músico Bob Marley, desarrolló un profundo respeto por la naturaleza y la humanidad. Su legado se mantiene vigente a través de su familia y se manifiesta en cada taza de café.",
-        "35% dto en marleycoffee.cl ingresando el código MARLEYBCH como cupón de descuento y pagando con tus Tarjetas del Chile.",
-        "35% dto presencial exclusivo en bebidas frías o calientes en base a té o café pagando con tus Tarjetas del Chile.",
-        "Tope de descuento $60.000 por transacción.",
-        "Excluye máquina de café Espresso Rise Up.",
-        "No acumulable con otras promociones.",
-        "No aplica para el valor del despacho."
-      ],
-      "sucursales": [
-        "Casacostanera Marley Coffee kiosk, Avenida Concha y Toro 1149, 1er nivel, pasillo central, Región Metropolitana, Maipú",
-        "Espacio Urbano Puente Alto, Avenida Concha y Toro 1149, 1er nivel, pasillo central, Región Metropolitana, Maipú",
-        "Espacio Urbano Maipú, Avenida Pajaritos 1790, 1er nivel, Región Metropolitana, Puente Alto",
-        "Local USS San Sebastián Los Leones, Lota 2465, Providencia o Carmen Sylva 2444, Región Metropolitana, Providencia",
-        "Módulo USS San Sebastián Bellavista, Av. Bellavista 7, Hall central Universidad San Sebastián, Región Metropolitana, Providencia",
-        "Arauco Maipú Piaggio Marley Coffee, Av. Américo Vespucio 399, Local 2-15, patio de comidas 2do nivel, Región Metropolitana, Maipú",
-        "Metro Tobalaba, Estación Tobalaba de la Línea 1, Local 31, Región Metropolitana, Providencia",
-        "Casacostanera Marley Coffee kiosk, Nueva Costanera 3900, Local 2077, terraza 3er nivel, Región Metropolitana, Vitacura",
-        "Parque Arauco Marley Coffee kiosk, Avenida Presidente Kennedy 5413, local S7018, terraza principal 2do nivel, Región Metropolitana, Las Condes",
-        "Costanera Center Marley kiosk, Av. Andres Bello 2447, 4to nivel, Local 6408, Región Metropolitana, Providencia",
-        "Open Kennedy Marley kiosk, Avenida Presidente Kennedy 5601, Local M2-03 y M2-15, 2do nivel, Región Metropolitana, Las Condes",
-        "Mall Vivo Centro, Puente 689, piso 2, local 202, Región Metropolitana, Santiago",
-        "Mall Plaza Norte, Av. Américo Vespucio 1737, Local MP-1030, 1er nivel, Región Metropolitana, Huechuraba",
-        "Local Switch, Vespucio 345, Local 106, Región Metropolitana, Las Condes",
-        "Los Helechos 500, Región de los Ríos, Valdivia"
       ]
     },
     {
@@ -20100,6 +20021,28 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Wayk´U",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes"
+      ],
+      "dia_texto": "lunes y martes",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
+      "condiciones": [
+        "Wayk´U es un restaurante que destaca por su excelente gastronomía, ambiente acogedor y servicio de alta calidad. Sus platos combinan tradición e innovación, ofreciendo sabores únicos. Además, su atención amable y profesional hace que cada visita sea una experiencia memorable, lo que lo convierte en un lugar altamente recomendado por sus clientes.",
+        "20% dto. lunes y martes presencial pagando con tus Tarjetas del Chile",
+        "No acumulable con otras promociones, menús ni happy hour.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "local 16, Las Perdices 2990, Región Metropolitana, Peñalolén, Teléfono +569 87393681"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Wrangler",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -20132,36 +20075,23 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Pastelería Riesco",
+      "comercio": "Pistacho",
       "categoria": "Sabores",
-      "descuento": "25% dto.",
+      "descuento": "20% dto.",
       "dia": [
         "Miércoles"
       ],
       "dia_texto": "miércoles",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de mayo de 2027.",
       "condiciones": [
-        "Con más de cuarenta años de historia, Riesco Pastelería se ha consolidado como un referente de la repostería chilena, reconocida por la calidad incomparable de sus productos y su compromiso inquebrantable con la elaboración artesanal. Desde sus inicios, la empresa ha mantenido como pilar fundamental la dedicación en cada proceso, el uso de ingredientes seleccionados y el respeto por las recetas tradicionales que le han dado prestigio y autenticidad.",
-        "25% dto. miércoles presencial y online.",
-        "Para compra presencial solicita tu descuento indicando tu nombre y rut al momento de pagar.",
-        "Para compra online www.tpriesco.cl ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Tope de dto. $25.000 por compra",
-        "Beneficio aplica para productos de marca Riesco, se excluye productos de la marca NAT, Bocanboca, Amelia Donoso, Heléne de Fleurac, Le Banquet, Los Nietitos y otras marcas que se incorporen a las tiendas",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en www.tpriesco.cl",
-        "No acumulable con otras promociones.",
-        "Uso de un cupón diario por cliente.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+        "En el corazón de la ciudad, Pistacho es el punto de encuentro para quienes buscan disfrutar de una experiencia gastronómica variada y con sabor. Desde el 2014, nos especializamos en ofrecer lo mejor de la cocina urbana: pizzas artesanales, hamburguesas jugosas, ensaladas frescas, picoteos ideales para compartir, además de una amplia selección de cervezas y cócteles que hacen de cada visita un buen motivo para brindar.",
+        "20% dto. miércoles presencial",
+        "No acumulable con otras ofertas, menú y/o promociones.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": [
-        "Avenida Presidennte Rieesco #3471, Región Metropolitana, Las Condes",
-        "Avenida Padre Hurtado Norte #1631, Región Metropolitana, Vitacura",
-        "Camino los Trapenses #3023, Región Metropolitana, Lo Barnechea",
-        "Avenida Luis Pasteur #6288, Región Metropolitana, Vitacura",
-        "Camino las Flores #12640, Región Metropolitana, Las Condes",
-        "Santa Blanca #1969, Región Metropolitana, Lo Barnechea",
-        "Avenida Chicureo #2300 Local 2A, Región Metropolitana, Colina"
+        "Strip Center Portal Las Quemas local 15 y 16, Osorno, Los Lagos"
       ]
     },
     {
@@ -24346,6 +24276,101 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "La Fête Chocolat",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 30 de diciembre de 2026.",
+      "condiciones": [
+        "20% dto. lunes a miércoles en tiendas y online pagando con tus Tarjetas del Chile.",
+        "En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar",
+        "Uso de un cupón diario por cliente.",
+        "Tope de descuento $20.000 por compra.",
+        "No válido en Clínica Las Condes, Puerto Natales.",
+        "Obtén despacho express gratis por compras sobre $30.000 en productos."
+      ],
+      "sucursales": [
+        "Av. La Dehesa 457, Local 5, Piso 1, Región Metropolitana, Lo Barnechea",
+        "Avenida Luis Pasteur 6666, Local B-2, Piso 1, Región Metropolitana, Vitacura",
+        "Isidora Goyenechea 2932, Local B, Piso 1, Región Metropolitana, Las Condes",
+        "Avenida Chamisero 10290, Local 7, Piso 1, Región Metropolitana, Colina",
+        "Cordillera 331, Módulo D-19, Piso 1, Región Metropolitana, Quilicura",
+        "Ricardo Lyon 21, Local 3, Piso 1, Región Metropolitana, Providencia",
+        "Eliodoro Yañez 2638, Local 110, Piso 1, Región Metropolitana, Providencia",
+        "Lofontecilla 441, Piso 1, Región Metropolitana, Las Condes",
+        "Príncipe de Gales 9140, Local 209, Piso 2, Región Metropolitana, La Reina",
+        "Nueva York 52, Local B-1, Piso 1, Región Metropolitana, Santiago Centro",
+        "Av. Presidente Kennedy 5.413, Local 112, Piso 2, Región Metropolitana, Las Condes",
+        "Camino El Alba 11969, Local 206-2, Piso 1, Región Metropolitana, Las Condes",
+        "Av. Pdte Kennedy 9001, Local 1120, Piso 1, Región Metropolitana, Las Condes",
+        "Agustinas 859, Piso 1, Región Metropolitana, Santiago Centro",
+        "Avenida Larraín 5862, Local A 1044, Piso 2, Región Metropolitana, La Reina",
+        "Avenida Andrés Bello 2465, Local 2212, Piso 2, Región Metropolitana, Providencia",
+        "El Llano Subercaseaux 3519 A, Local 1097, Piso 1, Región Metropolitana, San Miguel",
+        "Avenida Vicuña Mackenna 6100, Local 1073, Piso 1, Región Metropolitana, La Florida",
+        "Av. La Florida 8220, Local 18, Piso 2, Región Metropolitana, La Florida",
+        "Avenida Américo Vespucio 399, Local 510, Piso 1, Región Metropolitana, Maipú",
+        "Zona Embarque Nacional Aeropuerto, Zona de Embarque Nacional, Región Metropolitana, Pudahuel",
+        "Zona Embarque Internacional Aeropuerto, Zona de Embarque Internacional, Región Metropolitana, Pudahuel",
+        "Avenida Vicuña Mackenna 7110, Local 52, Piso 1, Región Metropolitana, La Florida",
+        "Camino La Paloma 5, Local 1, Piso 1, Región Metropolitana, Lo Barnechea",
+        "Av. Padre Hurtado Sur 875, Local B1020/B1024, Piso 1, Región Metropolitana, Las Condes",
+        "Los Trapenses 3145, Piso 1, Región Metropolitana, Lo Barnechea",
+        "Nueva Costanera 3900, Local TM 190, Piso 1, Región Metropolitana, Vitacura",
+        "Av. Pie Andino 4850, Local 116, Piso 1, Región Metropolitana, Lo Barnechea",
+        "Ñuble 1055, Local 3, Región Metropolitana, Santiago Centro",
+        "Avenida Apoquindo 2730, Local L-110, Piso 1, Región Metropolitana, Las Condes",
+        "Av. Angamos 02170, Local 120, Piso 1, Región de Antofagasta, Antofagasta",
+        "6 Poniente 150, Local 3, Piso 1, Región de Valparaíso, Viña del Mar",
+        "Paseo Las Rastras 1695, Local 2, Piso 1, Región del Maule, Talca",
+        "San Francisco 320, Piso 1, Región de Los Lagos, Puerto Varas",
+        "Carretera del Cobre Presidente Frei 750, Local 101, Región OHiggins, Rancagua",
+        "Av. San Juan 133, Local 43, Piso 1, Región OHiggins, Machalí",
+        "Av. Alemania 671, Local 2054, Piso 2, Región de La Araucanía, Temuco",
+        "Errázuriz 1040, Local 1009, Piso 1, Región de Los Ríos, Valdivia",
+        "Ruta F 30 E, Local 1, Piso 1, Región de Valparaíso, Puchuncaví",
+        "Blanca Estela 58, Local 2, Piso 1, Región de Valparaíso, Concón",
+        "Av. del Golf 5, Local 2, Piso 1, Región de Valparaíso, Santo Domingo",
+        "Avenida Bernardo OHiggins 201, Local 020, Piso 1, Región del Maule, Curicó",
+        "Av. Balmaceda 2355, Local 279, Piso 2, Región de Antofagasta, Antofagasta",
+        "Avda. Chorrillos 1759, Local 1020, Piso 1, Región de Antofagasta, Calama",
+        "Avenida Huanhualí 105, Local BA158 / BA162A, Piso 1, Región de Coquimbo, La Serena",
+        "Avda. Jorge Alessandri 3177, Local H-176/180, Piso 1, Región del Biobío, Talcahuano",
+        "Los Carrera Poniente 301, Local A 1049, Piso 1, Región del Biobío, Concepción",
+        "Diego Portales 640, Local B1009, Piso 1, Región de Arica, Arica",
+        "Moisés Chacón 149, Local 1, Piso 1, Región de Valparaíso, Zapallar",
+        "Avenida Las Brisas 11, Local 3, Piso 1, Región de Valparaíso, Santo Domingo",
+        "Pedro Sarmiento de Gamboa 399, Local 5, Piso 1, Región de Magallanes, Punta Arenas",
+        "Magallanes 46, Piso 1, Región de Magallanes, Puerto Natales",
+        "Barros Arana 1068, Local 21-01, Piso 1, Región del Biobío, Concepción",
+        "Juan Soler Manfredini 131, Local 304, Piso 1, Región de Los Lagos, Puerto Montt",
+        "Avenida Consistorial 2100, Módulo 1, Piso 2, Región Metropolitana, Peñalolén",
+        "Avenida Américo Vespucio 1501, Local B-114a, Piso 1, Región Metropolitana, Cerrillos",
+        "Av. Bernardo OHiggins 774, Local 1104, Piso 1, Región de La Araucanía, Pucón",
+        "Av. Héroes de la Concepción 2855, Local 11, Región de Tarapacá, Iquique",
+        "Av. Ramón Picarte 422, Local 106, Piso 1, Región de Los Ríos, Valdivia",
+        "Calle Mar Tirreno 3349, Local 1080, Piso 1, Región Metropolitana, Macul",
+        "Maipú 109, Local A-1184, Región de Atacama, Copiapó",
+        "Avenida Américo Vespucio 1737, Local A-1140 / A-1144, Piso 1, Región Metropolitana, Huechuraba",
+        "Avenida Independencia 565, Local TM-115A, Región Metropolitana, Independencia",
+        "Av. Apoquindo 4411, Local 155, Región Metropolitana, Las Condes",
+        "Avenida Varela 1524, Local 2140, Piso 2, Región de Coquimbo, Coquimbo",
+        "Av. Benidorm 805 y 961, Local 241, Región de Valparaíso, Viña del Mar",
+        "José Joaquín Pérez 12010, Local 1430, Piso 1, Región de Valparaíso, La Calera",
+        "Ruta F-30 esquina F-124, Local 6, Región de Valparaíso, Puchuncaví",
+        "14 Norte 976, Local 230, Región de Valparaíso, Viña del Mar",
+        "Av. Camilo Henríquez 3692, Local C-130 / C-134, Región Metropolitana, Puente Alto",
+        "Avenida Presidente Jorge Alessandri Rodríguez 20040, Local 1035, Región Metropolitana, San Bernardo"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Trauko",
       "categoria": "Retail y Otras Marcas",
       "descuento": "15% dto.",
@@ -24439,6 +24464,44 @@
         "Metro Metro Universidad de Chile,, Región Metropolitana, Santiago Centro",
         "Alianza Cristiana y Misionera 255, Región de Los Lagos, Puerto Montt",
         "Tienda Piwén Viña del Mar, 14 Norte 1223, Región de Valparaíso, Viña del Mar"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "MARLEY COFFEE",
+      "categoria": "Sabores",
+      "descuento": "35% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "martes",
+      "canal": "Ambos",
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Marley Coffee fue fundado por Rohan Marley en las tierras de Jamaica. En este lugar su padre, el legendario músico Bob Marley, desarrolló un profundo respeto por la naturaleza y la humanidad. Su legado se mantiene vigente a través de su familia y se manifiesta en cada taza de café.",
+        "35% dto en marleycoffee.cl ingresando el código MARLEYBCH como cupón de descuento y pagando con tus Tarjetas del Chile.",
+        "35% dto presencial exclusivo en bebidas frías o calientes en base a té o café pagando con tus Tarjetas del Chile.",
+        "Tope de descuento $60.000 por transacción.",
+        "Excluye máquina de café Espresso Rise Up.",
+        "No acumulable con otras promociones.",
+        "No aplica para el valor del despacho."
+      ],
+      "sucursales": [
+        "Casacostanera Marley Coffee kiosk, Avenida Concha y Toro 1149, 1er nivel, pasillo central, Región Metropolitana, Maipú",
+        "Espacio Urbano Puente Alto, Avenida Concha y Toro 1149, 1er nivel, pasillo central, Región Metropolitana, Maipú",
+        "Espacio Urbano Maipú, Avenida Pajaritos 1790, 1er nivel, Región Metropolitana, Puente Alto",
+        "Local USS San Sebastián Los Leones, Lota 2465, Providencia o Carmen Sylva 2444, Región Metropolitana, Providencia",
+        "Módulo USS San Sebastián Bellavista, Av. Bellavista 7, Hall central Universidad San Sebastián, Región Metropolitana, Providencia",
+        "Arauco Maipú Piaggio Marley Coffee, Av. Américo Vespucio 399, Local 2-15, patio de comidas 2do nivel, Región Metropolitana, Maipú",
+        "Metro Tobalaba, Estación Tobalaba de la Línea 1, Local 31, Región Metropolitana, Providencia",
+        "Casacostanera Marley Coffee kiosk, Nueva Costanera 3900, Local 2077, terraza 3er nivel, Región Metropolitana, Vitacura",
+        "Parque Arauco Marley Coffee kiosk, Avenida Presidente Kennedy 5413, local S7018, terraza principal 2do nivel, Región Metropolitana, Las Condes",
+        "Costanera Center Marley kiosk, Av. Andres Bello 2447, 4to nivel, Local 6408, Región Metropolitana, Providencia",
+        "Open Kennedy Marley kiosk, Avenida Presidente Kennedy 5601, Local M2-03 y M2-15, 2do nivel, Región Metropolitana, Las Condes",
+        "Mall Vivo Centro, Puente 689, piso 2, local 202, Región Metropolitana, Santiago",
+        "Mall Plaza Norte, Av. Américo Vespucio 1737, Local MP-1030, 1er nivel, Región Metropolitana, Huechuraba",
+        "Local Switch, Vespucio 345, Local 106, Región Metropolitana, Las Condes",
+        "Los Helechos 500, Región de los Ríos, Valdivia"
       ]
     },
     {
@@ -24708,6 +24771,29 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Umai Sushi Fusion & Nikkei",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Disfruta de una deliciosa experiencia gastronómica inspirada en la cocina japonesa y Nikkei, con una variedad de rolls, combinaciones irresistibles y sabores pensados para conquistar tu paladar. En Umai Fusion encontrarás el lugar perfecto para compartir con amigos y familiares, disfrutar en pareja o darte un gusto con algo rico.",
+        "20% dto. miércoles en compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. General Baquedano #1052, Región Metropolitana, Paine",
+        "Miraflores #230 Alto Jahuel, Región Metropolitana, Buin"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Fashion's Park",
       "categoria": "Retail y Otras Marcas",
       "descuento": "Hasta 25% dto adicional.",
@@ -24931,29 +25017,117 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Visa Cashback Uruguay",
-      "categoria": "Retail y Otras Marcas",
+      "comercio": "Clínica Terré",
+      "categoria": "Cuotas Sin Interés",
       "descuento": null,
       "dia": [],
-      "dia_texto": "15% Cashback en restaurantes de Punta del Este",
+      "dia_texto": "3 a 48 cuotas sin interés",
       "canal": null,
       "vigencia": null,
       "condiciones": [
-        "Válido en compras presenciales a través de Contactless con Google Pay y/o Apple Pay en restaurantes de Punta del Este.",
-        "Tope:",
-        "USD 100 por transacción.",
-        "USD 500 por cliente durante la promoción.",
-        "Beneficio válido desde el 01/12/2026 hasta 28/02/2027, para compras presenciales con Tarjetas de Crédito Santander Visa, en restaurantes de Uruguay adheridos a la promoción. No aplica en otros rubros o establecimientos. Se entregará una devolución de 15% sobre el monto total de la compra en los restaurantes adheridos con un tope de 100 USD por compra y un tope total de 500 USD durante la vigencia de la promoción, si la Tarjeta no tiene cupo en dólares los topes se calcularán de acuerdo al tipo de cambio del día que se realiza la devolución. El tope aplica por tarjeta. Promoción no válida para compras en Chile. La devolución se realizará a la cuenta de la Tarjeta de Crédito respectiva dentro de los 20 días hábiles posteriores a la fecha en la cual se efectuó el consumo. La responsabilidad del abono de la devolución en la cuenta de la tarjeta del cliente es de VISA INTERNATIONAL, sin que corresponda a Banco Santander Chile intervención alguna en ello."
+        "Clínica Terré",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Válido presencial.",
+        "CAE 1,54% Costo total del Crédito $1.031.680 calculado por un monto referencial de compra de $1.000.000 en 48 cuotas.",
+        "No acumulable a otras promociones",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Un emprendimiento para cada día",
+      "comercio": "Zenit 90",
+      "categoria": "Cuotas Sin Interés",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "3 a 36 cuotas sin interés",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Especialistas en diseño e instalación de sistemas fotovoltaicos para hogares y empresas en Chile.",
+        "Exclusivo pagando con tus Tarjetas de Crédito Santander.",
+        "Válido en www.zenit90.com",
+        "CAE 1,53% Calculado por un monto referencial de compra de $1.000.000 en 36 cuotas. Costo total del Crédito: $1.023.760. Operación afecta a impuesto al crédito a cargo del cliente.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "EcoMovers",
+      "categoria": "Sustentable",
+      "descuento": "20% dcto",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "en ecomovers.cl lunes a miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Mudanzas ecofriendly para hogares, startup, empresas e instituciones. Recuerda que:",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en www.ecomovers.cl",
+        "Descuento válido para Región Metropolitana, Valparaíso y O'Higgins en la primera compra.",
+        "Abonos de reserva no reembolsable.",
+        "Tope de descuento $150.000",
+        "Ingresa el cupón SANTANDER2025 , como código de descuento al comprar por la web.",
+        "No acumulable a otras promociones.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Biobrush",
+      "categoria": "Sustentable",
+      "descuento": "20% dcto.",
+      "dia": [],
+      "dia_texto": "en biobrush.cl",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Reemplacemos el plástico por materiales biodegradables!",
+        "Conoce los productos eco amigables, Peta & Vegan, sustentables, reciclables, compostables y reutilizables.",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en www.biobrush.cl.",
+        "Ingresa los 6 primeros dígitos como código de descuento.",
+        "No es acumulable con otras promociones.",
+        "Sin tope de descuento.",
+        "Exclusivo en Pasta dental Natural Menta S/Flúor con adición de Hidroxiapatita (HA).",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Huevos la Castellana",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "30% dcto",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "todos los días",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Huevos la Castellana",
+        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en www.huevoslacastellana.com",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Máximo 5 productos por compra.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Libro interactivo para niños",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
       "dia": [],
-      "dia_texto": "Libro interactivo para niños",
+      "dia_texto": "Un emprendimiento para cada día",
       "canal": null,
       "vigencia": null,
       "condiciones": [
@@ -25991,27 +26165,6 @@
         "Válido en tiendas físicas y en www.humanastore.cl",
         "No acumulable a descuentos y promociones vigentes.",
         "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento al comprar por la web.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Huevos la Castellana",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dcto",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Huevos la Castellana",
-        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en www.huevoslacastellana.com",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Máximo 5 productos por compra.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
@@ -31186,72 +31339,6 @@
         "CAE 1,51% Costo total del Crédito $1.015.840 calculado por un monto referencial de compra de $1.000.000 en 24 cuotas.",
         "No acumulable a otras promociones",
         "Carga Anual Equivalente (CAE) 1,51% Costo total del Crédito $1.015.840 calculado por un monto referencial de compra de $1.000.000 en 24 cuotas. Operación afecta a impuesto al crédito a cargo del cliente. Las compras en cuotas están afectas a impuesto al crédito el cual será de cargo del cliente. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Zenit 90",
-      "categoria": "Cuotas Sin Interés",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "3 a 36 cuotas sin interés",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Especialistas en diseño e instalación de sistemas fotovoltaicos para hogares y empresas en Chile.",
-        "Exclusivo pagando con tus Tarjetas de Crédito Santander.",
-        "Válido en www.zenit90.com",
-        "CAE 1,53% Calculado por un monto referencial de compra de $1.000.000 en 36 cuotas. Costo total del Crédito: $1.023.760. Operación afecta a impuesto al crédito a cargo del cliente.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "EcoMovers",
-      "categoria": "Sustentable",
-      "descuento": "20% dcto",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "en ecomovers.cl lunes a miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Mudanzas ecofriendly para hogares, startup, empresas e instituciones. Recuerda que:",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en www.ecomovers.cl",
-        "Descuento válido para Región Metropolitana, Valparaíso y O'Higgins en la primera compra.",
-        "Abonos de reserva no reembolsable.",
-        "Tope de descuento $150.000",
-        "Ingresa el cupón SANTANDER2025 , como código de descuento al comprar por la web.",
-        "No acumulable a otras promociones.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Biobrush",
-      "categoria": "Sustentable",
-      "descuento": "20% dcto.",
-      "dia": [],
-      "dia_texto": "en biobrush.cl",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Reemplacemos el plástico por materiales biodegradables!",
-        "Conoce los productos eco amigables, Peta & Vegan, sustentables, reciclables, compostables y reutilizables.",
-        "Exclusivo pagando con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en www.biobrush.cl.",
-        "Ingresa los 6 primeros dígitos como código de descuento.",
-        "No es acumulable con otras promociones.",
-        "Sin tope de descuento.",
-        "Exclusivo en Pasta dental Natural Menta S/Flúor con adición de Hidroxiapatita (HA).",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
     },
