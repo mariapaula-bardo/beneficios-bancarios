@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:29",
+  "actualizado": "2026-12-25T17:26",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -13011,31 +13011,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "NIKE",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto. adicional",
-      "dia": [
-        "Lunes",
-        "Miércoles",
-        "Viernes"
-      ],
-      "dia_texto": "lunes, miércoles y viernes",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 24 de diciembre de 2026.",
-      "condiciones": [
-        "30% dto. adicional lunes, miércoles y viernes online.",
-        "Revisa los productos con descuentos en nike.cl/bancodechile",
-        "Tu descuento se verá reflejado al momento de ingresar tu Tarjeta del Chile al realizar el pago.",
-        "Antes de pagar confirma que estas en el sitio nike.cl/bancodechile y que el descuento esté aplicado.",
-        "Revisa cobertura de despacho en Nike.cl",
-        "Descuento no aplica al valor del despacho.",
-        "Tope de dto. $60.000",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Cevichería Olivo Limón Vitacura",
       "categoria": "Sabores",
       "descuento": "25% dto.",
@@ -21535,35 +21510,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Gnomo",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "todos los días",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 24 de diciembre de 2026.",
-      "condiciones": [
-        "Gnomo es una marca outdoor chilena inspirada en la naturaleza, pensada para acompañarte en cada aventura con diseño, calidad y durabilidad. Destinamos parte de nuestras ventas a la reforestación de árboles nativos en la Patagonia chilena.",
-        "20% dto. todos los días en compra presencial y en gnomowear.cl/pages/banco-de-chile",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento.",
-        "Descuento válido para compras sobre $25.000",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en gnomowear.cl",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Enrique Foster Norte #80, Región Metropolitana, Las Condes",
-        "Av. Nueva Costanera #3900, Local 2073 Nivel 3, Región Metropolitana, Vitacura",
-        "Av. Pdte. Jorge Alessandri Rodriguez 3177, Local E-124 Sector Lomas, Región del Biobío, Talcahuano",
-        "Plaza Yungay 609, Piso 3 Local 3061, Región de Los Lagos, Osorno",
-        "Av. Vicente Méndez #1545, Local 1053, Región de Chillán, Ñuble"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Tomali´s Food",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -22458,38 +22404,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Marathon",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto. adicional",
-      "dia": [
-        "Viernes",
-        "Sábado",
-        "Domingo"
-      ],
-      "dia_texto": "viernes a domingo",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 24 de diciembre de 2026.",
-      "condiciones": [
-        "Tenemos las mejores marcas internacionales en zapatillas, para entrenar con estilo y comodidad.",
-        "20% dto. adicional de viernes a domingo.",
-        "Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile.",
-        "Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en marathon.cl",
-        "Beneficio no es válido para el Outlet de Estación Central.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Parque Arauco Nivel 1, Avenida Presidente Kennedy #5413, Región Metropolitana, Las Condes",
-        "Costanera Center Nivel 3, Avenida Andrés Bello #2425, Región Metropolitana, Providencia",
-        "Avenida Vicuña Mackena Oriente #6100, Local 2203 Cenco Florida (Ex florida center), Región Metropolitana, La Florida",
-        "Av. Américo Vespucio #399, local 415-B, Región Metropolitana, Maipú",
-        "Benidorm 961 Local 278 - 280, Región de Valparaíso, Viña del Mar"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "EL VOLCAN",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -22609,41 +22523,6 @@
         "San Ignacio 500, Local S18C Outlet Buenaventura, Región Metropolitana, Quilicura",
         "Alemania 0671, Depto. N°1217 Temuco, Región de La Araucanía, Temuco",
         "Av. San Juan 131, Local 22 Paseo Parque Machalí, Región de O´Higgins, Machalí"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Kaya Unite",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": "30% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "martes",
-      "canal": "Ambos",
-      "vigencia": "Promoción válida hasta el 24 de diciembre de 2026.",
-      "condiciones": [
-        "Kaya Unite es una marca de ropa chilena que promueve una cultura positiva, ligado a la música de raíces africanas y deportes al aire libre.",
-        "Para compra presencial solicita tu descuento al momento de pagar.",
-        "Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. en kayaunite.com",
-        "Descuento no aplica para valor del despacho.",
-        "Revisa cobertura de despacho en kayaunite.com",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Mall plaza El Trébol, Av. Jorge Alessandri 3177 Local C-113, Región de Biobío, Concepción",
-        "Galería Sub Centro, Av. Apoquindo 4411 Local 177, Región Metropolitana, Santiago",
-        "Pichilemu, Av. Comercio 2241 Local 3, Región de OHiggins, Pichilemu",
-        "Mall Parque Arauco, Av. Presidente Kennedy 5413 Local S232, Región Metropolitana, Las Condes",
-        "Mall Vivo Los Trapenses, Av. José Alcalde Délano 10492, Local 1008, Región Metropolitana, Lo Barnechea",
-        "Mall Costanera Center, Av. Andrés Bello 2425, Local 4113, Región Metropolitana, Providencia",
-        "Puerto Varas, San José 114, Región de Los Lagos, Puerto Varas",
-        "Mall Marina Arauco, 14 Nte. 976, Local 330, Región de Valparaíso, Viña del Mar",
-        "Mall Piedra Roja, Av. Padre Sergio Correa #14500, Región Metropolitana, Colina",
-        "Mall Paseo Los Dominicos, Camino El Alba #11969, Local 209, Región Metropolitana, Las Condes",
-        "Mall Casa Costanera, Av. Nueva Costanera 3900, Local 2060, Nivel 3, Región Metropolitana, Vitacura",
-        "Mall Alto Las Condes, Av. Pdte. Kennedy Lateral, 9001 Las Condes, Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -25014,6 +24893,39 @@
       "vigencia": null,
       "condiciones": [],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "ParkFloü y Mallplaza",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Enrola tu patente en ParkFloü y disfruta 4 estadías gratis en Mallplaza",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "Exclusivo para nuevos usuarios de ParkFloü.",
+        "Válido en todos los Mallplaza de Chile, excepto Arica y Copiapó.",
+        "No acumulable con otras promociones.",
+        "En la App Mi Banco, selecciona “Más” > “Pagar y girar dinero” > “Parking digital”.",
+        "Enrola tu patente, selecciona tu medio de pago y ¡listo!"
+      ],
+      "sucursales": [
+        "Mallplaza Alameda, Alameda 3470, Región Metropolitana, Santiago",
+        "Mallplaza Antofagasta, Av. José Manuel Balmaceda 2355 p3, Región Antofagasta, Antofagasta",
+        "Mallplaza Calama, Balmaceda 3242 p3, Región Antofagasta, Calama",
+        "Mallplaza Iquique, Av. Heroes de la Concepción 2555 p3, Región Tarapaca, iquique",
+        "Mallplaza Los Ángeles, Valdivia 440, Región del BioBio, Los Ángeles",
+        "MMallplaza La Serena, Av. Alberto Solari 1400 p2, Región Coquimbo, La Serena",
+        "Mallplaza Los Dominicos, Av.Padre Hurtado Sur 875, Región Metropolitana, Las Condes",
+        "Mall Plaza Mirador Biobío, Av. los Carrera Poniente 301, Región del BioBio, Concepción",
+        "Mall Plaza Norte, Av. Americo Vespucio 1737, Región Metropolitana, Huechuraba",
+        "Mall Plaza Oeste, Av.Americo Vespucio 1501, Región Metropolitana, Cerrillos",
+        "Mall Plaza Sur, Pdte Jorge Alessandri Rodríguez 20040, Región Metropolitana, San Bernardo",
+        "Mall Plaza Tobalaba, Camilo Henríquez 3692 piso 2, Región Metropolitana, Puente Alto",
+        "Mall Plaza Trébol, Jorge Alessandri 3177, Región del BioBio, Talcahuano",
+        "Mall Plaza Vespucio, Av. Vicuña Mackenna 7110 piso 2, Región Metropolitana, La Florida"
+      ]
     },
     {
       "banco": "Banco Santander",
