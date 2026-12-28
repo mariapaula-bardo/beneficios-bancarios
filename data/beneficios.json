@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T17:11",
+  "actualizado": "2026-12-28T21:16",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -20,92 +20,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Zenit Chile",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 6 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Zenit Chile Compra en hasta 6 cuotas precio contado con Banco de Chile. En Zenit Chile, diseñamos maletas, mochilas y accesorios de viaje que combinan estilo, resistencia y ligereza, acompañándote en todas tus aventuras. Desde escapadas espontáneas hasta viajes soñados, somos el equipaje que te inspira a recorrer el mundo.",
-        "Paga en hasta 6 cuotas precio contado con tus Tarjetas Banco Edwards al finalizar la compra en zenit-chile.com o en su Shoowroom en Avda Chicureo 3000 Local 8 Colina.",
-        "No acumulable con otras promociones.",
-        "Para compra de 100.000 en 6 cuotas CAE 1,36 valor cuota 16.667 costo total 100.396"
-      ],
-      "sucursales": [
-        "Avda Chicureo #3000, Local 8 Colina, Región Metropolitana, Colina"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Smart Device",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 12 cuotas sin interés con tus Tarjetas de Crédito del Chile",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Paga en 12 cuotas sin interés con tus Tarjetas de Crédito del Chile.",
-        "Para una compra referencial de $800.000 en 12 cuotas de $66.667 CAE: 1,47%, Costo Total: $806.336"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Clínica  Abedules",
-      "categoria": "Salud y Belleza",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 12 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Somos una Clínica Odontológica donde tenemos todas las especialidades dentales (Ortodoncia, Implantes, Rehabilitación, entre otras) y Estética facial (Bótox, Ácido Hialurónico etc). Combinamos la tecnología más avanzada con un excelente equipo de profesionales, entregando una extraordinaria calidad en nuestros tratamientos. Ofrecemos tratamientos de vanguardia (alineadores creados por nosotros (los entregamos en 1 semana y al ser de una nueva tecnología, ofrecen un menor tiempo de tratamiento), implantología con provisorios inmediatos, diseño de sonrisa).",
-        "PPara una compra referencial de $500.000 en 12 cuotas de $41.667",
-        "CAE : 1,47%, Costo total: $504.000",
-        "No acumulable con otras promociones."
-      ],
-      "sucursales": [
-        "Cam. Central #2063, Región Metropolitana, Lo Barnechea"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "RUUF",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga hasta en 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "RUUF es el instalador de paneles solares residenciales más grande de Chile con más de 1000 instalaciones. Nos enfocamos en ofrecer un servicio de largo plazo para acompañarte en los 25 años de vida útil de tu proyecto."
-      ],
-      "sucursales": [
-        "Av. Arturo Prat 950, Tarapacá, Iquique"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "HIFI",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 24 cuotas sin interes",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "HiFi existe porque amamos la música tanto como tú. Creemos que cada canción es una obra que merece ser vivida con intensidad y autenticidad. Por eso, nos dedicamos a ofrecer equipos de alta fidelidad que transforman cada nota en una experiencia única. Para quienes sienten la música en el alma, el sonido perfecto es simplemente indispensable.",
-        "Para una compra referencial de $500.000 CAE: 1,47% Costo total: $503.960"
-      ],
-      "sucursales": [
-        "Jorge VI #111, Región Metropolitana, Las Condes"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Travel Tienda",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -120,165 +34,13 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Zenit 90",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga hasta en 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Tu techo puede hacer mucho más que proteger tu casa. Puede trabajar por ti. En Zenit90 diseñan e instalan sistemas solares a medida, para hogares, comunidades y empresas, pensados para asegurar un retorno de la inversión, donde el ahorro mensual permite ir pagando el proyecto y reducir de forma permanente el gasto en energía.",
-        "Paga hasta en 24 cuotas sin interés",
-        "Descuento exclusivo pagando con tus Tarjetas Crédito del Chile.",
-        "Para una compra referencial de $8.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $333.333 Costo total $8.064.000"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "4geeks",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga de 4 a 18 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Paga de 4 a 18 cuotas sin interés con tus Tarjetas de Crédito del Chile. En 4Geeks Academy tendrás la oportunidad de convertirte en Full-Stack Developer en tan sólo 18 semanas o en Data Scientists en 16 semanas, además de contar con clases online y en vivo, mentorías personalizadas y acompañamiento en tu búsqueda de empleo.",
-        "+4.000 graduados",
-        "86% contratados",
-        "4.91/5 de valoración",
-        "Sus certificaciones están avaladas por el Departamento de Educación del Estado de La Florida Fueron nombrados uno de los mejores Bootcamps de programación del mundo según Course Report, Switchup, los Premios Excelencia Educativa y Financial Magazine. Para una compra referencial de $1.500.000 en 12 cuotas de $125.000 CAE: 1,47%, Costo Total: $1.511.880"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Edify",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga hasta 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Edify entrega soluciones de energía solar residencial y eficiencia energética, a través de paneles solares, con atención personalizada, sin inversión inicial y con ahorro inmediato.",
-        "Para una compra referencial de $8.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $333.333 Costo total $8.064.000"
-      ],
-      "sucursales": [
-        "Av. Pdte. Kennedy #4420 Piso 5, Región Metropolitana, Vitacura"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "SideMarket",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Tienda especializada en notebooks y celulares reacondicionados, trabajamos con marcas como Apple, Lenovo, Dell y Hp. Todo con 1 año de garantía.",
-        "Paga en 4 a 24 cuotas sin interés. Para una compra referencial del $500.000 en 12 cuotas de $41.667 CAE: 1,47%, Costo Total: $503.960"
-      ],
-      "sucursales": [
-        "Motorola Store Mall Plaza Vespucio, Vicuña Mackenna #7110, Región Metropolitana, La Florida, Lun a Dom 10:00 a 20:00 hrs."
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Solarvento",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Solarvento nace en el año 2010 como una de las primeras empresas dedicadas a la Energías Renovables del país. Inicialmente se enfoca en la producción de agua caliente usando el sol como combustible, y luego a partir del año 2018 casi en un 100% a la generación fotovoltaica. Sus principales clientes han sido las empresas que quieren reducir o eliminar sus consumos eléctricos, pero también aquellos clientes residenciales cansados de las continuas alzas de tarifas o bien como una forma de hacer un aporte al medio ambiente mediante la autogeneración de su propia energía",
-        "Paga en 4 a 24 cuotas sin interés."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Gaes",
-      "categoria": "Salud y Belleza",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "GAES, una marca Amplifon: expertos en cuidado auditivo, audífonos y centros auditivos | GAES y Amplifon impulsaron, hace más de 70 años, dos proyectos con los que mejorar la calidad de vida de las personas con pérdida auditiva. Hoy, con la unión de las dos marcas, nos convertimos en “GAES, una marca Amplifon”, la compañía más grande, avanzada e innovadora en el sector..",
-        "Para compras referencial de $1.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $41.667 Costo total $1.008.000"
-      ],
-      "sucursales": [
-        "Froilán Roa 1166, Región Metropolitana, La Florida",
-        "Av. Balmaceda 501, Región Coquimbo, La Serena",
-        "Edificio Montebianco, Región de Valparaíso, Los Andes",
-        "Edificio Manso de Velasco, José Manso de Velasco 221, Local 101, Region del Biobio, Los Angeles",
-        "Manuel Rodríguez 1720, Región Metropolitana, Maipú",
-        "Av. Diego Portales 640, Región Arica y Parinacota, Arica",
-        "Mallplaza Norte, Av. Américo Vespucio Norte 1717, Boulevard, Local BE-1021, Región Metropolitana, Huechuraba",
-        "Mallplaza Oeste, Av. Américo Vespucio 1501, Boulevard, Local BS-102 POE, Región Metropolitana, Cerrillos",
-        "Mallplaza El Trébol, Av. Pdte. Jorge Alessandri Rodríguez 3177, Piso - 1, Local BT-152, Región del Biobio, Talcachuano",
-        "Ortúzar 586, Región Metropolitana, Melipilla",
-        "Moneda 1062, Región Metropolitana, Santiago",
-        "Los Carrera 901. (Esq. Manuel Antonio Matta), Región de Los Lagos, Osorno",
-        "Paseo Huérfanos 818, Región Metropolitana, Santiago",
-        "Stripcenter Solar de Ossa, Av. Ossa 345, Local 2, Región Metropolitana, La Reina",
-        "Portal La Reina, Av Francisco Bilbao 8750, Local 2041, Región Metropolitana, La Reina",
-        "Av. Ricardo Lyon 37, Local 1, Región Metropolitana, Providencia",
-        "Av. La Florida 9660, Local 17, Región Metropolitana, Puente Alto",
-        "Benavente 855, Local 4 (Esq. Baquedano), Región de Los Lagos, Puerto Montt",
-        "Mall Espacio Urbano, Av. Eduardo Frei Montalva #III0, Local SO12 - SOI4, Región de Magallanes, Punta Arenas",
-        "Edificio Queltehue, Pudeto 399 (Esq. C. Ramón Freire), Región de Valparaíso, Quillota",
-        "Balmaceda 238, Local 3, Región de Valparaíso, Quilpué",
-        "Astorga 177, Región del Libertador General Bernardo Ohiggins, Rancagua",
-        "Av. Salvador 81, Providencia, Region metropolitana, Región Metropolitana, Providencia",
-        "Victoria 503, Región Metropolitana, SanBernardo",
-        "Carampangue 492, Local 2, Región del Libertador General Bernardo Ohiggins, San Fernando",
-        "Av. Tabancura 1322, Región Metropolitana, Vitacura",
-        "Calle Tres Oriente 1119, Local 5, Región del Maule, Talca, Talca",
-        "Manuel Montt 951, Región de la Araucanía, Temuco, Temuco",
-        "Avenida Alemania 910 (frente al Casino), Región de la Araucanía, Temuco, Temuco",
-        "Av. Ramón Picarte 702, Región de los Ríos, Valdivia, Valdivia",
-        "Condell 1575-1579, Región de Valparaíso, Valparaiso",
-        "Av. Libertad 22, Local 1 (Esq. 1 Norte), Región de Valparaíso, Viña Del Mar",
-        "Edificio D. Humberto, Av. Libertad 893 (Esq. 10 Norte), Región Metropolitana, Viña Del Mar",
-        "Av. Vitacura 5900, Región Metropolitana, Vitacura"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "SolarBosch",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Solarbosch nace el año 2019 en Aysén, como una empresa especialista en la instalación de proyectos fotovoltaicos con almacenamiento de baterías (Off grid) dentro de la región. Nuestro sello siempre ha sido la post venta y la entrega de diferentes alternativas para el desarrollo de cada proyecto, evaluando y dimensionando según las necesidades de consumo y presupuesto de cada cliente. Actualmente, hemos realizado más de 50 proyectos de diferente índole (Off Grid-On grid e híbridos) y estamos presentes a lo largo de todo Chile con sedes en Aysén, RM, Atacama y O'Higgins.",
-        "Paga tus proyectos en 4 a 24 cuotas sin interés.",
-        "Para una compra referencial de $10.000.000 en 12 cuotas de $833.333 CAE: 1,47%, Costo Total: $10.079.200"
-      ],
-      "sucursales": [
-        "Cerro Castillo Lote C5, Sector Aerodromo, región de Aysén del General Carlos Ibáñez del Campo, Río Ibañez, Teléfono: +569 36180883"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Carolina Varela",
       "categoria": "Salud y Belleza",
       "descuento": null,
       "dia": [],
       "dia_texto": "Paga en 4 a 12 cuotas sin interés",
       "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
       "condiciones": [
         "Centro de Salud y Estética Integral Carolina Varela, es la decisión para lograr la figura ideal y la salud que mereces. Somos un centro de estética comprometido en brindarte un enfoque integral y saludable para alcanzar tus metas. Recupera o descubre tu figura ideal con nuestros tratamientos."
       ],
@@ -288,146 +50,21 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "TUBSA",
-      "categoria": "Retail y Otras Marcas",
+      "comercio": "Clínica  Abedules",
+      "categoria": "Salud y Belleza",
       "descuento": null,
       "dia": [],
-      "dia_texto": "Paga en 4 a 18 cuotas sin interés",
+      "dia_texto": "Paga en 4 a 12 cuotas sin interés",
       "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
       "condiciones": [
-        "Paga en 4 a 18 cuotas sin interés Proyectos y productos de eficiencia energética y energía renovables. Bombas de calor, sistemas fotovoltaicos y descalcificadores de agua. Para una compra referencial de $800.000 en 18 cuotas de $44.444 CAE: 0,08% Costo total: $806.400"
+        "Somos una Clínica Odontológica donde tenemos todas las especialidades dentales (Ortodoncia, Implantes, Rehabilitación, entre otras) y Estética facial (Bótox, Ácido Hialurónico etc). Combinamos la tecnología más avanzada con un excelente equipo de profesionales, entregando una extraordinaria calidad en nuestros tratamientos. Ofrecemos tratamientos de vanguardia (alineadores creados por nosotros (los entregamos en 1 semana y al ser de una nueva tecnología, ofrecen un menor tiempo de tratamiento), implantología con provisorios inmediatos, diseño de sonrisa).",
+        "PPara una compra referencial de $500.000 en 12 cuotas de $41.667",
+        "CAE : 1,47%, Costo total: $504.000",
+        "No acumulable con otras promociones."
       ],
       "sucursales": [
-        "Av. Blanco Encalada #2479, Región Metropolitana, Santiago, Teléfono: +224556091"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Motoplex",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 12, 18 y 24 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Descubre la síntesis perfecta entre diseño y tecnología. Vespa, una obra maestra sobre ruedas Made in Italy Estilo que se siente, tecnología que sorprende. Podrás pagarla hasta en 24 cuotas sin interés Ejemplo: Vespa GTS 300 $6.990.000 24 cuotas $291.250 CAE 0.77%.",
-        "Disponibilidad segun stock disponible en tienda.",
-        "Solo Ventas en Motoplex Av La Dehesa 181 esquina Escriva de Balaguer Lo Barnechea.",
-        "Promoción hasta el 30 de Diciembre o hasta agotar stock. Motoplex y Vespa son Marca registrada."
-      ],
-      "sucursales": [
-        "Av La Dehesa #181 esquina Escriva de Balaguer, Región Metropolitana, Lo Barnechea, Teléfono: +56 264692318"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Sportway",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [],
-      "dia_texto": "Paga en 12 cuotas sin interés",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "¡Encuentra todo lo que necesitas para tu deporte favorito! Balones de fútbol, básquetbol, vóleibol, accesorios deportivos, ropa y mucho más en www.sportway.cl",
-        "Paga en 12 cuotas sin interés.",
-        "Para una compra referencial de $200.000 en 3 cuotas CAE: 0,19%, Costo total: $200.396."
-      ],
-      "sucursales": [
-        "Camino del cerro #4967, Región Metropolitana, Huechuraba, Teléfono: (+56 2) 32210700"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Be-electric",
-      "categoria": "Retail y Otras Marcas",
-      "descuento": null,
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "Paga en 6 a 24 cuotas sin interés todos los días",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Es una empresa Social y ecológicamente responsable que promueve la electromovilidad, como medio de transporte eficiente, moderno y ecológico. Su meta es la democratización de la Electromovilidad ofreciendo producto de la más prestigiosas marcas de alta vanguardia tecnológica y calidad , como son DYU en e-Bikes urbanas , Sunra y LVNENG en e-motos, BBRobotics en e-Handicap y Onean e-surf entre otras marcas y productos.",
-        "Nuestra marca es un llamado a subirse a la electromobilidad y su aveja simboliza que somos social y ecológicamente responsables.",
-        "Con tus Tarjetas de Crédito paga en 6 a 24 cuotas interes.",
-        "Para una compra referencial de $1.500.000 en 12 cuotas de $125.000 CAE: 1,47%, Costo Total: $1.511.880."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bravo Cabrera",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Bravo Cabrera, se celebra con grandeza, en un ambiente inolvidable frente al lago Llanquihue y con la majestuosa vista al volcán Osorno. Disfruta y comparte deliciosas tablas, abundantes platos, nuestros tragos de autor y los clásicos de siempre. ¡Ven y vive momento únicos con quienes saben que la vida es para gozarse!.",
-        "20% de dto. los días martes con tus Tarjetas del Chile de forma presencial.",
-        "No acumulable con otras ofertas, menú y/o promociones."
-      ],
-      "sucursales": [
-        "Vicente Pérez Rosales #1071, Región de Los Lagos, Puerto Varas, Teléfono: 65 2233441"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Casa Perú",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves",
-        "Viernes",
-        "Sábado",
-        "Domingo"
-      ],
-      "dia_texto": "lunes a domingo",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Casa Perú cada plato refleja nuestra pasión por el detalle y el cariño por lo que hacemos. Queremos que cada visita sea una experiencia cálida, cercana y memorable. En Casa Paru, más que un restaurante, encontrarás un lugar para sentirte como en casa.",
-        "20% dto. Lunes a domingo compra presencial.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "AV CONSISTORIAL #3213, REGIÓN METROPOLITANA, PENALOLÉN"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Casa Vitalis",
-      "categoria": "Sabores",
-      "descuento": "30% dto.",
-      "dia": [
-        "Martes",
-        "Miércoles",
-        "Viernes"
-      ],
-      "dia_texto": "martes miércoles y viernes",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Ubicado en el corazón de Vitacura, Vitalis es el lugar perfecto para disfrutar con amigos. Su carta brilla por la excelencia de sus platos y una amplia variedad para compartir, sabores frescos y una coctelería de autor que sorprende. Ambiente relajado, música y una experiencia pensada para cualquier día de la semana.",
-        "30% dto. martes miércoles y viernes compra presencial.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Av Vitacura #8133, Región Metropolitana, Vitacura"
+        "Cam. Central #2063, Región Metropolitana, Lo Barnechea"
       ]
     },
     {
@@ -475,6 +112,23 @@
         "Beneficio Exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Edify",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Edify entrega soluciones de energía solar residencial y eficiencia energética, a través de paneles solares, con atención personalizada, sin inversión inicial y con ahorro inmediato.",
+        "Para una compra referencial de $8.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $333.333 Costo total $8.064.000"
+      ],
+      "sucursales": [
+        "Av. Pdte. Kennedy #4420 Piso 5, Región Metropolitana, Vitacura"
+      ]
     },
     {
       "banco": "Banco de Chile",
@@ -530,6 +184,56 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Gaes",
+      "categoria": "Salud y Belleza",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "GAES, una marca Amplifon: expertos en cuidado auditivo, audífonos y centros auditivos | GAES y Amplifon impulsaron, hace más de 70 años, dos proyectos con los que mejorar la calidad de vida de las personas con pérdida auditiva. Hoy, con la unión de las dos marcas, nos convertimos en “GAES, una marca Amplifon”, la compañía más grande, avanzada e innovadora en el sector..",
+        "Para compras referencial de $1.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $41.667 Costo total $1.008.000"
+      ],
+      "sucursales": [
+        "Froilán Roa 1166, Región Metropolitana, La Florida",
+        "Av. Balmaceda 501, Región Coquimbo, La Serena",
+        "Edificio Montebianco, Región de Valparaíso, Los Andes",
+        "Edificio Manso de Velasco, José Manso de Velasco 221, Local 101, Region del Biobio, Los Angeles",
+        "Manuel Rodríguez 1720, Región Metropolitana, Maipú",
+        "Av. Diego Portales 640, Región Arica y Parinacota, Arica",
+        "Mallplaza Norte, Av. Américo Vespucio Norte 1717, Boulevard, Local BE-1021, Región Metropolitana, Huechuraba",
+        "Mallplaza Oeste, Av. Américo Vespucio 1501, Boulevard, Local BS-102 POE, Región Metropolitana, Cerrillos",
+        "Mallplaza El Trébol, Av. Pdte. Jorge Alessandri Rodríguez 3177, Piso - 1, Local BT-152, Región del Biobio, Talcachuano",
+        "Ortúzar 586, Región Metropolitana, Melipilla",
+        "Moneda 1062, Región Metropolitana, Santiago",
+        "Los Carrera 901. (Esq. Manuel Antonio Matta), Región de Los Lagos, Osorno",
+        "Paseo Huérfanos 818, Región Metropolitana, Santiago",
+        "Stripcenter Solar de Ossa, Av. Ossa 345, Local 2, Región Metropolitana, La Reina",
+        "Portal La Reina, Av Francisco Bilbao 8750, Local 2041, Región Metropolitana, La Reina",
+        "Av. Ricardo Lyon 37, Local 1, Región Metropolitana, Providencia",
+        "Av. La Florida 9660, Local 17, Región Metropolitana, Puente Alto",
+        "Benavente 855, Local 4 (Esq. Baquedano), Región de Los Lagos, Puerto Montt",
+        "Mall Espacio Urbano, Av. Eduardo Frei Montalva #III0, Local SO12 - SOI4, Región de Magallanes, Punta Arenas",
+        "Edificio Queltehue, Pudeto 399 (Esq. C. Ramón Freire), Región de Valparaíso, Quillota",
+        "Balmaceda 238, Local 3, Región de Valparaíso, Quilpué",
+        "Astorga 177, Región del Libertador General Bernardo Ohiggins, Rancagua",
+        "Av. Salvador 81, Providencia, Region metropolitana, Región Metropolitana, Providencia",
+        "Victoria 503, Región Metropolitana, SanBernardo",
+        "Carampangue 492, Local 2, Región del Libertador General Bernardo Ohiggins, San Fernando",
+        "Av. Tabancura 1322, Región Metropolitana, Vitacura",
+        "Calle Tres Oriente 1119, Local 5, Región del Maule, Talca, Talca",
+        "Manuel Montt 951, Región de la Araucanía, Temuco, Temuco",
+        "Avenida Alemania 910 (frente al Casino), Región de la Araucanía, Temuco, Temuco",
+        "Av. Ramón Picarte 702, Región de los Ríos, Valdivia, Valdivia",
+        "Condell 1575-1579, Región de Valparaíso, Valparaiso",
+        "Av. Libertad 22, Local 1 (Esq. 1 Norte), Región de Valparaíso, Viña Del Mar",
+        "Edificio D. Humberto, Av. Libertad 893 (Esq. 10 Norte), Región Metropolitana, Viña Del Mar",
+        "Av. Vitacura 5900, Región Metropolitana, Vitacura"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Global Sun",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -544,27 +248,19 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Happy Box Pizza",
-      "categoria": "Sabores",
-      "descuento": "40% dto.",
-      "dia": [
-        "Lunes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes y miércoles",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "comercio": "HIFI",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 24 cuotas sin interes",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
       "condiciones": [
-        "Happy Box Pizzas es una pizzería moderna, cercana y pensada para compartir. Nacemos con una idea clara: ofrecer pizzas sabrosas, generosas y accesibles, preparadas con ingredientes frescos y una propuesta honesta que se disfruta desde el primer bocado. Nuestra marca combina una identidad urbana y actual con un ambiente acogedor, donde cada detalle está diseñado para que la experiencia sea simple, rápida y memorable. En Happy Box no solo importa el sabor, sino también cómo te sientes al elegirnos: buena pizza, buen precio y buena energía. Con locales en Curicó y Talca, Happy Box se ha convertido en el punto de encuentro para quienes buscan disfrutar sin complicaciones, ya sea en el local, por delivery o retiro en tienda. Porque para nosotros, la pizza no es solo comida: es una excusa perfecta para compartir momentos.",
-        "40% dto. lunes y miércoles presencial.",
-        "No aplica sobre promociones ni precios especiales, incluyendo: -Promociones diarias. -Pizzas low cost. -Familiar Big One.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+        "HiFi existe porque amamos la música tanto como tú. Creemos que cada canción es una obra que merece ser vivida con intensidad y autenticidad. Por eso, nos dedicamos a ofrecer equipos de alta fidelidad que transforman cada nota en una experiencia única. Para quienes sienten la música en el alma, el sonido perfecto es simplemente indispensable.",
+        "Para una compra referencial de $500.000 CAE: 1,47% Costo total: $503.960"
       ],
       "sucursales": [
-        "Av. Manso De Velasco 638, Región del Maule, Curicó",
-        "Calle 2 Norte 2207, Región del Maule, Talca"
+        "Jorge VI #111, Región Metropolitana, Las Condes"
       ]
     },
     {
@@ -614,36 +310,6 @@
         "Para una compra referencial de $500.000 CAE: 1,47%, Costo Total: $503.960."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Lovdo",
-      "categoria": "Sabores",
-      "descuento": "40% dto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "miércoles por la APP",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En Lovdo amamos las pizzas. Con masas artesanales e ingredientes frescos, nuestros productos tienen un espíritu outdoor y urbano.",
-        "40% dto. miércoles por la App Lovdo ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Descuento no válido para aeropuerto.",
-        "No acumulable con otras promociones.",
-        "Revisa cobertura de despacho en App.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Diego Portales 640, Local 1016, Región de Arica y Parinacota, Arica",
-        "Agustinas 1115, Región Metropolitana, Santiago",
-        "Gran Avenida José Miguel Carrera 6150 local 1048, Región Metropolitana, San Miguel",
-        "Av. Valparaíso 1070 local 3040, Región de Valparaíso, Viña del Mar",
-        "301 LOC: T-109, Los Carrera Poniente, Región del Bíobío, Concepción",
-        "LOC D 105, Jorge Alessandri 3177, Región del Bíobío, Talcahuano",
-        "LOCAL T200, Balmaceda 2355, Región de Antofagasta, Antofagasta",
-        "5 Norte Etapa Cuatro L-415, Avenida Bulnes KM 3, Región de Magallanes, Punta Arenas"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -711,6 +377,25 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Motoplex",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 12, 18 y 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Descubre la síntesis perfecta entre diseño y tecnología. Vespa, una obra maestra sobre ruedas Made in Italy Estilo que se siente, tecnología que sorprende. Podrás pagarla hasta en 24 cuotas sin interés Ejemplo: Vespa GTS 300 $6.990.000 24 cuotas $291.250 CAE 0.77%.",
+        "Disponibilidad segun stock disponible en tienda.",
+        "Solo Ventas en Motoplex Av La Dehesa 181 esquina Escriva de Balaguer Lo Barnechea.",
+        "Promoción hasta el 30 de Diciembre o hasta agotar stock. Motoplex y Vespa son Marca registrada."
+      ],
+      "sucursales": [
+        "Av La Dehesa #181 esquina Escriva de Balaguer, Región Metropolitana, Lo Barnechea, Teléfono: +56 264692318"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Nevada Novias",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -751,26 +436,18 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Pez de Oro",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "martes a jueves compra",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "comercio": "RUUF",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta en 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
       "condiciones": [
-        "Pez de Oro es un restobar con más de 15 años de trayectoria dedicado a entregar una auténtica experiencia gastronómica peruana. Nuestro sello es combinar tradición, sabor y hospitalidad en cada plato, ofreciendo recetas clásicas y contemporáneas que reflejan la riqueza culinaria del Perú. Además de nuestra reconocida cocina, contamos con una carta de coctelería amplia y variada, donde destacan tragos tradicionales peruanos y creaciones exclusivas diseñadas para complementar cada experiencia. En Pez de Oro, cada visita es una invitación a disfrutar lo mejor de la cultura y el sabor peruano en un ambiente acogedor y lleno de identidad.",
-        "20% dto. martes a jueves compra presencial.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+        "RUUF es el instalador de paneles solares residenciales más grande de Chile con más de 1000 instalaciones. Nos enfocamos en ofrecer un servicio de largo plazo para acompañarte en los 25 años de vida útil de tu proyecto."
       ],
       "sucursales": [
-        "Av. Manuel Montt #1007, Región Metropolitana, Providencia"
+        "Av. Arturo Prat 950, Tarapacá, Iquique"
       ]
     },
     {
@@ -817,6 +494,38 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "SideMarket",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Tienda especializada en notebooks y celulares reacondicionados, trabajamos con marcas como Apple, Lenovo, Dell y Hp. Todo con 1 año de garantía.",
+        "Paga en 4 a 24 cuotas sin interés. Para una compra referencial del $500.000 en 12 cuotas de $41.667 CAE: 1,47%, Costo Total: $503.960"
+      ],
+      "sucursales": [
+        "Motorola Store Mall Plaza Vespucio, Vicuña Mackenna #7110, Región Metropolitana, La Florida, Lun a Dom 10:00 a 20:00 hrs."
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Smart Device",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 12 cuotas sin interés con tus Tarjetas de Crédito del Chile",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Paga en 12 cuotas sin interés con tus Tarjetas de Crédito del Chile.",
+        "Para una compra referencial de $800.000 en 12 cuotas de $66.667 CAE: 1,47%, Costo Total: $806.336"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Smartdent",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta 60% dto.",
@@ -841,19 +550,50 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "SolarBosch",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Solarbosch nace el año 2019 en Aysén, como una empresa especialista en la instalación de proyectos fotovoltaicos con almacenamiento de baterías (Off grid) dentro de la región. Nuestro sello siempre ha sido la post venta y la entrega de diferentes alternativas para el desarrollo de cada proyecto, evaluando y dimensionando según las necesidades de consumo y presupuesto de cada cliente. Actualmente, hemos realizado más de 50 proyectos de diferente índole (Off Grid-On grid e híbridos) y estamos presentes a lo largo de todo Chile con sedes en Aysén, RM, Atacama y O'Higgins.",
+        "Paga tus proyectos en 4 a 24 cuotas sin interés.",
+        "Para una compra referencial de $10.000.000 en 12 cuotas de $833.333 CAE: 1,47%, Costo Total: $10.079.200"
+      ],
+      "sucursales": [
+        "Cerro Castillo Lote C5, Sector Aerodromo, región de Aysén del General Carlos Ibáñez del Campo, Río Ibañez, Teléfono: +569 36180883"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Solarvento",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Solarvento nace en el año 2010 como una de las primeras empresas dedicadas a la Energías Renovables del país. Inicialmente se enfoca en la producción de agua caliente usando el sol como combustible, y luego a partir del año 2018 casi en un 100% a la generación fotovoltaica. Sus principales clientes han sido las empresas que quieren reducir o eliminar sus consumos eléctricos, pero también aquellos clientes residenciales cansados de las continuas alzas de tarifas o bien como una forma de hacer un aporte al medio ambiente mediante la autogeneración de su propia energía",
+        "Paga en 4 a 24 cuotas sin interés."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Sportway",
       "categoria": "Retail y Otras Marcas",
-      "descuento": "20% dto.",
+      "descuento": null,
       "dia": [],
-      "dia_texto": "en sitio web",
+      "dia_texto": "Paga en 12 cuotas sin interés",
       "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
       "condiciones": [
-        "Encuentra todo lo que necesitas para tu deporte favorito! Balones de fútbol, básquetbol, vóleibol, accesorios deportivos, ropa y mucho más.",
-        "20% dcto. en compra en Sportway.cl",
-        "Obtén tu dcto ingresando los seis primeros digitos de tu tarjeta al momento de finalizar compra.",
-        "No aplica descuentos sobre descuentos y/o promociones.",
-        "Descuento no aplica en el despacho de la compra."
+        "¡Encuentra todo lo que necesitas para tu deporte favorito! Balones de fútbol, básquetbol, vóleibol, accesorios deportivos, ropa y mucho más en www.sportway.cl",
+        "Paga en 12 cuotas sin interés.",
+        "Para una compra referencial de $200.000 en 3 cuotas CAE: 0,19%, Costo total: $200.396."
       ],
       "sucursales": [
         "Camino del cerro #4967, Región Metropolitana, Huechuraba, Teléfono: (+56 2) 32210700"
@@ -881,6 +621,22 @@
       "sucursales": [
         "Av. Las Condes #12633, Región Metropolitana, Las Condes",
         "Av. Concón Reñaca #296, Región de Valparaíso, Concón"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "TUBSA",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 18 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Paga en 4 a 18 cuotas sin interés Proyectos y productos de eficiencia energética y energía renovables. Bombas de calor, sistemas fotovoltaicos y descalcificadores de agua. Para una compra referencial de $800.000 en 18 cuotas de $44.444 CAE: 0,08% Costo total: $806.400"
+      ],
+      "sucursales": [
+        "Av. Blanco Encalada #2479, Región Metropolitana, Santiago, Teléfono: +224556091"
       ]
     },
     {
@@ -956,6 +712,60 @@
         "Huérfanos #830, Región Metropolitana, Santiago Centro",
         "Av. Andrés Bello 2447, Local 113, Región Metropolitana, Providencia"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Zenit 90",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga hasta en 24 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Tu techo puede hacer mucho más que proteger tu casa. Puede trabajar por ti. En Zenit90 diseñan e instalan sistemas solares a medida, para hogares, comunidades y empresas, pensados para asegurar un retorno de la inversión, donde el ahorro mensual permite ir pagando el proyecto y reducir de forma permanente el gasto en energía.",
+        "Paga hasta en 24 cuotas sin interés",
+        "Descuento exclusivo pagando con tus Tarjetas Crédito del Chile.",
+        "Para una compra referencial de $8.000.000 en 24 cuotas CAE: 0,77% Valor cuota: $333.333 Costo total $8.064.000"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Zenit Chile",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga en 4 a 6 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Zenit Chile Compra en hasta 6 cuotas precio contado con Banco de Chile. En Zenit Chile, diseñamos maletas, mochilas y accesorios de viaje que combinan estilo, resistencia y ligereza, acompañándote en todas tus aventuras. Desde escapadas espontáneas hasta viajes soñados, somos el equipaje que te inspira a recorrer el mundo.",
+        "Paga en hasta 6 cuotas precio contado con tus Tarjetas Banco de Chile al finalizar la compra en zenit-chile.com o en su Shoowroom en Avda Chicureo 3000 Local 8 Colina.",
+        "No acumulable con otras promociones.",
+        "Para compra de 100.000 en 6 cuotas CAE 1,36 valor cuota 16.667 costo total 100.396"
+      ],
+      "sucursales": [
+        "Avda Chicureo #3000, Local 8 Colina, Región Metropolitana, Colina"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "4geeks",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "Paga de 4 a 18 cuotas sin interés",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Paga de 4 a 18 cuotas sin interés con tus Tarjetas de Crédito del Chile. En 4Geeks Academy tendrás la oportunidad de convertirte en Full-Stack Developer en tan sólo 18 semanas o en Data Scientists en 16 semanas, además de contar con clases online y en vivo, mentorías personalizadas y acompañamiento en tu búsqueda de empleo.",
+        "+4.000 graduados",
+        "86% contratados",
+        "4.91/5 de valoración",
+        "Sus certificaciones están avaladas por el Departamento de Educación del Estado de La Florida Fueron nombrados uno de los mejores Bootcamps de programación del mundo según Course Report, Switchup, los Premios Excelencia Educativa y Financial Magazine. Para una compra referencial de $1.500.000 en 12 cuotas de $125.000 CAE: 1,47%, Costo Total: $1.511.880"
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -2674,27 +2484,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Sajj Shawarmas",
-      "categoria": "Sabores",
-      "descuento": "30% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Sajj Shawarmas es un restaurante especializado en comida árabe, con una variedad de preparaciones como shawarmas, falafel, hummus y opciones vegetarianas. Una alternativa ideal para disfrutar sabores tradicionales del Medio Oriente en un ambiente acogedor.",
-        "30% dto. todos los martes pagando con tus Tarjetas del Chile.",
-        "No acumulable con otras promociones, menús ni happy hour.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "IRARRAZAVAL #3313, Región Metropolitana, ÑUÑOA"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Mundo Miel",
       "categoria": "Sustentable",
       "descuento": "15% dto.",
@@ -3577,94 +3366,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "B-BAR",
-      "categoria": "Sabores",
-      "descuento": "20% dto",
-      "dia": [
-        "Viernes",
-        "Sábado"
-      ],
-      "dia_texto": "viernes y sábado",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "En B-BAR, estamos comprometidos a brindarte una experiencia culinaria única. Explora nuestra exquisita carta de comida chilena, recetas rescatadas del famoso restaurante “La Higuera” y disfruta de nuestra amplia selección de cócteles y bebidas.",
-        "20% de descuento viernes y sábado pagando con tus tarjetas del Chile.",
-        "No acumulable con otras ofertas, menú y/o promociones."
-      ],
-      "sucursales": [
-        "Primera Transversal 2181, RM, Maipú"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "AUTENTIKO FRENCH TAKOS",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Ubicado en el Barrio Italia, con su encantadora terraza, Autentiko French Takos ofrece un concepto de comida rápida francesa único en Chile, además de una amplia carta de bar.",
-        "20% dcto. lunes a miércoles pagando con tus tarjetas del Chile.",
-        "Solicita el descuento al momento de pagar en el restaurante.",
-        "Te sugerimos realizar reserva.",
-        "No válido en el happy hour promoción del día y fechas especiales como día de los enamorados, día de la madre, feriados."
-      ],
-      "sucursales": [
-        "Santa Isabel #0296, Región Metropolitana, Providencia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Alebrijes",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Jueves"
-      ],
-      "dia_texto": "lunes y jueves",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Alebrijes Resto Bar en Iquique es un destino gastronómico que combina la autenticidad de la comida mexicana con un ambiente acogedor y vibrante. Ubicado en Cespedes y Gonzalez 717, a pasas de playa cavancha, este establecimiento ofrece una variedad de platillos tradicionales mexicanos, desde tacos y quesadillas hasta enchiladas y guacamole fresco. Además de la deliciosa comida, Alebrijes también es conocido por sus cócteles creativos y su selección de cervezas y licores. Con una decoración colorida y música animada, este lugar es perfecto para disfrutar de una experiencia culinaria única mientras se sumerge en la cultura mexicana",
-        "20% de descuento los lunes y jueves pagando con tus tarjetas del Chile.",
-        "No acumulable con otras ofertas, menú y/o promociones."
-      ],
-      "sucursales": [
-        "CÉSPEDES Y GONZÁLEZ #717, Región Tarapacá, Iquique"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Ají Del Mar",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "martes a jueves",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Restaurante Ají del Mar, se ha destacado en la escena gastronómica peruana por su compromiso con la excelencia y la satisfacción al cliente, siendo una de las mejores propuestas de Viña del Mar. Con una fusión de sabores intensos y técnicas culinarias innovadoras, cada plato refleja nuestro compromiso con la calidad y la autenticidad de la cocina peruana, tenemos una hermosa terraza donde puedes disfrutar de nuestras mejores propuestas en cocteles y los mejores platos del Perú.",
-        "20% dto de martes a jueves pagando con tus tarjetas del Chile.",
-        "No acumulable con otras promociones, menú ni happy hour."
-      ],
-      "sucursales": [
-        "CALLE 2 NORTE N°130 VIÑA DEL MAR, Región Valparaíso, POBLACION VERGARA"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "ABTAO",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -3681,31 +3382,6 @@
       ],
       "sucursales": [
         "Dardignac 0185, RM, Providencia"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bar 21",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "lunes a jueves",
-      "canal": "Tienda física",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Un lugar perfecto para disfrutar la mejor coctelería y platos para compartir en un ambiente cálido y moderno. Destacan sus cócteles de autor y su carta pensada para compartir entre amigos. Ideal para salir a relajarse y pasarla bien.",
-        "20% dto. lunes a jueves compra presencial.",
-        "Solicita tu descuento al momento de pagar.",
-        "No acumulable con otras promociones.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Saelzer #21, Región de los Ríos, Valdivia"
       ]
     },
     {
@@ -4023,29 +3699,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Al Pesto",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Un rincón de Italia en Chicureo, con tendencias gastronómicas de Italia y Argentina, donde nuestras pastas y masas son hechas por nosotros mismos en forma artesanal. Adicionalmente, complementamos la carta con otras opciones que sean del agrado de nuestros comensales y que les permitan disfrutar con amigos y en familia de un almuerzo o comida muy agradable. Disponemos de amplios espacios y vistas a un hermoso parque. Ven a disfrutar con nosotros.",
-        "20% dto de lunes a miércoles pagando con tus Tarjetas del Chile.",
-        "No acumulable con otras promociones, menús ni happy hour.",
-        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Boulevard Los Ingles, Chicureo, Región Metropolitana, Colina"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "New City",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -4200,29 +3853,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Bar Imperial",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "lunes a jueves",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Bar Imperial es un punto cervecero importante en la comuna. Con la intención de entregar cultura cervecera a nuestros clientes además de tener una amplia carta para maridar las más de 60 estilos de Cerveza.",
-        "20% dto de lunes a jueves pagando con tus tarjetas del Chile.",
-        "No acumulable con otras promociones, menús ni happy hour."
-      ],
-      "sucursales": [
-        "Av. Central Gonzalo Pérez llona #500, Región Metropolitana, Maipú"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Gloria Restobar",
       "categoria": "Sabores",
       "descuento": "20% dto.",
@@ -4241,28 +3871,6 @@
       ],
       "sucursales": [
         "AVDA. CRISTÓBAL COLÓN #8767, Región del Biobío, Hualpén"
-      ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "BANGKOK THAI",
-      "categoria": "Sabores",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles"
-      ],
-      "dia_texto": "lunes a miércoles",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "Bangkok es un restaurante con Certificación Thai Select, que entrega una experiencia gastronómica que te transportará a Tailandia, de la mano de auténticas cocineras tailandesas.",
-        "20% dto de la carta de lunes a miércoles pagando con tus tarjetas del Chile.",
-        "No acumulable con otras promociones, menús ni happy hour."
-      ],
-      "sucursales": [
-        "Arzobispo Gonzales #441, Región Metropolitana, Santiago"
       ]
     },
     {
@@ -6421,6 +6029,25 @@
       "sucursales": [
         "Av. Borgoño 15460, Valparaíso, Viña del Mar"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Be-electric",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "Paga en 6 a 24 cuotas sin interés todos los días",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Es una empresa Social y ecológicamente responsable que promueve la electromovilidad, como medio de transporte eficiente, moderno y ecológico. Su meta es la democratización de la Electromovilidad ofreciendo producto de la más prestigiosas marcas de alta vanguardia tecnológica y calidad , como son DYU en e-Bikes urbanas , Sunra y LVNENG en e-motos, BBRobotics en e-Handicap y Onean e-surf entre otras marcas y productos.",
+        "Nuestra marca es un llamado a subirse a la electromobilidad y su aveja simboliza que somos social y ecológicamente responsables.",
+        "Con tus Tarjetas de Crédito paga en 6 a 24 cuotas interes.",
+        "Para una compra referencial de $1.500.000 en 12 cuotas de $125.000 CAE: 1,47%, Costo Total: $1.511.880."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -15459,30 +15086,6 @@
     },
     {
       "banco": "Banco de Chile",
-      "comercio": "Panini",
-      "categoria": "Entretención y Deportes",
-      "descuento": "30% dto.",
-      "dia": [
-        "Todos los días"
-      ],
-      "dia_texto": "en colección La Liga todos los días",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
-      "condiciones": [
-        "¡Vive la emoción del fútbol español con Panini! Celebra a España, actual campeona del mundo, con la colección completa de La Liga. Encuentra reunidos a los equipos, jugadores y protagonistas de una de las competiciones más importantes del fútbol internacional. Una colección imperdible para disfrutar, compartir y conservar.",
-        "30% dto. todos los dias en tiendapanini.cl",
-        "Genera tu código de descuento e ingrésalo en tiendapanini.cl",
-        "2 códigos por cliente.",
-        "Beneficio aplica solo para la compra de la colección La Liga.",
-        "Descuento no aplica para valor del despacho.",
-        "No acumulable con otras promociones.",
-        "Revisa cobertura de despacho en tiendapanini.cl",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
       "comercio": "Clínica Leben",
       "categoria": "Salud y Belleza",
       "descuento": "Hasta 35% dto.",
@@ -15834,38 +15437,6 @@
         "Descuento exclusivo pagando con tus Tarjetas del Chile."
       ],
       "sucursales": []
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Bellapiel",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves"
-      ],
-      "dia_texto": "lunes a jueves en servicios",
-      "canal": null,
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
-      "condiciones": [
-        "Con 29 años de experiencia, BellaPiel ofrece servicios de depilación, manicure, pedicure, bronceado, peluquería, cejas y pestañas. Ubicados en Concón, Viña del Mar, Reñaca, Las Condes y Vitacura. Nuestro compromiso es brindar una experiencia única y personalizada, garantizando la satisfacción y bienestar de cada cliente.",
-        "20% dto. de lunes a jueves en servicio de depilación, manicure y pedicure, bronceado, cejas, pestañas y peluquería.",
-        "Solicita tu descuento al momento de pagar.",
-        "Beneficio aplica para compras desde $15.000",
-        "No acumulable con otras promociones y Gift card.",
-        "Descuento no aplica en productos.",
-        "Descuento exclusivo pagando con tus Tarjetas del Chile."
-      ],
-      "sucursales": [
-        "Angamos #242, local N 3, Región de Valparaíso, Viña Del Mar",
-        "Av. Concón Reñaca #4000, local 4c, Región de Valparaíso, Concón",
-        "Galería Pleno Centro #595, local N 37, Región de Valparaíso, Viña Del Mar",
-        "5 Norte #352, entre 3 y 4 Poniente, Región de Valparaíso, Viña Del Mar",
-        "Embajador Doussinague #1772, Local B, Región Metropolitana, Vitacura",
-        "Encomenderos #264, Local 2, Región Metropolitana, Las Condes"
-      ]
     },
     {
       "banco": "Banco de Chile",
@@ -16363,6 +15934,38 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Bellapiel",
+      "categoria": "Salud y Belleza",
+      "descuento": "15% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "lunes a jueves en servicios",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
+      "condiciones": [
+        "Con 29 años de experiencia, BellaPiel ofrece servicios de depilación, manicure, pedicure, bronceado, peluquería, cejas y pestañas. Ubicados en Concón, Viña del Mar, Reñaca, Las Condes y Vitacura. Nuestro compromiso es brindar una experiencia única y personalizada, garantizando la satisfacción y bienestar de cada cliente.",
+        "15% dto. lunes a jueves en servicio de depilación, manicure y pedicure, bronceado, cejas, pestañas y peluquería.",
+        "Solicita tu descuento al momento de pagar.",
+        "Beneficio aplica para compras desde $15.000",
+        "No acumulable con otras promociones y Gift card.",
+        "Descuento no aplica en productos.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Angamos #242, local N 3, Región de Valparaíso, Viña Del Mar",
+        "Av. Concón Reñaca #4000, local 4c, Región de Valparaíso, Concón",
+        "Galería Pleno Centro #595, local N 37, Región de Valparaíso, Viña Del Mar",
+        "5 Norte #352, entre 3 y 4 Poniente, Región de Valparaíso, Viña Del Mar",
+        "Embajador Doussinague #1772, Local B, Región Metropolitana, Vitacura",
+        "Encomenderos #264, Local 2, Región Metropolitana, Las Condes"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Porfirio",
       "categoria": "Sabores",
       "descuento": "40% dto.",
@@ -16537,6 +16140,30 @@
       "sucursales": [
         "Terrazas San Cristobal, Constitución #241, Región Metropolitana, Providencia"
       ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Panini",
+      "categoria": "Entretención y Deportes",
+      "descuento": "30% dto.",
+      "dia": [
+        "Todos los días"
+      ],
+      "dia_texto": "en colección LALIGA todos los días",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de diciembre de 2026.",
+      "condiciones": [
+        "¡Vive la emoción del fútbol español con Panini! Celebra a España, actual campeona del mundo, con la colección completa de LALIGA. Encuentra reunidos a los equipos, jugadores y protagonistas de una de las competiciones más importantes del fútbol internacional. Una colección imperdible para disfrutar, compartir y conservar.",
+        "30% dto. todos los dias en tiendapanini.cl",
+        "Genera tu código de descuento e ingrésalo en tiendapanini.cl",
+        "2 códigos por cliente.",
+        "Beneficio aplica solo para la compra de la colección LALIGA.",
+        "Descuento no aplica para valor del despacho.",
+        "No acumulable con otras promociones.",
+        "Revisa cobertura de despacho en tiendapanini.cl",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -19841,6 +19468,74 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "BANGKOK THAI",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Bangkok es un restaurante con Certificación Thai Select, que entrega una experiencia gastronómica que te transportará a Tailandia, de la mano de auténticas cocineras tailandesas.",
+        "20% dto de la carta de lunes a miércoles pagando con tus tarjetas del Chile.",
+        "No acumulable con otras promociones, menús ni happy hour."
+      ],
+      "sucursales": [
+        "Arzobispo Gonzales #441, Región Metropolitana, Santiago"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Bar Imperial",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "lunes a jueves",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Bar Imperial es un punto cervecero importante en la comuna. Con la intención de entregar cultura cervecera a nuestros clientes además de tener una amplia carta para maridar las más de 60 estilos de Cerveza.",
+        "20% dto de lunes a jueves pagando con tus tarjetas del Chile.",
+        "No acumulable con otras promociones, menús ni happy hour."
+      ],
+      "sucursales": [
+        "Av. Central Gonzalo Pérez llona #500, Región Metropolitana, Maipú"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Al Pesto",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Un rincón de Italia en Chicureo, con tendencias gastronómicas de Italia y Argentina, donde nuestras pastas y masas son hechas por nosotros mismos en forma artesanal. Adicionalmente, complementamos la carta con otras opciones que sean del agrado de nuestros comensales y que les permitan disfrutar con amigos y en familia de un almuerzo o comida muy agradable. Disponemos de amplios espacios y vistas a un hermoso parque. Ven a disfrutar con nosotros.",
+        "20% dto de lunes a miércoles pagando con tus Tarjetas del Chile.",
+        "No acumulable con otras promociones, menús ni happy hour.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Boulevard Los Ingles, Chicureo, Región Metropolitana, Colina"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Top Spin",
       "categoria": "Entretención y Deportes",
       "descuento": "20% dto. adicional",
@@ -19883,6 +19578,140 @@
         "Instagram: @biobrandscl"
       ],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Bar 21",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "lunes a jueves",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Un lugar perfecto para disfrutar la mejor coctelería y platos para compartir en un ambiente cálido y moderno. Destacan sus cócteles de autor y su carta pensada para compartir entre amigos. Ideal para salir a relajarse y pasarla bien.",
+        "20% dto. lunes a jueves compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Saelzer #21, Región de los Ríos, Valdivia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Ají Del Mar",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "martes a jueves",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Restaurante Ají del Mar, se ha destacado en la escena gastronómica peruana por su compromiso con la excelencia y la satisfacción al cliente, siendo una de las mejores propuestas de Viña del Mar. Con una fusión de sabores intensos y técnicas culinarias innovadoras, cada plato refleja nuestro compromiso con la calidad y la autenticidad de la cocina peruana, tenemos una hermosa terraza donde puedes disfrutar de nuestras mejores propuestas en cocteles y los mejores platos del Perú.",
+        "20% dto de martes a jueves pagando con tus tarjetas del Chile.",
+        "No acumulable con otras promociones, menú ni happy hour."
+      ],
+      "sucursales": [
+        "CALLE 2 NORTE N°130 VIÑA DEL MAR, Región Valparaíso, POBLACION VERGARA"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Alebrijes",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Jueves"
+      ],
+      "dia_texto": "lunes y jueves",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Alebrijes Resto Bar en Iquique es un destino gastronómico que combina la autenticidad de la comida mexicana con un ambiente acogedor y vibrante. Ubicado en Cespedes y Gonzalez 717, a pasas de playa cavancha, este establecimiento ofrece una variedad de platillos tradicionales mexicanos, desde tacos y quesadillas hasta enchiladas y guacamole fresco. Además de la deliciosa comida, Alebrijes también es conocido por sus cócteles creativos y su selección de cervezas y licores. Con una decoración colorida y música animada, este lugar es perfecto para disfrutar de una experiencia culinaria única mientras se sumerge en la cultura mexicana",
+        "20% de descuento los lunes y jueves pagando con tus tarjetas del Chile.",
+        "No acumulable con otras ofertas, menú y/o promociones."
+      ],
+      "sucursales": [
+        "CÉSPEDES Y GONZÁLEZ #717, Región Tarapacá, Iquique"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "AUTENTIKO FRENCH TAKOS",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Ubicado en el Barrio Italia, con su encantadora terraza, Autentiko French Takos ofrece un concepto de comida rápida francesa único en Chile, además de una amplia carta de bar.",
+        "20% dcto. lunes a miércoles pagando con tus tarjetas del Chile.",
+        "Solicita el descuento al momento de pagar en el restaurante.",
+        "Te sugerimos realizar reserva.",
+        "No válido en el happy hour promoción del día y fechas especiales como día de los enamorados, día de la madre, feriados."
+      ],
+      "sucursales": [
+        "Santa Isabel #0296, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "B-BAR",
+      "categoria": "Sabores",
+      "descuento": "20% dto",
+      "dia": [
+        "Viernes",
+        "Sábado"
+      ],
+      "dia_texto": "viernes y sábado",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "En B-BAR, estamos comprometidos a brindarte una experiencia culinaria única. Explora nuestra exquisita carta de comida chilena, recetas rescatadas del famoso restaurante “La Higuera” y disfruta de nuestra amplia selección de cócteles y bebidas.",
+        "20% de descuento viernes y sábado pagando con tus tarjetas del Chile.",
+        "No acumulable con otras ofertas, menú y/o promociones."
+      ],
+      "sucursales": [
+        "Primera Transversal 2181, RM, Maipú"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Sajj Shawarmas",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Sajj Shawarmas es un restaurante especializado en comida árabe, con una variedad de preparaciones como shawarmas, falafel, hummus y opciones vegetarianas. Una alternativa ideal para disfrutar sabores tradicionales del Medio Oriente en un ambiente acogedor.",
+        "30% dto. todos los martes pagando con tus Tarjetas del Chile.",
+        "No acumulable con otras promociones, menús ni happy hour.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "IRARRAZAVAL #3313, Región Metropolitana, ÑUÑOA"
+      ]
     },
     {
       "banco": "Banco de Chile",
@@ -20638,6 +20467,26 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Sportway",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": "20% dto.",
+      "dia": [],
+      "dia_texto": "en sitio web",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 31 de marzo de 2027.",
+      "condiciones": [
+        "Encuentra todo lo que necesitas para tu deporte favorito! Balones de fútbol, básquetbol, vóleibol, accesorios deportivos, ropa y mucho más.",
+        "20% dcto. en compra en Sportway.cl",
+        "Obtén tu dcto ingresando los seis primeros digitos de tu tarjeta al momento de finalizar compra.",
+        "No aplica descuentos sobre descuentos y/o promociones.",
+        "Descuento no aplica en el despacho de la compra."
+      ],
+      "sucursales": [
+        "Camino del cerro #4967, Región Metropolitana, Huechuraba, Teléfono: (+56 2) 32210700"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "PLANT ME",
       "categoria": "Sustentable",
       "descuento": "20% dto.",
@@ -20682,6 +20531,30 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Pez de Oro",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Martes",
+        "Miércoles",
+        "Jueves"
+      ],
+      "dia_texto": "martes a jueves compra",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Pez de Oro es un restobar con más de 15 años de trayectoria dedicado a entregar una auténtica experiencia gastronómica peruana. Nuestro sello es combinar tradición, sabor y hospitalidad en cada plato, ofreciendo recetas clásicas y contemporáneas que reflejan la riqueza culinaria del Perú. Además de nuestra reconocida cocina, contamos con una carta de coctelería amplia y variada, donde destacan tragos tradicionales peruanos y creaciones exclusivas diseñadas para complementar cada experiencia. En Pez de Oro, cada visita es una invitación a disfrutar lo mejor de la cultura y el sabor peruano en un ambiente acogedor y lleno de identidad.",
+        "20% dto. martes a jueves compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. Manuel Montt #1007, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "NANOLIFE",
       "categoria": "Retail y Otras Marcas",
       "descuento": "20% dto.",
@@ -20714,6 +20587,36 @@
         "No acumulable con otras promociones."
       ],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Lovdo",
+      "categoria": "Sabores",
+      "descuento": "40% dto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "miércoles por la APP",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "En Lovdo amamos las pizzas. Con masas artesanales e ingredientes frescos, nuestros productos tienen un espíritu outdoor y urbano.",
+        "40% dto. miércoles por la App Lovdo ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Descuento no válido para aeropuerto.",
+        "No acumulable con otras promociones.",
+        "Revisa cobertura de despacho en App.",
+        "Beneficio exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Diego Portales 640, Local 1016, Región de Arica y Parinacota, Arica",
+        "Agustinas 1115, Región Metropolitana, Santiago",
+        "Gran Avenida José Miguel Carrera 6150 local 1048, Región Metropolitana, San Miguel",
+        "Av. Valparaíso 1070 local 3040, Región de Valparaíso, Viña del Mar",
+        "301 LOC: T-109, Los Carrera Poniente, Región del Bíobío, Concepción",
+        "LOC D 105, Jorge Alessandri 3177, Región del Bíobío, Talcahuano",
+        "LOCAL T200, Balmaceda 2355, Región de Antofagasta, Antofagasta",
+        "5 Norte Etapa Cuatro L-415, Avenida Bulnes KM 3, Región de Magallanes, Punta Arenas"
+      ]
     },
     {
       "banco": "Banco de Chile",
@@ -20759,6 +20662,31 @@
       ],
       "sucursales": [
         "Alférez Real #1485, Región Metropolitana, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Happy Box Pizza",
+      "categoria": "Sabores",
+      "descuento": "40% dto.",
+      "dia": [
+        "Lunes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes y miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Happy Box Pizzas es una pizzería moderna, cercana y pensada para compartir. Nacemos con una idea clara: ofrecer pizzas sabrosas, generosas y accesibles, preparadas con ingredientes frescos y una propuesta honesta que se disfruta desde el primer bocado. Nuestra marca combina una identidad urbana y actual con un ambiente acogedor, donde cada detalle está diseñado para que la experiencia sea simple, rápida y memorable. En Happy Box no solo importa el sabor, sino también cómo te sientes al elegirnos: buena pizza, buen precio y buena energía. Con locales en Curicó y Talca, Happy Box se ha convertido en el punto de encuentro para quienes buscan disfrutar sin complicaciones, ya sea en el local, por delivery o retiro en tienda. Porque para nosotros, la pizza no es solo comida: es una excusa perfecta para compartir momentos.",
+        "40% dto. lunes y miércoles presencial.",
+        "No aplica sobre promociones ni precios especiales, incluyendo: -Promociones diarias. -Pizzas low cost. -Familiar Big One.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. Manso De Velasco 638, Región del Maule, Curicó",
+        "Calle 2 Norte 2207, Región del Maule, Talca"
       ]
     },
     {
@@ -20809,6 +20737,58 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Casa Vitalis",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Martes",
+        "Miércoles",
+        "Viernes"
+      ],
+      "dia_texto": "martes miércoles y viernes",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "Ubicado en el corazón de Vitacura, Vitalis es el lugar perfecto para disfrutar con amigos. Su carta brilla por la excelencia de sus platos y una amplia variedad para compartir, sabores frescos y una coctelería de autor que sorprende. Ambiente relajado, música y una experiencia pensada para cualquier día de la semana.",
+        "30% dto. martes miércoles y viernes compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av Vitacura #8133, Región Metropolitana, Vitacura"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Casa Perú",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves",
+        "Viernes",
+        "Sábado",
+        "Domingo"
+      ],
+      "dia_texto": "lunes a domingo",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "En Casa Perú cada plato refleja nuestra pasión por el detalle y el cariño por lo que hacemos. Queremos que cada visita sea una experiencia cálida, cercana y memorable. En Casa Paru, más que un restaurante, encontrarás un lugar para sentirte como en casa.",
+        "20% dto. Lunes a domingo compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "AV CONSISTORIAL #3213, REGIÓN METROPOLITANA, PENALOLÉN"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Aguas del Monte Hotel & Spa",
       "categoria": "Entretención y Deportes",
       "descuento": "Hasta 50% dto.",
@@ -20845,6 +20825,26 @@
         "Descuento no es acumulable a otras promociones."
       ],
       "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "Bravo Cabrera",
+      "categoria": "Sabores",
+      "descuento": "20% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": "Promoción válida hasta el 30 de junio de 2027.",
+      "condiciones": [
+        "En Bravo Cabrera, se celebra con grandeza, en un ambiente inolvidable frente al lago Llanquihue y con la majestuosa vista al volcán Osorno. Disfruta y comparte deliciosas tablas, abundantes platos, nuestros tragos de autor y los clásicos de siempre. ¡Ven y vive momento únicos con quienes saben que la vida es para gozarse!.",
+        "20% de dto. los días martes con tus Tarjetas del Chile de forma presencial.",
+        "No acumulable con otras ofertas, menú y/o promociones."
+      ],
+      "sucursales": [
+        "Vicente Pérez Rosales #1071, Región de Los Lagos, Puerto Varas, Teléfono: 65 2233441"
+      ]
     },
     {
       "banco": "Banco de Chile",
@@ -21328,25 +21328,6 @@
       "sucursales": [
         "Las Condes Design, Av. Las Condes #9765 Local 112, Región Metropolitana, Las Condes"
       ]
-    },
-    {
-      "banco": "Banco de Chile",
-      "comercio": "Minata Clean Beauty",
-      "categoria": "Salud y Belleza",
-      "descuento": "20% dto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "martes",
-      "canal": "Online",
-      "vigencia": "Promoción válida hasta el 31 de diciembre de 2027.",
-      "condiciones": [
-        "MINATA clean beauty es una marca chilena de skincare, reconocida por ofrecer productos de excelente calidad, desarrollados en Estados Unidos y completamente libres de ingredientes tóxicos.",
-        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta del Banco como cupón de descuento al momento de finalizar la compra en minata.cl",
-        "No acumulable con otras promociones.",
-        "Descuento no aplica al valor del despacho."
-      ],
-      "sucursales": []
     },
     {
       "banco": "Banco de Chile",
@@ -23468,6 +23449,25 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Minata Clean Beauty",
+      "categoria": "Salud y Belleza",
+      "descuento": "20% dto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "martes",
+      "canal": "Online",
+      "vigencia": "Promoción válida hasta el 31 de enero de 2027.",
+      "condiciones": [
+        "MINATA clean beauty es una marca chilena de skincare, reconocida por ofrecer productos de excelente calidad, desarrollados en Estados Unidos y completamente libres de ingredientes tóxicos.",
+        "Obtén tu descuento ingresando los 6 primeros dígitos de tu Tarjeta del Banco como cupón de descuento al momento de finalizar la compra en minata.cl",
+        "No acumulable con otras promociones.",
+        "Descuento no aplica al valor del despacho."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "Varvacoa",
       "categoria": "Retail y Otras Marcas",
       "descuento": "Hasta 20% dto.",
@@ -24926,6 +24926,533 @@
         "Mall Plaza Trébol, Jorge Alessandri 3177, Región del BioBio, Talcahuano",
         "Mall Plaza Vespucio, Av. Vicuña Mackenna 7110 piso 2, Región Metropolitana, La Florida"
       ]
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Al Pesto",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Sábado"
+      ],
+      "dia_texto": "todos los sábados",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Disfruta las delicias culinarias y tendencias italianas auténticas!",
+        "40% dcto. con tus Tarjetas de Crédito Santander.",
+        "30% dcto. con tus Tarjetas de Débito Santander.",
+        "Válido para consumo en local.",
+        "Boulevard Los Ingleses, Av. Chicureo Km 2, Colina.",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar.",
+        "Descuento máximo por pedido de $40.000",
+        "Se excluyen propinas, menús, happy hours.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Chicken Love You",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Los mejores sandwich de pollo frito.",
+        "Exclusivo con tus Tarjetas de Crédito Santander",
+        "Válido para consumo en locales y online.",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar.",
+        "Descuento máximo por pedido de $40.000",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Se excluyen propinas, menús y happy hours.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Berlin Döner Kebab",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Restaurant de sandwich turco-alemanes",
+        "40% dcto. con tus Tarjetas de Crédito Santander.",
+        "30% dcto. con tus Tarjetas de Débito Santander.",
+        "Válido para consumo en local.",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar.",
+        "Descuento máximo por pedido de $40.000.",
+        "Se excluyen propinas, menús, happy hours.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Sushi Nikkei 17",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Mejores restaurantes de cocina nikkei de Santiago.",
+        "Exclusivo con tus Tarjetas de Crédito Santander.",
+        "Valido en local",
+        "Los Piñones 011, Providencia.",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar en local.",
+        "Descuento máximo por pedido de $40.000.",
+        "Se excluyen propinas, menús, happy hours.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Barra Andalúe",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Disfruta de la mejor gastronomía y tragos de autor de San Pedro de la Paz!",
+        "40% dcto. con tus Tarjetas de Crédito Santander.",
+        "30% dcto. con tus Tarjetas de Débito Santander.",
+        "Válido en local, delivery y retiro.",
+        "Av. Andalue 2295 local 1, Concepción",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar.",
+        "Descuento máximo por pedido de $40.000.",
+        "Se excluyen propinas, menús, happy hours.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Vapiano",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes",
+        "Jueves"
+      ],
+      "dia_texto": "todos los martes y jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Cadena internacional de comida italiana",
+        "Válido con Tarjetas de Crédito y Débito Santander.",
+        "Válido presencial.",
+        "Viernes aplica en clases de cocina",
+        "Sábado y domingo aplica a brunch. Clases de cocina se recomiendan reservar con anticipación al correo reservas@casaespoz.com para conocer disponibilidad. No aplica para eventos cerrados o privados.",
+        "No acumulable a otras promociones.",
+        "Descuento máximo es de $40.000.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "eCook",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes",
+        "Jueves"
+      ],
+      "dia_texto": "todos los martes y jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Lleva tus platos favoritos con el mejor descuento!",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en ecook.cl",
+        "No acumulable a otras promociones.",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Sin tope de descuento.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Sakura",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "en Rolls todos los viernes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Mucho más que sushi!",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido presencial, en sakura.cl y a través de venta telefónica.",
+        "Tope dcto. $40.000.",
+        "Para compras con despacho el monto mínimo es de $12.000.",
+        "Exclusivo en categorías de Rolls y Hosomaki, excluye combinaciones, Bento Box. No válido en días feriados",
+        "Excluye combinaciones, Bento Box.",
+        "No válida en días feriados.",
+        "No acumulable a otras promociones.",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​ ​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Le Vice Chocolat",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "todos los jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Exquisitos chocolates de la más alta calidad, elaborados con ingredientes seleccionados cuidadosamente y un toque artesanal.",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en tiendas y www.levicechocolat.com",
+        "Sin tope de descuento.",
+        "No acumulable a otras promociones.",
+        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Fork",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "todos los viernes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Platos preparados todos los días, frescos y sin conservantes!",
+        "40% descuento:",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido presencial y en forkchile.cl. Incluye despacho gratis.",
+        "Tope de dcto. de $40.000.",
+        "Descuentos: Compras online: Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Compras presencial: Pide tu descuento al momento de pagar.",
+        "No acumulable con otras promociones; Productos seleccionados en https://forkchile.cl/categoria/191/descuento-santander",
+        "Aplica a productos Fork seleccionados: platos refrigerados individuales y familiares (excepto ensaladas, wraps y platos livianos, salmón a la gremolata y beef bourguignon), sopas, quiches individuales y familiares, sándwiches, cocktail congelado Fork, postres individuales y postres familiares (excepto tortas).",
+        "Descuento aplicable únicamente a los productos incluidos en la categoría \"Descuento Santander\", no incluye productos de otras categorías.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Burger King",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "todos los jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Disfruta las mejores burger a la parrilla, desde 1954!",
+        "Exclusivo con tus Tarjetas de Crédito Santander y Débito Santander.",
+        "Válido presencial y en AutoKing.",
+        "Descuento no aplica para productos en promociones o con descuentos.",
+        "Por compras mínimas de $3.000 y tope descuento de $15.000.",
+        "Para hacer efectivo el descuento debe ser solicitado mostrando y pagando con tus Tarjetas Santander.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Helados Timaukel",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Heladería artesanal",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Solo online en www.timaukel.cl",
+        "Excluye días cyber octubre",
+        "No acumulable con otras promociones.",
+        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Descuento máximo por pedido de $30.000",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Bozzo",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes en bozzochocolates.cl y  en tiendas",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Disfruta los mejores chocolates, receta de tradición italiana!",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en www.bozzochocolates.cl y presencial.",
+        "20% dcto. en tiendas válido solo en Región Metropolitana.",
+        "No acumulable a otras promociones.",
+        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Para hacer efectivo el descuento debes mostrar y pagar con tus Tarjetas Santander.",
+        "Descuento máximo por pedido de $40.000.",
+        "Descuento aplica solamente para personas naturales.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Dominó",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Los martes ahora son Dinámicos!",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido todos los martes en la App Club Dominó y 20% dcto. en locales.",
+        "Para compras en la App Club Dominó: Selecciona tu pedido > Cupones y Promos > Promos > Ingresa tu código Promocional (ingresando los 6 primeros dígitos de tu tarjeta) > Banco Santander",
+        "Para compras presenciales: Pide tu descuento al momento de pagar con tus Tarjetas Santander.",
+        "Sin tope de descuento.",
+        "Excluye locales de aeropuerto.",
+        "No acumulable a otras promociones.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "El Taller",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Helados Artesanales de Alta Calidad, reconocidos entre los mejores del Mundo",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido para consumo en locales y www.eltallerchile.cl",
+        "Av. Providencia 1467, Providencia.",
+        "Av. La Dehesa 1570, Lo Barnechea.",
+        "Av. Apoquindo 2730, Las Condes.",
+        "Tope de descuento de $15.000.",
+        "Para compras presenciales pide tu descuento al momento de pagar.",
+        "Para compras online ingresa los 6 primeros dígitos de tu tarjeta como código de descuento.",
+        "No acumulable a otras promociones.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Work/Café",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves",
+        "Viernes"
+      ],
+      "dia_texto": "todos los lunes y  de martes a viernes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Comienza tu día en el mejor lugar, conoce todas las sucursales Work/Café!",
+        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
+        "Válido en locales y www.workcafe.cl, 30% los otros días de la semana.",
+        "Pide tu descuento al momento de pagar.",
+        "Sin tope de descuento.",
+        "Horarios de Atención: Lunes a jueves de 9:00 a 14:00 hrs y horario tarde de 15:30 a 17:00 hrs.",
+        "Viernes de 9:00 a 14:00 hrs.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad de Huerto Sur Cafeterías SPA y Sociedad Bustorf Larsen Cía., sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Cosecha del Mar",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Viernes"
+      ],
+      "dia_texto": "todos los viernes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Explora el mundo del salmón!",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido en local, pagando con tu tarjeta física.",
+        "Av. La Dehesa 2035, Lo Barnechea y Decher 161, Puerto Varas.",
+        "Tope de dcto. mensual $100.000",
+        "No acumulable a otras promociones.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Corrales del Sur",
+      "categoria": "Sabores",
+      "descuento": "30% dcto.",
+      "dia": [
+        "Jueves"
+      ],
+      "dia_texto": "todos los jueves",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡El mejor Angus nacional en Corrales del Sur!",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido para consumo en local y en www.corralesdelsur.cl.",
+        "Exclusivo en carnes Corrales del Sur y embutidos.",
+        "No acumulable a otras promociones.",
+        "Ingresa los primeros 6 dígitos de tu Tarjeta como código de descuento.",
+        "Descuento máximo por pedido de $100.000.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Piegari",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miercoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Cocina italiana tradicional!",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido para consumo en local.",
+        "Nueva Costanera 4092, Vitacura.",
+        "No acumulable a otras promociones.",
+        "Pide tu descuento al momento de pagar.",
+        "Tope de descuento $100.000.",
+        "Se excluyen propinas, menús, happy hours.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Juan Esparraguito",
+      "categoria": "Sabores",
+      "descuento": "30% dcto.",
+      "dia": [
+        "Miércoles"
+      ],
+      "dia_texto": "todos los miércoles",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Mucho más que frutas y verduras, productos de temporada y seleccionados uno a uno",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido en www.juanesparraguito.com",
+        "No acumulable a otras promociones.",
+        "Ingresa los 6 primeros dígitos de tu tarjeta como código de descuento.",
+        "Descuento máximo por pedido de $100.000",
+        "Exclusivo en frutas y verduras.",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Bloody Mary",
+      "categoria": "Sabores",
+      "descuento": "40% dcto",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "Coctelería de autor y cocina mediterránea para compartir",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido en local.",
+        "No acumulable a otras promociones.",
+        "Alonso de Cordova 3854, Vitacura",
+        "Descuento máximo por pedido de $100.000",
+        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
+      ],
+      "sucursales": []
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Aquality",
+      "categoria": "Sabores",
+      "descuento": "40% dcto.",
+      "dia": [
+        "Martes"
+      ],
+      "dia_texto": "todos los martes y acumula 1 Milla LATAM Pass adicional",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Compra pescados y mariscos congelados de calidad superior! Además, acumula 1 Milla LATAM Pass adicional del 01 al 07 de cada mes.",
+        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
+        "Válido en www.aqualitysoluciones.cl",
+        "No acumulable a otras promociones.",
+        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
+        "Despacho aplica en Región Metropolitana y Punto de retiro aplica en Chicureo y Concón.",
+        "Descuento máximo por pedido de $100.000.",
+        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. La bonificación de millas estructural se realizará según nivel y tarjeta de Crédito Santander LATAM Pass del cliente, más 1 milla adicional por dólar gastado por compras realizadas en campaña. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco Santander",
@@ -28856,30 +29383,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Fork",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "todos los viernes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Platos preparados todos los días, frescos y sin conservantes!",
-        "40% descuento:",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en tiendas Fork pagando con tu tarjeta Santander. Y en Forkchile.cl ingresando los primeros 6 dígitos de tu tarjeta en el botón \"CÓDIGO PROMO\" al momento de pagar.",
-        "Tope de dcto. de $40.000.",
-        "No acumulable con otras promociones; Productos seleccionados en https://forkchile.cl/categoria/191/descuento-santander",
-        "Aplica a productos Fork seleccionados: platos refrigerados individuales y familiares (excepto ensaladas, wraps y platos livianos, salmón a la gremolata y beef bourguignon), sopas, quiches individuales y familiares, sándwiches, cocktail congelado Fork, postres individuales y postres familiares (excepto tortas).",
-        "Descuento aplicable únicamente a los productos incluidos en la categoría \"Descuento Santander\", no incluye productos de otras categorías.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Sicily",
       "categoria": "Sabores",
       "descuento": "50% dcto",
@@ -29554,193 +30057,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Vapiano",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes",
-        "Jueves"
-      ],
-      "dia_texto": "todos los martes y jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Cadena internacional de comida italiana",
-        "Válido con Tarjetas de Crédito y Débito Santander.",
-        "Válido presencial",
-        "No acumulable a otras promociones.",
-        "Descuento máximo es de $40.000.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "eCook",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes",
-        "Jueves"
-      ],
-      "dia_texto": "todos los martes y jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Lleva tus platos favoritos con el mejor descuento!",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en ecook.cl",
-        "No acumulable a otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Sin tope de descuento.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Sakura",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "en Rolls todos los viernes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Mucho más que sushi!",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en locales, www.sakura.cl",
-        "Tope dcto. $40.000.",
-        "Para compras con despacho el monto mínimo es de $12.000.",
-        "Exclusivo en categorías de Rolls y Hosomaki.",
-        "Excluye combinaciones, Bento Box.",
-        "No válida en días feriados.",
-        "No acumulable a otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​ ​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Le Vice Chocolat",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "todos los jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Exquisitos chocolates de la más alta calidad, elaborados con ingredientes seleccionados cuidadosamente y un toque artesanal.",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en tiendas y www.levicechocolat.com",
-        "Sin tope de descuento.",
-        "No acumulable a otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Burger King",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "todos los jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Disfruta las mejores burger a la parrilla, desde 1954!",
-        "Exclusivo con tus Tarjetas de Crédito Santander y Débito Santander.",
-        "Válido en Autoking y locales, exclusivamente en mesones, no aplica a tótem de autoservicio.",
-        "Descuento no aplica para productos en promociones o con descuentos.",
-        "Por compras mínimas de $3.000 y tope descuento de $15.000.",
-        "Para hacer efectivo el descuento debe ser solicitado mostrando y pagando con tus Tarjetas Santander.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Helados Timaukel",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos los miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Heladería artesanal",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Solo online en www.timaukel.cl",
-        "Excluye días cyber octubre",
-        "No acumulable con otras promociones.",
-        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Descuento máximo por pedido de $30.000",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Bozzo",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes en bozzochocolates.cl y  en tiendas",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Disfruta los mejores chocolates, receta de tradición italiana!",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en www.bozzochocolates.cl y presencial.",
-        "20% dcto. en tiendas válido solo en Región Metropolitana.",
-        "No acumulable a otras promociones.",
-        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Para hacer efectivo el descuento debes mostrar y pagar con tus Tarjetas Santander.",
-        "Descuento máximo por pedido de $40.000.",
-        "Descuento aplica solamente para personas naturales.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Dominó",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Los martes ahora son Dinámicos!",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido todos los martes en la App Club Dominó y 20% dcto. en locales.",
-        "Para compras en la App Club Dominó: Selecciona tu pedido > Cupones y Promos > Promos > Ingresa tu código Promocional (ingresando los 6 primeros dígitos de tu tarjeta) > Banco Santander",
-        "Para compras presenciales: Pide tu descuento al momento de pagar con tus Tarjetas Santander.",
-        "Sin tope de descuento.",
-        "Excluye locales de aeropuerto.",
-        "No acumulable a otras promociones.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Melt Pizzas",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -29759,58 +30075,6 @@
         "Excluye productos de las categorías Promos, bebidas, Holy Cheese y precios promocionales.",
         "Tope dcto. $40.000.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "El Taller",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Helados Artesanales de Alta Calidad, reconocidos entre los mejores del Mundo",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido para consumo en locales y www.eltallerchile.cl",
-        "Av. Providencia 1467, Providencia.",
-        "Av. La Dehesa 1570, Lo Barnechea.",
-        "Av. Apoquindo 2730, Las Condes.",
-        "Tope de descuento de $15.000.",
-        "Para compras presenciales pide tu descuento al momento de pagar.",
-        "Para compras online ingresa los 6 primeros dígitos de tu tarjeta como código de descuento.",
-        "No acumulable a otras promociones.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Work/Café",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Lunes",
-        "Martes",
-        "Miércoles",
-        "Jueves",
-        "Viernes"
-      ],
-      "dia_texto": "todos los lunes y  de martes a viernes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Comienza tu día en el mejor lugar, conoce todas las sucursales Work/Café!",
-        "Exclusivo con tus Tarjetas de Crédito y Débito Santander.",
-        "Válido en locales y www.workcafe.cl, 30% los otros días de la semana.",
-        "Pide tu descuento al momento de pagar.",
-        "Sin tope de descuento.",
-        "Horarios de Atención: Lunes a jueves de 9:00 a 14:00 hrs y horario tarde de 15:30 a 17:00 hrs. Viernes de 9:00 a 14:00 hrs.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad de Huerto Sur Cafeterías SPA y Sociedad Bustorf Larsen Cía., sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
       ],
       "sucursales": []
     },
@@ -30150,30 +30414,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Al Pesto",
-      "categoria": "Sabores",
-      "descuento": "30% dcto.",
-      "dia": [
-        "Lunes"
-      ],
-      "dia_texto": "todos los lunes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Disfruta las delicias culinarias y tendencias italianas auténticas!",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido para consumo en local.",
-        "Boulevard Los Ingleses, Av. Chicureo Km 2, Colina.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar.",
-        "Descuento máximo por pedido de $40.000",
-        "Se excluyen propinas, menús, happy hours.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Ré",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -30218,29 +30458,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "La Bifería",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Sábado"
-      ],
-      "dia_texto": "todos los sábados",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Cortes únicos de carne a la parrilla",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido para consumo en local.",
-        "Av. Pedro de Valdivia 065, Providencia.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar.",
-        "Descuento máximo por pedido de $40.000.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Fogón Austral",
       "categoria": "Retail y Otras Marcas",
       "descuento": "40% dcto.",
@@ -30280,28 +30497,6 @@
         "No acumulable con otras promociones.",
         "Descuento máximo por pedido de $40.000",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Cascade Bistró",
-      "categoria": "Sabores",
-      "descuento": null,
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "40%. dcto. todos los viernes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Calidad, más de 50 años de tradición y una renovada carta",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido para compras en local.",
-        "Costanera Sur S.J.E. de Balaguer 6400 local 8, Vitacura",
-        "No acumulable a otras promociones.",
-        "Descuento máximo por pedido de $40.000",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl."
       ],
       "sucursales": []
     },
@@ -30442,28 +30637,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Casa Vitalis",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "todos los jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "eleva lo cotidiano a través de una buena ambientación",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido en local.",
-        "Av Vitacura 8133",
-        "No acumulable con otras promociones.",
-        "Descuento máximo por pedido de $40.000",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Hijo del Inca",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -30510,30 +30683,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Chicken Love You",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos los miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Los mejores sandwich de pollo frito.",
-        "Exclusivo con tus Tarjetas de Crédito Santander",
-        "Válido para consumo en locales y online.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar.",
-        "Descuento máximo por pedido de $40.000",
-        "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Se excluyen propinas, menús y happy hours.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Streat Burger",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -30553,29 +30702,6 @@
         "No acumulable con otras promociones.",
         "Descuento máximo por pedido de $40.000",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Berlin Döner Kebab",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos los miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Restaurant de sandwich turco-alemanes",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Válido para consumo en local.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar.",
-        "Descuento máximo por pedido de $40.000.",
-        "Se excluyen propinas, menús, happy hours.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
       ],
       "sucursales": []
     },
@@ -30618,30 +30744,6 @@
         "Pide tu descuento al momento de pagar.",
         "Ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento.",
         "Descuento máximo por pedido de $40.000.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Sushi Nikkei 17",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Mejores restaurantes de cocina nikkei de Santiago.",
-        "Exclusivo con tus Tarjetas de Crédito Santander.",
-        "Valido en local",
-        "Los Piñones 011, Providencia.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar en local.",
-        "Descuento máximo por pedido de $40.000.",
-        "Se excluyen propinas, menús, happy hours.",
         "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl"
       ],
       "sucursales": []
@@ -30806,28 +30908,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Cosecha del Mar",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Viernes"
-      ],
-      "dia_texto": "todos los viernes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Explora el mundo del salmón!",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido en local, pagando con tu tarjeta física.",
-        "Av. La Dehesa 2035, Lo Barnechea y Decher 161, Puerto Varas.",
-        "Tope de dcto. mensual $100.000",
-        "No acumulable a otras promociones.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Brunapoli",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -30876,53 +30956,6 @@
     },
     {
       "banco": "Banco Santander",
-      "comercio": "Corrales del Sur",
-      "categoria": "Sabores",
-      "descuento": "30% dcto.",
-      "dia": [
-        "Jueves"
-      ],
-      "dia_texto": "todos los jueves",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡El mejor Angus nacional en Corrales del Sur!",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido para consumo en local y en www.corralesdelsur.cl.",
-        "Exclusivo en carnes Corrales del Sur y embutidos.",
-        "No acumulable a otras promociones.",
-        "Ingresa los primeros 6 dígitos de tu Tarjeta como código de descuento.",
-        "Descuento máximo por pedido de $100.000.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Piegari",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos los miercoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Cocina italiana tradicional!",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido para consumo en local.",
-        "Nueva Costanera 4092, Vitacura.",
-        "No acumulable a otras promociones.",
-        "Pide tu descuento al momento de pagar.",
-        "Tope de descuento $100.000.",
-        "Se excluyen propinas, menús, happy hours.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
       "comercio": "Barrica 94",
       "categoria": "Sabores",
       "descuento": "40% dcto.",
@@ -30942,74 +30975,6 @@
         "Descuento máximo por pedido de $100.000.",
         "Se excluyen propinas, menús, happy hours.",
         "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Juan Esparraguito",
-      "categoria": "Sabores",
-      "descuento": "30% dcto.",
-      "dia": [
-        "Miércoles"
-      ],
-      "dia_texto": "todos los miércoles",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Mucho más que frutas y verduras, productos de temporada y seleccionados uno a uno",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido en www.juanesparraguito.com",
-        "No acumulable a otras promociones.",
-        "Ingresa los 6 primeros dígitos de tu tarjeta como código de descuento.",
-        "Descuento máximo por pedido de $100.000",
-        "Exclusivo en frutas y verduras.",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Bloody Mary",
-      "categoria": "Sabores",
-      "descuento": "40% dcto",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "Coctelería de autor y cocina mediterránea para compartir",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido en local.",
-        "No acumulable a otras promociones.",
-        "Alonso de Cordova 3854, Vitacura",
-        "Descuento máximo por pedido de $100.000",
-        "Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl.​"
-      ],
-      "sucursales": []
-    },
-    {
-      "banco": "Banco Santander",
-      "comercio": "Aquality",
-      "categoria": "Sabores",
-      "descuento": "40% dcto.",
-      "dia": [
-        "Martes"
-      ],
-      "dia_texto": "todos los martes y acumula 1 Milla LATAM Pass adicional",
-      "canal": null,
-      "vigencia": null,
-      "condiciones": [
-        "¡Compra pescados y mariscos congelados de calidad superior! Además, acumula 1 Milla LATAM Pass adicional del 01 al 07 de cada mes.",
-        "Exclusivo con tus Tarjetas de Crédito WorldMember Limited Santander LATAM Pass.",
-        "Válido en www.aqualitysoluciones.cl",
-        "No acumulable a otras promociones.",
-        "Ingresando los 6 primeros dígitos de tu Tarjeta como código de descuento.",
-        "Despacho aplica en Región Metropolitana y Punto de retiro aplica en Chicureo y Concón.",
-        "Descuento máximo por pedido de $100.000.",
-        "Las ofertas, ventas y descuentos, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio, sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. La bonificación de millas estructural se realizará según nivel y tarjeta de Crédito Santander LATAM Pass del cliente, más 1 milla adicional por dólar gastado por compras realizadas en campaña. Las ofertas, ventas y descuentos, entregas de beneficios no financieros, como asimismo la garantía, servicio y calidad del producto será de exclusiva responsabilidad del comercio; la administración del programa LATAM Pass es de exclusiva responsabilidad de LATAM Airlines Group S.A. sin responsabilidad ni injerencia alguna para Banco Santander Chile ni en la ulterior atención que ello demande. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Conoce más sobre Santander Rewards y su reglamento en: https://banco.santander.cl/rewards."
       ],
       "sucursales": []
     },
