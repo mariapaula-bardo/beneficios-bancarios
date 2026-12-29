@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T21:16",
+  "actualizado": "2026-12-29T18:25",
   "beneficios": [
     {
       "banco": "Banco de Chile",
@@ -5242,6 +5242,31 @@
       ],
       "sucursales": [
         "Av. Francisco Bilbao 1947, RM, Providencia"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
+      "comercio": "La Biferia",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "dia_texto": "lunes a miércoles",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 30 de abril de 2027.",
+      "condiciones": [
+        "La Bifería se especializa en cortes de carne a la parrilla, acompañados de una selección de vinos y coctelería. Desde 2010, destaca por su excelente servicio y ambiente acogedor, ideal para compartir y disfrutar de distintas ocasiones.",
+        "30% dto. lunes a miércoles en compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "Tope dto. $40.000 por mesa.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Av. Pedro de Valdivia 065, Región Metropolitana, Providencia"
       ]
     },
     {
@@ -24896,6 +24921,29 @@
     },
     {
       "banco": "Banco de Chile",
+      "comercio": "Zúlu",
+      "categoria": "Sabores",
+      "descuento": "30% dto.",
+      "dia": [
+        "Jueves",
+        "Domingo"
+      ],
+      "dia_texto": "jueves y domingo",
+      "canal": "Tienda física",
+      "vigencia": "Promoción válida hasta el 1 de enero de 2028.",
+      "condiciones": [
+        "Zúlu Kitchen & Bar ofrece una propuesta gastronómica para compartir, con una variada carta que incluye pescados, mariscos y carnes, acompañada de coctelería de autor. Su ambiente tropical en pleno Vitacura es ideal para almorzar, disfrutar y celebrar distintas ocasiones.",
+        "30% dto. jueves y domingo en compra presencial.",
+        "Solicita tu descuento al momento de pagar.",
+        "No acumulable con otras promociones.",
+        "Descuento exclusivo pagando con tus Tarjetas del Chile."
+      ],
+      "sucursales": [
+        "Alonso de Córdova #2337, Región Metropolitana, Vitacura"
+      ]
+    },
+    {
+      "banco": "Banco de Chile",
       "comercio": "ParkFloü y Mallplaza",
       "categoria": "Retail y Otras Marcas",
       "descuento": null,
@@ -24926,6 +24974,26 @@
         "Mall Plaza Trébol, Jorge Alessandri 3177, Región del BioBio, Talcahuano",
         "Mall Plaza Vespucio, Av. Vicuña Mackenna 7110 piso 2, Región Metropolitana, La Florida"
       ]
+    },
+    {
+      "banco": "Banco Santander",
+      "comercio": "Visa Cashback Uruguay",
+      "categoria": "Retail y Otras Marcas",
+      "descuento": null,
+      "dia": [],
+      "dia_texto": "15% Cashback en restaurantes de Punta del Este",
+      "canal": null,
+      "vigencia": null,
+      "condiciones": [
+        "¡Disfruta de los increíbles restaurantes con Cashback de Punta del Este!",
+        "Exclusivo con tus Tarjetas de Crédito Santander LATAM Pass Visa",
+        "Válido en compras presenciales a través de Contactless con Google Pay y/o Apple Pay en restaurantes de Punta del Este.",
+        "No acumulable a otros descuentos.",
+        "Tope: USD 100 por transacción.",
+        "USD 500 por cliente durante la promoción.",
+        "Beneficio válido desde el 01/12/2026 hasta 28/02/2027, para compras presenciales con Tarjetas de Crédito Santander Visa, en restaurantes de Uruguay adheridos a la promoción. No aplica en otros rubros o establecimientos. Se entregará una devolución de 15% sobre el monto total de la compra en los restaurantes adheridos con un tope de 100 USD por compra y un tope total de 500 USD durante la vigencia de la promoción, si la Tarjeta no tiene cupo en dólares los topes se calcularán de acuerdo al tipo de cambio del día que se realiza la devolución. El tope aplica por tarjeta. Promoción no válida para compras en Chile. La devolución se realizará a la cuenta de la Tarjeta de Crédito respectiva dentro de los 20 días hábiles posteriores a la fecha en la cual se efectuó el consumo. La responsabilidad del abono de la devolución en la cuenta de la tarjeta del cliente es de VISA INTERNATIONAL, sin que corresponda a Banco Santander Chile intervención alguna en ello."
+      ],
+      "sucursales": []
     },
     {
       "banco": "Banco Santander",
